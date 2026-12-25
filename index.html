@@ -31,7 +31,19 @@
     <h1 id="site-title"><a id="home-link" href="#nl-matthijs">Dijkgraaf <em>&amp; de Jong</em></a></h1>
     <p id="site-sub"></p>
   </div>
-  <button id="options" aria-expanded="false" aria-controls="settings">⌄</button>
+  <div class="find">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+    <input id="search" aria-label="Zoeken / Search" type="search" placeholder="Zoek persoon…">
+    <kbd>⌘ K</kbd><div id="search-results"></div>
+  </div>
+  <button id="add-file">+</button>
+  <input id="file-picker" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden>
+  <nav id="tabs">
+    <button id="options" aria-expanded="false" aria-controls="settings">
+      <svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14"/></svg>
+    </button>
+    <div id="primary-tabs"></div>
+  </nav>
   <div class="controls" id="settings" hidden>
     <label><span id="center-label">Middelpunt</span>
       <select id="center-select">
@@ -46,14 +58,6 @@
     <select id="occ-search-filter" aria-label="Filter op beroep / Filter by occupation"><option value="all">Alle beroepen</option></select>
     <div id="more"></div>
   </div>
-  <div class="find">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
-    <input id="search" aria-label="Zoeken / Search" type="search" placeholder="Zoek persoon…">
-    <kbd>⌘ K</kbd><div id="search-results"></div>
-  </div>
-  <button id="add-file">+</button>
-  <input id="file-picker" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden>
-  <nav id="tabs"></nav>
 </header>
 <main>
   <section id="view-artifacts" class="view" hidden></section>

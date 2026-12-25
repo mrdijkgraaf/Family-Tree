@@ -11,10 +11,19 @@ function visit(id){
   render();
   window.scrollTo(0,0);
 }
+const compactNav=matchMedia('(max-width: 400px)');
+function positionSummary(){
+  const summary=document.querySelector('[data-tab="summary"]');
+  if(!summary)return;
+  if(compactNav.matches)$('#more').prepend(summary);
+  else $('#primary-tabs').append(summary);
+  $('#options').classList.toggle('on',!!$('#more .on'));
+}
+compactNav.addEventListener('change',positionSummary);
 function navigation(defs){
   settings(false);
   $('#app').dataset.page=tab;
-  $('#options').ariaLabel=tr('Weergave en taal','View and language');
+  $('#options').title=$('#options').ariaLabel=tr('Alle onderdelen en instellingen','All sections and settings');
   $('#add-file').title=$('#add-file').ariaLabel=tr('Afbeeldingen openen voor deze sessie','Open images for this session');
   $('#search').placeholder=tr('Zoeken','Search');
   const labels=Object.fromEntries(defs);
@@ -24,8 +33,10 @@ function navigation(defs){
     $(selector).innerHTML=ids.map(id=>`<button data-tab="${id}" class="${id===tab?'on':''}" aria-pressed="${id===tab}">${labels[id]}</button>`).join('');
     $(selector).querySelectorAll('button').forEach(b=>b.onclick=()=>visit(b.dataset.tab));
   };
-  tabs('#tabs',['fan','artifacts','timeline','places','summary']);
-  tabs('#more',['facts','stories','sources','explore','classic','d3']);
+  tabs('#primary-tabs',['fan','artifacts','timeline','places','summary']);
+  const more=['facts','stories','sources','explore','classic','d3'];
+  tabs('#more',more);
+  positionSummary();
 }
 document.addEventListener('DOMContentLoaded',()=>{
   $('#options').onclick=()=>settings($('#settings').hidden);
@@ -46,6 +57,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       e.preventDefault();$('#search').focus();$('#search').select();
     }
     if(e.key==='Escape'){
+      if(!$('#settings').hidden)$('#options').focus();
       $('.close-places')?.click();$('#view-fan').classList.remove('focus-mode');settings(false);$('#search-results').replaceChildren();$('#search').blur();$('#panel').hidden=true;
     }
     if(e.target.id==='search'&&['Enter','ArrowDown'].includes(e.key)){

@@ -200,11 +200,13 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 #app header>*{pointer-events:auto}
 #app :is(.title,.find,#add-file,#tabs,.tools>*,.wide-fan .intro>.detail,.intro>.lineage,.intro>.fan-back,#settings,.magnify){
 background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-radius:40px;color:var(--ink);backdrop-filter:blur(16px)}
-#app .title{padding:0 42px 0 20px;height:50px;display:grid;align-items:center}
+#app .title{padding:0 20px;height:50px;display:grid;align-items:center}
 #app .title h1{font:italic 24px/1 Georgia,serif;letter-spacing:-1px}
 #app .title em{color:inherit}
-#options{background:none;border:0;height:44px;width:42px;margin-left:-55px;z-index:2;color:#666;font-size:20px;padding:0 0 7px}
-#app #settings{position:absolute;top:calc(100% - 6px);left:2.4vw;padding:16px;width:min(330px,94vw);margin:0;border-radius:22px;display:grid;gap:14px}
+#app #tabs #options{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0}
+#app #tabs #options[aria-expanded=true]{background:var(--ink);color:white}
+#primary-tabs{display:flex;align-items:center;overflow-x:auto;scrollbar-width:none;min-width:0}
+#app #settings{position:fixed;bottom:calc(2.4vw + 64px);left:2.4vw;max-height:calc(96dvh - 2.4vw - 64px);overflow:auto;padding:16px;width:min(330px,94vw);margin:0;border-radius:22px;display:grid;gap:14px}
 #settings label{display:grid;gap:5px}
 #settings select{margin:0;max-width:100%;border-radius:12px}
 #more{border-top:1px solid var(--line);display:grid;padding-top:6px}
@@ -212,9 +214,9 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
 #more button:is(:hover,.on){background:#eeeee9}
 .find{margin-left:auto;position:relative;display:flex;align-items:center;gap:9px;padding:0 16px;height:50px}
 .find kbd{font:13px system-ui;color:#888}
-#app #search{width:63px;font:15px system-ui;border:none;outline:none;background:none;transition:width .2s}
+#app #search{width:clamp(170px,18vw,290px);font:15px system-ui;border:none;outline:none;background:none;transition:width .2s}
 #app #search::placeholder{color:var(--ink)}
-#app .find:focus-within #search{width:min(27vw,300px)}
+#app .find:focus-within #search{width:min(34vw,390px)}
 #search-results{top:58px;min-width:min(360px,92vw);width:auto;border-radius:18px;padding:6px}
 #search-results p{margin:1rem}
 #app #add-file{height:50px;width:50px;font:300 28px system-ui}
@@ -224,7 +226,7 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
 #app #tabs button,#app .tools button,#app .tools select,#app .intro :is(.detail,.fan-back){font:inherit;white-space:nowrap;color:inherit;border:0;background:none;border-radius:40px;padding:12px 15px;box-shadow:none}
 #app #tabs button:is(.on,:hover),#app .tools button:is([aria-pressed=true],:hover){background:#eeeee9}
 .tools{right:2.4vw;gap:9px}
-#app .tools select{padding:14px 12px}
+#app .tools select{width:178px;padding:14px 18px}
 #app .tools .fit{display:grid;place-items:center;width:48px;height:48px}
 .tools .fan-shape{margin:0;padding:4px}
 .magnify{display:flex;align-items:center;padding:4px}
@@ -277,30 +279,36 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
 .pin circle,.pin.cluster circle{fill:#36443d}
 #view-places .map-tools button,#view-places input{border-radius:28px}
 #app footer{padding-bottom:120px}
-@media(max-width:1120px){
- #app #tabs,.tools{left:50%;transform:translateX(-50%);right:auto;max-width:96vw;bottom:14px}
+@media(max-width:1220px){
+ #app #tabs,.tools{max-width:96vw;bottom:14px}
+ #app #settings{bottom:78px;max-height:calc(96dvh - 78px)}
+ #app #tabs{left:2vw}
+ .tools{right:2vw}
  .tools{bottom:78px;width:max-content}
  #view-fan .intro{bottom:auto;top:86px}
  #view-fan .stage>svg{padding:125px 0 145px}
 }
 @media(max-width:700px){
  #app header{gap:7px;padding:12px}
- #app .title{height:44px;padding:0 30px 0 12px}
+ #app .title{height:44px;padding:0 12px}
  #app .title h1{font-size:19px}
- #options{margin-left:-39px;width:32px}
+ #app #tabs #options{width:34px;height:34px}
  #app #add-file,.find{height:44px;width:44px;padding:0;justify-content:center}
+ .find{flex:1;min-width:0;max-width:290px;gap:6px;overflow:visible}
  .find kbd{display:none}
- #app #search{position:absolute;inset:0;width:100%;opacity:0}
- #app .find:focus-within{position:absolute;left:12px;right:12px;width:auto;z-index:5;padding:0 14px;background:white}
+ #app .find{padding:0 10px}
+ #app #search{min-width:0;width:100%;font-size:16px}
+ .find svg{flex:none;width:16px}
+ #app .find:focus-within{position:absolute;left:12px;right:12px;width:auto;max-width:none;z-index:5;padding:0 14px;background:white}
  #app .find:focus-within #search{position:static;width:100%;opacity:1}
  #search-results{width:100%;min-width:0;top:50px}
  #app main{padding:82px 16px 98px}
  #app #tabs button,#app .tools button,#app .tools select{font-size:12px;padding:11px 8px}
- #app #tabs{width:max-content;max-width:98vw;justify-content:safe center}
+ #app #tabs{width:max-content;max-width:96vw;justify-content:safe center}
  #view-fan .intro{top:68px}
  .tools{gap:4px;max-width:99vw;flex-wrap:wrap;justify-content:center}
  #app .tools .fit{width:39px;height:39px}
- #app .tools select{max-width:106px}
+ #app .tools select{width:146px;padding-inline:12px}
  #app .magnify button{padding:6px}
  #app .magnify button[data-reset]{min-width:42px;font-size:12px}
  #app #panel{padding:20px}
@@ -318,7 +326,7 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
 .close-places{float:right;padding:4px 11px;font-size:22px}
 #view-places .atlas small{position:fixed;top:calc(100dvh - 19px);right:6px;font:11px system-ui}
 #view-places .map-note{position:fixed;left:2.4vw;top:90px;font:13px/1.5 system-ui;max-width:215px}
-@media(max-width:1120px){
+@media(max-width:1220px){
  #view-places .map-tools,#places-toggle{bottom:83px}
  #view-places .map-note,#map-caption{display:none}
  #view-places .map-frame svg{padding:10vh 0 18vh}
@@ -372,3 +380,19 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
 #occ-search-filter{max-width:min(220px,60vw)}
 @media(max-width:640px){.occ-time{grid-template-columns:52px 90px 1fr}.occ-cat{grid-template-columns:118px 1fr 30px}
  .map-filters button{padding:8px 11px}}
+
+@media(max-width:470px){
+ .tools{display:grid;grid-template-columns:1fr auto auto;gap:6px}
+ .tools .fan-shape{grid-column:1/3;grid-row:1;justify-self:end}
+ .tools .fit{grid-column:3;grid-row:1;justify-self:center}
+ #app .tools select{width:156px}
+ .tools .magnify{grid-column:2/4}
+ #view-fan .stage>svg{padding-bottom:182px}
+ #app #tabs button{padding-inline:6px}
+}
+@media(max-width:370px){
+ #app .title h1{font-size:16px}
+ #app .title{padding-inline:8px}
+ #app #tabs button{font-size:11px;padding-inline:4px}
+ #app .find{padding-inline:7px}
+}
