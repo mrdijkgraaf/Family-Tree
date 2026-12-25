@@ -120,3 +120,54 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 .fan-back:hover{background:var(--card)}
 #center-select{max-width: min(230px,54vw)}
 #view-fan .intro{min-width:0}
+.facts-charts{margin-top:0}
+.fact-row{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);padding:6px;cursor:pointer}
+.fact-row:disabled{opacity:.55;cursor:default}
+.fact-row:enabled:hover,.fact-row[aria-expanded=true],.member-grid button:hover{background:#e8e1cf}
+.fact-row:enabled i{min-width:3px}
+#fact-members{margin:1rem 0;padding:1.2rem;background:var(--card);border-block:1px solid var(--line);scroll-margin-top:12px}
+#group-title{font-size:1.5rem;font-weight:400;margin:0 0 1rem}
+.member-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.5rem}
+.member-grid button,.close-group,.history-nav button{background:transparent;color:var(--ink);border:1px solid var(--line);padding:.75rem;cursor:pointer;text-align:left}
+.member-grid small{display:block;color:var(--muted);margin-top:.35rem}
+.close-group{float:right;margin-bottom:10px}
+.history{background:var(--card);border-top:3px solid var(--accent);padding:clamp(16px,3vw,40px);margin-bottom:28px}
+.history-controls,.history-nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.history-controls label{font-size:clamp(22px,3vw,40px)}
+.history-controls b,#history-context b{color:var(--accent)}
+#alive-range{accent-color:var(--accent);flex:1 1 270px;max-width:none;min-width:0;cursor:pointer}
+#history-context h2{font-size:clamp(21px,2.4vw,36px);font-weight:400;margin:.7em 0}
+#history-context p{font-size:17px;line-height:1.45;margin:.6em 0}
+#history-context b{margin-right:8px}
+.history-nav{margin:18px 0}
+.history-nav button,.close-group{font:600 13px system-ui}
+.history-nav button:hover,.close-group:hover{background:var(--ink);color:var(--card)}
+#history-context small,#history-context a{color:var(--muted);line-height:1.5}
+@media(max-width:640px){.close-group{float:none}.fact-row{min-height:44px}.history-controls{display:grid}#alive-range{width:100%}}
+#alive-out button{font:inherit;background:transparent;border:0;text-decoration:underline;color:var(--ink);padding:5px;cursor:pointer}
+#alive-out summary{cursor:pointer;margin:1em 0;color:var(--accent)}
+.atlas{display:grid;grid-template-columns:1.35fr 1fr;gap:3vw}
+.atlas a,.map-note{color:var(--muted)}
+.map-frame{position:relative;background:#dce7e5;border:1px solid var(--line);overflow:hidden}
+.map-frame svg{width:100%;display:block;touch-action:none;cursor:grab}
+#provinces path{fill:#fffaf0;stroke:#c9c4b8;stroke-width:1.3;vector-effect:non-scaling-stroke;fill-rule:evenodd}
+.pin{cursor:pointer}
+.pin circle{fill:var(--accent);stroke:var(--card);stroke-width:2}
+.pin.cluster circle{fill:var(--ink)}
+.pin:focus circle,.pin:hover circle,.pin.chosen circle{stroke:#eda62c;stroke-width:5}
+.pin text{font:bold 17px system-ui;fill:white;pointer-events:none}
+.map-tools,#map-caption{position:absolute;left:12px}
+.map-tools{top:12px;display:flex;gap:4px}
+.map-tools button,#map-caption{background:var(--card);border:1px solid var(--line);color:var(--ink);font:600 14px system-ui;padding:10px;cursor:pointer}
+.map-tools button{min-width:40px}
+.map-tools button:disabled{opacity:.55}
+#map-caption{bottom:10px;max-width:90%;pointer-events:none}
+.gazetteer h3{margin:0;font-size:26px;font-weight:400}
+.gazetteer input{width:100%;padding:12px;border:1px solid var(--line);background:var(--card)}
+#town-list{max-height:235px;overflow:auto;margin:8px 0 22px}
+#town-list button{display:flex;justify-content:space-between;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;color:inherit;padding:10px;cursor:pointer}
+#town-list button:hover,#town-list button[aria-pressed=true]{background:var(--ink);color:white}
+#town-people h3{margin-bottom:12px}
+#town-people .member-grid{max-height:340px;overflow:auto}
+@media(max-width:800px){.atlas{grid-template-columns:minmax(0,1fr);gap:22px}#town-list{max-height:156px}}
+#map-labels text{font:bold 16px Georgia,serif;pointer-events:none;stroke:var(--card);stroke-width:4px;paint-order:stroke}

@@ -75,8 +75,12 @@ function openPerson(id){const p=byId.get(id);if(!p)return;const t=T[lang];
    ${kids.length?`<br>${t.children}: ${kids.map(k=>link(k.id)).join(', ')}`:''}</p>
    <p>${esc(lang==='nl'?(p.noteNL||p.noteEN||''):(p.noteEN||p.noteNL||''))}</p>`;
   $('#panel').hidden=false;
-  $('#panel-close').onclick=()=>$('#panel').hidden=true;
-  document.querySelectorAll('[data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
+  const opener=document.activeElement;
+  $('#panel-close').onclick=()=>{
+    $('#panel').hidden=true;
+    if(opener?.isConnected)opener.focus({preventScroll:true});
+  };
+  document.querySelectorAll('#panel [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
 }
 function legend(people){const t=T[lang];const used=[...new Set(people.map(p=>p.branch))];
   return `<div class="legend">${used.map(b=>`<span><span class="dot" style="background:${COL[b]}"></span>${esc(t.branches[b]||b)}</span>`).join('')}</div>`;}
@@ -226,27 +230,195 @@ function render3D(){const t=T[lang];const people=scoped();const anc=ancestors(ce
   cv.onwheel=e=>{e.preventDefault();zoom*=e.deltaY<0?1.1:0.9;draw();};
 }
 /* ---------- Timeline + alive slider ---------- */
+let timelineYear=1900;
 function renderTimeline(){const t=T[lang];const people=scoped();const ids=new Set(people.map(p=>p.id));
   const events=(D.events||[]).filter(e=>!e.people||e.people.some(id=>ids.has(id))).sort((a,b)=>a.year-b.year);
-  $('#view-timeline').innerHTML=`<p><label>${t.alive} <b id="alive-year">1900</b></label><br>
-   <input id="alive-range" type="range" min="1560" max="2026" value="1900"></p><div id="alive-out"></div>
+  $('#view-timeline').innerHTML=`<section class="history">
+    <div class="history-controls"><label for="alive-range">${lang==='nl'?'Nederland in':'The Netherlands in'} <b id="alive-year"></b></label>
+    <input id="alive-range" type="range" min="1560" max="2026" value="${timelineYear}"></div>
+    <div id="history-context" aria-live="polite"></div></section>
+    <h3 id="year-heading"></h3><div id="alive-out"></div>
    <div class="tl" style="margin-top:2rem">${events.map(e=>`<div><b>${e.year}</b> — ${esc(lang==='nl'?e.nl:e.en)}</div>`).join('')}</div>`;
   const upd=()=>{const y=+$('#alive-range').value;$('#alive-year').textContent=y;
-    const alive=people.filter(p=>{const b=parseInt(yr(p.birth)),d=p.death?parseInt(yr(p.death)):2026;return b&&b<=y&&y<=d;});
-    const byPlace={};alive.forEach(p=>{const pl=p.deathPlace||p.birthPlace||'?';(byPlace[pl]=byPlace[pl]||[]).push(p);});
-    $('#alive-out').innerHTML=Object.entries(byPlace).sort((a,b)=>b[1].length-a[1].length)
-      .map(([pl,ps])=>`<p><b>${esc(pl)}</b>: ${ps.map(p=>`<a data-person="${p.id}" style="cursor:pointer;text-decoration:underline">${esc(p.name)} (${y-parseInt(yr(p.birth))})</a>`).join(', ')}</p>`).join('')||'<p>—</p>';
+    timelineYear=y;
+    $('#year-heading').textContent=t.alive+' '+y+'?';
+    $('#history-context').innerHTML=dutchHistory(y,lang);
+    const nl=lang==='nl';
+    const recorded=[],uncertain=[];
+    for(const p of people){
+      const birth=parseInt(yr(p.birth)),death=parseInt(yr(p.death));
+      if(!birth||birth>y||/doodgeboren/i.test(p.name))continue;
+      if(death&&death>=y)recorded.push(p);
+      else if(!death&&y-birth<=110)uncertain.push(p);
+    }
+    const links=list=>list.map(p=>`<button data-person="${esc(p.id)}">${esc(p.name)} (${esc(lifespan(p))})</button>`).join(' ');
+    $('#alive-out').innerHTML=`${links(recorded)||'—'}
+      ${uncertain.length?`<details><summary>${nl?'Geen overlijdensjaar bekend':'Death year unknown'} · ${uncertain.length}</summary>
+      <p>${nl?'Mogelijk in leven. Alleen geboorten in de voorgaande 110 jaar.':'Possibly alive. Only births within the preceding 110 years are included.'}</p>
+      ${links(uncertain)}</details>`:''}`;
     document.querySelectorAll('#alive-out [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));};
+  $('#history-context').onclick=e=>{
+    const jump=e.target.closest('button[data-year]');
+    if(!jump)return;
+    $('#alive-range').value=jump.dataset.year;
+    upd();
+    $('#alive-range').focus({preventScroll:true});
+  };
   $('#alive-range').oninput=upd;upd();
 }
 /* ---------- Places ---------- */
-function renderPlaces(){const t=T[lang];const people=scoped();const map=new Map();
-  for(const p of people){for(const pl of [p.birthPlace,p.deathPlace]){if(!pl)continue;
-    if(!map.has(pl))map.set(pl,[]);if(!map.get(pl).includes(p))map.get(pl).push(p);}}
-  const rows=[...map.entries()].sort((a,b)=>b[1].length-a[1].length);
-  $('#view-places').innerHTML=`<p class="hint">${t.placesHint}</p><table><tr><th>${lang==='nl'?'Plaats':'Place'}</th><th>n</th><th></th></tr>
-   ${rows.map(([pl,ps],i)=>`<tr><td><b>${esc(pl)}</b></td><td>${ps.length}</td><td>${ps.slice(0,8).map(p=>`<a data-person="${p.id}" style="cursor:pointer;text-decoration:underline">${esc(p.name)}</a>`).join(', ')}${ps.length>8?' …':''}</td></tr>`).join('')}</table>`;
-  document.querySelectorAll('#view-places [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
+function renderPlaces(){
+  const nl=lang==='nl',places=new Map();
+  for(const p of scoped()){
+    for(const place of new Set([p.birthPlace,p.deathPlace])){
+      if(!place)continue;
+      if(!places.has(place))places.set(place,[]);
+      places.get(place).push(p);
+    }
+  }
+  const rows=[...places].sort(([a,x],[b,y])=>y.length-x.length||a.localeCompare(b,'nl'));
+  const mapped=rows.filter(([name])=>Object.hasOwn(townPoints,name));
+  const view=$('#view-places');
+  view.innerHTML=`
+    <div class="facts-head"><h2>${nl?'Familie op de kaart':'Family on the map'}</h2></div>
+    <div class="atlas">
+      <div>
+        <div class="map-frame">
+          <svg viewBox="0 0 600 700" aria-label="${nl?'Kaart van Nederland':'Map of the Netherlands'}">
+            <g id="provinces">${provincePaths.map(d=>`<path d="${d}"/>`).join('')}</g>
+            <g id="map-labels" aria-hidden="true"></g><g id="pins"></g>
+          </svg>
+          <div class="map-tools">
+            <button data-zoom="2" aria-label="${nl?'Inzoomen':'Zoom in'}">+</button>
+            <button data-zoom=".5" aria-label="${nl?'Uitzoomen':'Zoom out'}">−</button>
+            <button data-zoom="0">${nl?'Overzicht':'Reset'}</button>
+          </div>
+          <output id="map-caption"></output>
+        </div>
+        <p class="map-note">${nl?'De cijfers tellen personen per plaats. Kies een groene groep om in te zoomen. Plaatsen zijn bij benadering weergegeven op een moderne kaart.':'Numbers count people per place. Select a green cluster to zoom in. Locations are approximate on a modern map.'}</p>
+        <small><a href="MAP-LICENSE.txt">GeoNames · CC BY 4.0 / Click That ’Hood · MIT</a></small>
+      </div>
+      <section class="gazetteer">
+        <h3>${nl?'Alle plaatsen':'All places'} · ${rows.length}</h3>
+        <p>${nl?'Ook buitenlandse en onzekere plaatsen staan in de lijst.':'The list includes overseas and uncertain places.'}</p>
+        <input type="search" id="place-search" aria-label="${nl?'Zoek plaats':'Find place'}" placeholder="${nl?'Zoek plaats…':'Find place…'}">
+        <div id="town-list"></div>
+        <div id="town-people" aria-live="polite"></div>
+      </section>
+    </div>`;
+  let selected='',scale=1,cx=300,cy=350;
+  const svg=view.querySelector('svg'),pins=$('#pins'),list=$('#town-list');
+  function drawList(){
+    const q=$('#place-search').value.toLowerCase().trim();
+    list.innerHTML=rows.map(([name,members],i)=>name.toLowerCase().includes(q)?
+      `<button data-index="${i}" aria-pressed="${selected===name}">${esc(name)} <b>${members.length}</b></button>`:'').join('')||(nl?'Geen plaatsen gevonden':'No matches');
+    list.querySelectorAll('button').forEach(button=>button.onclick=()=>choose(rows[button.dataset.index][0]));
+  }
+  function choose(name){
+    selected=name;
+    const point=townPoints[name];
+    if(point){
+      [cx,cy]=point;
+      const distances=mapped.filter(([other])=>other!==name).map(([other])=>{
+        const [x,y]=townPoints[other];
+        return Math.hypot(x-cx,y-cy);
+      });
+      const needed=2**Math.ceil(Math.log2(45/Math.min(...distances)));
+      scale=Math.min(32,Math.max(scale,needed,2));
+    }
+    const members=places.get(name);
+    $('#town-people').innerHTML=`<h3 tabindex="-1">${esc(name)} · ${members.length}</h3>
+      ${point?'':`<small>${nl?'Geen markering op de kaart':'No marker on this map'}</small>`}
+      <div class="member-grid">${members.map(p=>{
+        const dates=[];
+        if(p.birthPlace===name)dates.push('✳ '+yr(p.birth));
+        if(p.deathPlace===name)dates.push('† '+yr(p.death));
+        return `<button data-person="${esc(p.id)}"><strong>${esc(p.name)} ↗</strong><small>${esc(dates.join(' · '))}</small></button>`;
+      }).join('')}</div>`;
+    $('#town-people').querySelectorAll('button').forEach(b=>b.onclick=()=>openPerson(b.dataset.person));
+    drawList();
+    drawMap();
+    const heading=$('#town-people h3');
+    heading.focus({preventScroll:true});
+    heading.scrollIntoView({block:'nearest'});
+  }
+  function zoom(factor,x=cx,y=cy){
+    scale=Math.max(1,Math.min(32,scale*factor));
+    cx=scale===1?300:x;
+    cy=scale===1?350:y;
+    drawMap();
+  }
+  function drawMap(){
+    const project=([x,y])=>[300+(x-cx)*scale,350+(y-cy)*scale];
+    $('#provinces').setAttribute('transform',`translate(300 350) scale(${scale}) translate(${-cx} ${-cy})`);
+    const groups=[];
+    for(const [name,members] of mapped){
+      const [x,y]=project(townPoints[name]);
+      let group=groups.find(g=>Math.hypot(g.x-x,g.y-y)<44);
+      if(!group){group={x,y,names:[],members:new Set()};groups.push(group)}
+      group.names.push(name);
+      members.forEach(p=>group.members.add(p.id));
+    }
+    const anchors=scale===1?['Amsterdam','Brielle','Leiden','Tiel','Roermond','Zwolle','Hoorn','Goes']:
+      [...new Set([selected,...mapped.map(([name])=>name)])].filter(name=>townPoints[name]);
+    const labels=[];
+    for(const name of anchors){
+      const [x,y]=project(townPoints[name]);
+      const width=name.length*9+10;
+      if(x<0||x>600||y<0||y>700||labels.length>=12)continue;
+      for(const [left,top] of [[x+26,y-11],[x-width-26,y-11],[x-width/2,y-48],[x-width/2,y+26]]){
+        if(left<3||left+width>597||top<72||top>628)continue;
+        if(groups.some(g=>g.x>left-23&&g.x<left+width+23&&g.y>top-23&&g.y<top+45))continue;
+        if(labels.some(l=>l.left<left+width&&l.left+l.width>left&&Math.abs(l.top-top)<25))continue;
+        labels.push({left,top,width,name});
+        break;
+      }
+    }
+    $('#map-labels').innerHTML=labels.map(l=>`<text x="${l.left+4}" y="${l.top+17}">${esc(l.name)}</text>`).join('');
+    pins.innerHTML=groups.map(({x,y,names,members},i)=>{
+      if(x<0||y<0||x>600||y>700)return '';
+      const active=names.includes(selected),multi=names.length>1;
+      const title=names.join(' · ');
+      return `<g role="button" tabindex="0" aria-label="${esc(title)} (${members.size})" data-pin="${i}"
+        transform="translate(${x} ${y})" class="pin ${multi?'cluster':''} ${active?'chosen':''}">
+        <title>${esc(title)}</title>
+        <circle r="${multi?21:16}"/><text y="6" text-anchor="middle">${members.size}</text></g>`;
+    }).join('');
+    const caption=$('#map-caption');
+    const resetCaption=()=>caption.textContent=townPoints[selected]?selected: (nl?'Kies een plaats':'Choose a place');
+    resetCaption();
+    for(const pin of pins.children){
+      const group=groups[pin.dataset.pin];
+      pin.onmouseenter=pin.onfocus=()=>caption.textContent=group.names.join(' · ');
+      pin.onmouseleave=pin.onblur=resetCaption;
+      pin.onclick=()=>{
+        if(group.names.length>1&&scale<32){
+          zoom(2,...townPoints[group.names[0]]);
+        }else choose(group.names[0]);
+      };
+      pin.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pin.onclick()}};
+    }
+    view.querySelector('[data-zoom="2"]').disabled=scale===32;
+    view.querySelector('[data-zoom=".5"]').disabled=scale===1;
+  }
+  view.querySelectorAll('[data-zoom]').forEach(button=>button.onclick=()=>zoom(+button.dataset.zoom));
+  $('#place-search').oninput=drawList;
+  let drag;
+  svg.onpointerdown=e=>{
+    if(scale>1&&!e.target.closest('.pin')){
+      svg.setPointerCapture(e.pointerId);
+      drag=[e.clientX,e.clientY,cx,cy];
+    }
+  };
+  svg.onpointermove=e=>{
+    if(!drag)return;
+    const unit=600/svg.getBoundingClientRect().width/scale;
+    cx=Math.min(600,Math.max(0,drag[2]+(drag[0]-e.clientX)*unit));
+    cy=Math.min(700,Math.max(0,drag[3]+(drag[1]-e.clientY)*unit));
+    drawMap();
+  };
+  svg.onlostpointercapture=()=>drag=null;
+  drawMap();drawList();
 }
 /* ---------- Explore / Sources / Summary ---------- */
 function renderCards(view,items){$(view).innerHTML=`<div class="grid">${items.map(c=>`<div class="card">
@@ -260,27 +432,30 @@ function renderSummary(){const chapters=D.chapters||[];
 /* ---------- Facts ---------- */
 let factsScope='all';
 function personFacts(people){
-  const names=new Map(),places=new Map(),ages=[];
-  const count=(map,key)=>map.set(key,(map.get(key)||0)+1);
-  const rank=map=>[...map].sort(([a,x],[b,y])=>y-x||a.localeCompare(b,'nl'));
+  const names=new Map(),places=new Map(),ageByPerson=new Map();
+  function group(map,key,person){
+    if(!map.has(key))map.set(key,[]);
+    map.get(key).push(person);
+  }
+  const rank=map=>[...map].sort(([a,x],[b,y])=>y.length-x.length||a.localeCompare(b,'nl'));
   function fullDate(s){
     if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;
     const date=new Date(s);
     return Number.isFinite(date.valueOf())&&date.toISOString().startsWith(s);
   }
   for(const p of people){
-    if(p.birthPlace)count(places,p.birthPlace);
+    if(p.birthPlace)group(places,p.birthPlace,p);
     if(/doodgeboren/i.test(p.name))continue;
     const first=p.name.trim().split(/[\s/]/)[0];
-    if(first&&!/^(N\.N\.|NN|Onbekend|Unknown)$/i.test(first))count(names,first);
+    if(first&&!/^(N\.N\.|NN|Onbekend|Unknown)$/i.test(first))group(names,first,p);
     if(fullDate(p.birth)&&fullDate(p.death)&&p.death>=p.birth){
       const years=Number(yr(p.death))-Number(yr(p.birth));
-      ages.push(years-Number(p.death.slice(5)<p.birth.slice(5)));
+      ageByPerson.set(p,years-Number(p.death.slice(5)<p.birth.slice(5)));
     }
   }
-  ages.sort((a,b)=>a-b);
+  const ages=[...ageByPerson.values()].sort((a,b)=>a-b);
   const n=ages.length;
-  return {names:rank(names),places:rank(places),ages,
+  return {names:rank(names),places:rank(places),ages,ageByPerson,
     mean:n?ages.reduce((a,b)=>a+b,0)/n:null,
     median:n?(ages[Math.floor((n-1)/2)]+ages[Math.floor(n/2)])/2:null};
 }
@@ -288,18 +463,25 @@ function personFacts(people){
 function renderFacts(){
   const nl=lang==='nl',all=factsScope==='all';
   const people=all?D.people:scoped();
-  const {names,places,ages,mean,median}=personFacts(people);
+  const {names,places,ages,ageByPerson,mean,median}=personFacts(people);
   const format=n=>n==null?'—':n.toLocaleString(lang,{maximumFractionDigits:1});
   const metric=(title,value)=>`<div><dt>${title}</dt><dd>${value}</dd></div>`;
+  const groups=[];
   function chart(title,rows){
-    const max=Math.max(1,...rows.map(row=>row[1]));
-    return `<section><h3>${title}</h3>${rows.map(([label,n])=>`
-      <div class="fact-row"><span>${esc(label)}</span><i style="width:${100*n/max}%"></i><b>${n}</b></div>`).join('')||'—'}</section>`;
+    const max=Math.max(1,...rows.map(([,members])=>members.length));
+    const buttons=rows.map(([label,members])=>{
+      const key=groups.push({title,label,members})-1;
+      const n=members.length;
+      return `<button class="fact-row" data-group="${key}" aria-controls="fact-members"
+        aria-expanded="false" ${n?'':'disabled'}><span>${esc(label)}</span>
+        <i style="width:${100*n/max}%"></i><b>${n}</b></button>`;
+    });
+    return `<section><h3>${title}</h3>${buttons.join('')||'—'}</section>`;
   }
   const bands=[0,1,20,40,60,80,100];
   const distribution=bands.map((lo,i)=>{
     const hi=bands[i+1]??Infinity;
-    return [lo===0?'< 1':lo===100?'100+':lo+'–'+(hi-1),ages.filter(a=>a>=lo&&a<hi).length];
+    return [lo===0?'< 1':lo===100?'100+':lo+'–'+(hi-1),people.filter(p=>ageByPerson.get(p)>=lo&&ageByPerson.get(p)<hi)];
   });
   const selected=esc($('#center-select').selectedOptions[0].text);
   $('#view-facts').innerHTML=`
@@ -315,15 +497,53 @@ function renderFacts(){
       ${metric(nl?'Gemiddelde leeftijd bij overlijden':'Mean age at death',format(mean))}
       ${metric(nl?'Mediane leeftijd bij overlijden':'Median age at death',format(median))}
     </dl>
+    <p class="fact-tip">${nl?'Kies een balk om te zien wie erbij hoort.':'Select a bar to see the people behind it.'}</p>
     <div class="facts-charts">
       ${chart(nl?'Meest voorkomende voornamen':'Most common first names',names.slice(0,8))}
       ${chart(nl?'Leeftijd bij overlijden':'Age at death',distribution)}
       ${chart(nl?'Geboorteplaatsen':'Birthplaces',places.slice(0,8))}
     </div>
+    <section id="fact-members" hidden aria-labelledby="group-title"></section>
     <p>${nl?
       `Leeftijd in voltooide jaren voor ${ages.length} van de ${people.length} personen met volledige geboorte- en overlijdensdatums. Doodgeborenen zijn uitgesloten van de leeftijds- en naamtellingen. We tellen de eerste vermelde voornaam. Spellingvarianten blijven apart. Alle zekerheidsniveaus tellen mee.`:
       `Age in completed years for ${ages.length} of ${people.length} people with full birth and death dates. Stillbirths are excluded from age and name counts. We count the first listed given name and keep spelling variants separate. All confidence levels are included.`}</p>`;
-  $('#view-facts select').onchange=e=>{factsScope=e.target.value;renderFacts()};
+  const results=$('#fact-members');
+  let active;
+  function closeGroup(){
+    $('#panel').hidden=true;
+    results.hidden=true;
+    active.setAttribute('aria-expanded','false');
+    active.focus();
+    active=null;
+  }
+  for(const button of document.querySelectorAll('.fact-row')){
+    button.onclick=()=>{
+      $('#panel').hidden=true;
+      if(button===active)return closeGroup();
+      active?.setAttribute('aria-expanded','false');
+      active=button;
+      button.setAttribute('aria-expanded','true');
+      const {title,label,members}=groups[button.dataset.group];
+      const list=[...members].sort((a,b)=>(a.birth||'9999').localeCompare(b.birth||'9999'));
+      results.innerHTML=`<button class="close-group">↑ ${nl?'Terug naar grafieken':'Back to charts'}</button>
+        <h3 id="group-title" tabindex="-1">${title} · ${esc(label)} (${list.length})</h3>
+        <div class="member-grid">${list.map(p=>{
+          const age=ageByPerson.get(p);
+          const years=age==null?'':' · '+age+' '+(nl?'jaar':age===1?'year':'years');
+          return `<button data-profile="${esc(p.id)}"><strong>${esc(p.name)} ↗</strong>
+            <small>${esc(lifespan(p))}${years}</small></button>`;
+        }).join('')}</div>`;
+      results.hidden=false;
+      $('.close-group').onclick=closeGroup;
+      results.querySelectorAll('[data-profile]').forEach(link=>{
+        link.onclick=()=>{openPerson(link.dataset.profile);$('#panel-close').focus()};
+      });
+      $('#group-title').focus({preventScroll:true});
+      results.scrollIntoView({block:'nearest'});
+      if(results.getBoundingClientRect().top<0)results.scrollIntoView();
+    };
+  }
+  $('#view-facts select').onchange=e=>{$('#panel').hidden=true;factsScope=e.target.value;renderFacts()};
 }
 
 /* ---------- Shell ---------- */

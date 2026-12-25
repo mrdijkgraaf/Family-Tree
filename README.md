@@ -55,6 +55,8 @@ the repo, Pages publishes automatically.
 | `index.html` | Shell: passcode gate, header, tabs |
 | `style.css` | All styling |
 | `app.js` | All views/rendering; UI strings NL/EN at top in `T` |
+| `history.js` | Selected Dutch historical periods, conflicts and events for the timeline |
+| `netherlands.js`, `MAP-LICENSE.txt` | Local map geometry, settlement coordinates and attribution |
 | `data.js` | **Generated** — do not hand-edit |
 | `data-dijkgraaf.json` etc. | People per branch — **edit these** |
 | `curated.json` | Timeline events, Ontdek cards, sources, summary chapters |
@@ -73,7 +75,7 @@ Append to the right `data-<branch>.json`:
 Branches: `dijkgraaf`, `jansen`, `dejong`, `florijn` (colour + Pia/Robbert
 scoping follow from the ancestor graph, so parent links matter most).
 Then run `python3 make_data.py` — it reports dangling father/mother/spouse
-ids. Check `node --check app.js && node --check data.js`.
+ids. Check `node --check app.js && node --check data.js && node --check history.js && node --check netherlands.js`.
 
 ### Add an event / card / source / chapter
 Edit `curated.json` (`events`, `connections`, `sources`, `chapters`), each
