@@ -63,17 +63,41 @@ function changeCentre(id,back=false){
   render();
 }
 function openPerson(id){const p=byId.get(id);if(!p)return;const t=T[lang];
-  const link=x=>x&&byId.has(x)?`<a data-person="${x}">${esc(byId.get(x).name)}</a>`:'—';
+  const link=x=>x&&byId.has(x)?`<button data-person="${esc(x)}">${esc(byId.get(x).name)}</button>`:'—';
   const kids=D.people.filter(c=>c.father===id||c.mother===id);
-  $('#panel').innerHTML=`<button id="panel-close" aria-label="Sluiten">×</button>
+  const siblings=D.people.filter(c=>c.id!==id&&((p.father&&c.father===p.father)||(p.mother&&c.mother===p.mother)));
+  const events=(D.events||[]).filter(e=>e.people?.includes(id)).sort((a,b)=>a.year-b.year);
+  for(const [field,label] of [['birth',t.born],['death',t.died]]){
+    if(!p[field])continue;
+    const date=String(p[field]);
+    const year=Number(date.match(/\d{4}/)?.[0]);
+    if(year)events.push({year,display:date,[lang]:[label,p[field+'Place']].filter(Boolean).join(' · ')});
+  }
+  events.sort((a,b)=>a.year-b.year);
+  const note=lang==='nl'?(p.noteNL||p.noteEN):(p.noteEN||p.noteNL);
+  const sections=[tr('Profiel','Profile'),tr('Familie','Family'),t.tabs.timeline];
+  $('#panel').innerHTML=`<button id="panel-close" aria-label="${tr('Sluiten','Close')}">×</button>
    <span class="badge" style="border-color:${COL[p.branch]};color:${COL[p.branch]}">${esc(t.branches[p.branch]||p.branch)}</span>
    <span class="badge">${esc((CONF[p.confidence]||CONF.Unknown)[lang])}</span>
-   <h2>${esc(p.name)}</h2><p><b>${lifespan(p)}</b></p>
-   <p>${t.born}: ${esc(p.birth||'?')} ${esc(p.birthPlace||'')}<br>${t.died}: ${esc(p.death||'—')} ${esc(p.deathPlace||'')}
-   ${p.occ?`<br>${t.occ}: ${esc(p.occ)}`:''}</p>
-   <p>${t.father}: ${link(p.father)}<br>${t.mother}: ${link(p.mother)}<br>${t.spouse}: ${link(p.spouse)}
-   ${kids.length?`<br>${t.children}: ${kids.map(k=>link(k.id)).join(', ')}`:''}</p>
-   <p>${esc(lang==='nl'?(p.noteNL||p.noteEN||''):(p.noteEN||p.noteNL||''))}</p>`;
+   <h2>${esc(p.name)}</h2><p>${esc(lifespan(p))}</p>
+   <div class="profile-tabs">${sections.map((label,i)=>`<button aria-pressed="${i===0}">${label}</button>`).join('')}</div>
+   <section><p>${t.born}: ${esc(p.birth||'?')} ${esc(p.birthPlace||'')}<br>${t.died}: ${esc(p.death||'—')} ${esc(p.deathPlace||'')}
+   ${p.occ?`<br>${t.occ}: ${esc(p.occ)}`:''}</p>${note?`<p>${esc(note)}</p>`:''}</section>
+   <section hidden><p>${t.father}: ${link(p.father)}<br>${t.mother}: ${link(p.mother)}<br>${t.spouse}: ${link(p.spouse)}</p>
+   ${kids.length?`<p>${t.children}<br>${kids.map(k=>link(k.id)).join('<br>')}</p>`:''}
+   ${siblings.length?`<p>${tr('Gedeelde ouder','Shared parent')}<br>${siblings.map(k=>link(k.id)).join('<br>')}</p>`:''}</section>
+   <section hidden>${events.map(e=>`<p><b>${esc(e.display||e.year)}</b><br>${esc(e[lang])}</p>`).join('')||`<p>${tr('Geen gekoppelde gebeurtenissen.','No linked events.')}</p>`}</section>`;
+  const switches=$('#panel').querySelectorAll('.profile-tabs button');
+  switches.forEach((b,i)=>b.onclick=()=>{
+    switches.forEach((item,j)=>item.setAttribute('aria-pressed',String(i===j)));
+    $('#panel').querySelectorAll('section').forEach((section,j)=>section.hidden=i!==j);
+  });
+  const focus=document.createElement('button');
+  focus.className='focus-tree';
+  focus.textContent=lang==='nl'?'Toon in stamboom':'View in tree';
+  focus.onclick=()=>{tab='fan';changeCentre(id,id===centerId)};
+  $('#panel h2').after(focus);
+  $('#panel').scrollTop=0;
   $('#panel').hidden=false;
   const opener=document.activeElement;
   $('#panel-close').onclick=()=>{
@@ -85,8 +109,8 @@ function openPerson(id){const p=byId.get(id);if(!p)return;const t=T[lang];
 function legend(people){const t=T[lang];const used=[...new Set(people.map(p=>p.branch))];
   return `<div class="legend">${used.map(b=>`<span><span class="dot" style="background:${COL[b]}"></span>${esc(t.branches[b]||b)}</span>`).join('')}</div>`;}
 /* ---------- Fan chart ---------- */
-let wideFan=false;
-try{wideFan=localStorage.getItem('family-fan-shape')==='wide'}catch{}
+let wideFan=true;
+try{wideFan=localStorage.getItem('family-fan-shape')!=='circle'}catch{}
 const pastel={dijkgraaf:'#dbc9ad',jansen:'#afd6ac',dejong:'#abc9dc',florijn:'#dfb5b4'};
 function renderFan(){const t=T[lang];const people=scoped();
   // Allocate outer arcs by recorded leaves so a deep line stays selectable.
@@ -101,14 +125,17 @@ function renderFan(){const t=T[lang];const people=scoped();
   }
   const root=measure(centerId),cx=420,cy=420;
   const hub=wideFan?62:(centerId===homeId?83:65);
-  const step=(410-hub)/Math.max(1,line.length-1);
+
   const oldest=line.at(-1),nl=lang==='nl';
   const status=p=>esc((CONF[p.confidence]||CONF.Unknown)[lang]);
   const palette=wideFan?pastel:COL;
   const view=$('#view-fan');
   view.classList.toggle('wide-fan',wideFan);
+  const limit=Math.min(generationLimit,line.length);
+  const step=(410-hub)/Math.max(1,limit-1);
   let segs='';
   function seg(node,gen,a0,a1){const {p,father,mother}=node,id=p.id;
+    if(gen>=limit)return;
     const r0=gen===0?0:hub+(gen-1)*step,r1=gen===0?hub:hub+gen*step;
     const pt=(r,a)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
     if(gen===0){
@@ -126,7 +153,11 @@ function renderFan(){const t=T[lang];const people=scoped();
       const label=wideFan?(gen<=3?(id==='pia-de-jong'?'Pia':p.name.split(' ')[0]):'?'):gen>4?yr(p.birth):p.name.split(' ').at(-1);
       const angle=mid*180/Math.PI;
       const rotation=angle+90+(Math.sin(mid)>0?180:0);
-      if(label!=='?' && r*(a1-a0)>label.length*7+6){
+      if(wideFan && gen>3){
+        const name=p.name.split(' ')[0];
+        const size=Math.min(9,step*.56,(r*(a1-a0)-3)/(name.length*.62));
+        if(size>1.3)segs+=`<text class="outer-name" visibility="hidden" data-size="${size}" x="${tx}" y="${ty}" dominant-baseline="middle" text-anchor="middle" font-size="${size}" transform="rotate(${rotation} ${tx} ${ty})">${esc(name)}</text>`;
+      }else if(label!=='?' && r*(a1-a0)>label.length*7+6){
         segs+=`<text x="${tx}" y="${ty}" dominant-baseline="middle" text-anchor="middle" style="fill:${!wideFan&&gen<=4?'#fff':'#18261f'}" font-size="${wideFan?Math.min(15,step*.65):12}" transform="rotate(${rotation} ${tx} ${ty})">${esc(label)}</text>`;
       }
     }
@@ -174,6 +205,7 @@ function renderFan(){const t=T[lang];const people=scoped();
       $('.fan-shape [aria-pressed=true]').focus({preventScroll:true});
     };
   });
+  installFan(view,line.length,limit);
   const tip=$('.fan-tip');
   function showTip(el,x,y){
     tip.textContent=el.getAttribute('aria-label');
@@ -202,6 +234,7 @@ function renderFan(){const t=T[lang];const people=scoped();
     };
     el.onblur=el.onpointerleave=()=>{tip.hidden=true};
     el.onclick=()=>{tip.hidden=true;person.id===centerId?openPerson(centerId):changeCentre(person.id)};
+    el.oncontextmenu=e=>{e.preventDefault();tip.hidden=true;openPerson(person.id)};
     el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.onclick()}};
   });
 }
@@ -278,7 +311,7 @@ function renderTimeline(){const t=T[lang];const people=scoped();const ids=new Se
     <input id="alive-range" type="range" min="1560" max="2026" value="${timelineYear}"></div>
     <div id="history-context" aria-live="polite"></div></section>
     <h3 id="year-heading"></h3><div id="alive-out"></div>
-   <div class="tl" style="margin-top:2rem">${events.map(e=>`<div><b>${e.year}</b> — ${esc(lang==='nl'?e.nl:e.en)}</div>`).join('')}</div>`;
+   <div class="tl" style="margin-top:2rem">${events.map(e=>`<article><button data-date="${e.year}">${e.year}</button><p>${esc(lang==='nl'?e.nl:e.en)}</p></article>`).join('')}</div>`;
   const upd=()=>{const y=+$('#alive-range').value;$('#alive-year').textContent=y;
     timelineYear=y;
     $('#year-heading').textContent=t.alive+' '+y+'?';
@@ -305,6 +338,9 @@ function renderTimeline(){const t=T[lang];const people=scoped();const ids=new Se
     $('#alive-range').focus({preventScroll:true});
   };
   $('#alive-range').oninput=upd;upd();
+  document.querySelectorAll('[data-date]').forEach(b=>b.onclick=()=>{
+    $('#alive-range').value=b.dataset.date;upd();window.scrollTo(0,0);
+  });
 }
 /* ---------- Places ---------- */
 function renderPlaces(){
@@ -320,7 +356,7 @@ function renderPlaces(){
   const mapped=rows.filter(([name])=>Object.hasOwn(townPoints,name));
   const view=$('#view-places');
   view.innerHTML=`
-    <div class="facts-head"><h2>${nl?'Familie op de kaart':'Family on the map'}</h2></div>
+    <button id="places-toggle" aria-expanded="false">${nl?'Alle plaatsen':'All places'} · ${rows.length}</button>
     <div class="atlas">
       <div>
         <div class="map-frame">
@@ -338,7 +374,7 @@ function renderPlaces(){
         <p class="map-note">${nl?'De cijfers tellen personen per plaats. Kies een groene groep om in te zoomen. Plaatsen zijn bij benadering weergegeven op een moderne kaart.':'Numbers count people per place. Select a green cluster to zoom in. Locations are approximate on a modern map.'}</p>
         <small><a href="MAP-LICENSE.txt">GeoNames · CC BY 4.0 / Click That ’Hood · MIT</a></small>
       </div>
-      <section class="gazetteer">
+      <section class="gazetteer" hidden><button class="close-places" aria-label="${nl?'Sluiten':'Close'}">×</button>
         <h3>${nl?'Alle plaatsen':'All places'} · ${rows.length}</h3>
         <p>${nl?'Ook buitenlandse en onzekere plaatsen staan in de lijst.':'The list includes overseas and uncertain places.'}</p>
         <input type="search" id="place-search" aria-label="${nl?'Zoek plaats':'Find place'}" placeholder="${nl?'Zoek plaats…':'Find place…'}">
@@ -354,7 +390,15 @@ function renderPlaces(){
       `<button data-index="${i}" aria-pressed="${selected===name}">${esc(name)} <b>${members.length}</b></button>`:'').join('')||(nl?'Geen plaatsen gevonden':'No matches');
     list.querySelectorAll('button').forEach(button=>button.onclick=()=>choose(rows[button.dataset.index][0]));
   }
+  function showPlaces(open){
+    $('.gazetteer').hidden=!open;
+    $('#places-toggle').setAttribute('aria-expanded',String(open));
+    if(open)$('.gazetteer').scrollTop=0;
+  }
+  $('#places-toggle').onclick=()=>showPlaces($('.gazetteer').hidden);
+  $('.close-places').onclick=()=>showPlaces(false);
   function choose(name){
+    showPlaces(true);
     selected=name;
     const point=townPoints[name];
     if(point){
@@ -452,12 +496,19 @@ function renderPlaces(){
   };
   svg.onpointermove=e=>{
     if(!drag)return;
-    const unit=600/svg.getBoundingClientRect().width/scale;
+    const unit=1/svg.getScreenCTM().a/scale;
     cx=Math.min(600,Math.max(0,drag[2]+(drag[0]-e.clientX)*unit));
     cy=Math.min(700,Math.max(0,drag[3]+(drag[1]-e.clientY)*unit));
     drawMap();
   };
   svg.onlostpointercapture=()=>drag=null;
+  svg.onwheel=e=>{
+    e.preventDefault();
+    const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+    const next=Math.max(1,Math.min(32,scale*(e.deltaY<0?1.25:.8)));
+    const shift=1/scale-1/next;
+    zoom(next/scale,Math.min(600,Math.max(0,cx+(pt.x-300)*shift)),Math.min(700,Math.max(0,cy+(pt.y-350)*shift)));
+  };
   drawMap();drawList();
 }
 /* ---------- Explore / Sources / Summary ---------- */
@@ -605,12 +656,11 @@ function render(){document.documentElement.lang=lang;const t=T[lang];const peopl
   picker.value=centerId;
   $('#lang-nl').classList.toggle('on',lang==='nl');$('#lang-en').classList.toggle('on',lang==='en');
   const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['facts',lang==='nl'?'Feiten':'Facts'],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['sources',t.tabs.sources],['summary',t.tabs.summary]];
-  $('#tabs').innerHTML=tabDefs.map(([id,label])=>`<button data-tab="${id}" class="${tab===id?'on':''}">${label}</button>`).join('');
-  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render();});
-  for(const id of ['fan','classic','3d','facts','timeline','places','explore','sources','summary'])
+  navigation(tabDefs);
+  for(const id of ['artifacts','fan','classic','3d','facts','timeline','places','explore','sources','summary'])
     $('#view-'+id).hidden=!(tab===id||(tab==='d3'&&id==='3d'));
   $('#footer').textContent=t.footer;setHash();
-  if(tab==='fan')renderFan();else if(tab==='classic')renderClassic();else if(tab==='d3')render3D();
+  if(tab==='artifacts')gallery();else if(tab==='fan')renderFan();else if(tab==='classic')renderClassic();else if(tab==='d3')render3D();
   else if(tab==='facts')renderFacts();else if(tab==='timeline')renderTimeline();else if(tab==='places')renderPlaces();
   else if(tab==='explore')renderCards('#view-explore',D.connections||[]);
   else if(tab==='sources')renderCards('#view-sources',D.sources||[]);
@@ -629,8 +679,8 @@ $('#lang-en').onclick=()=>{lang='en';render();};
 $('#center-select').onchange=e=>changeCentre(e.target.value);
 $('#search').oninput=e=>{const q=e.target.value.toLowerCase().trim();const box=$('#search-results');
   if(q.length<2){box.innerHTML='';return;}
-  const hits=scoped().filter(p=>p.name.toLowerCase().includes(q)).slice(0,12);
-  box.innerHTML=hits.map(p=>`<button data-id="${p.id}">${esc(p.name)} <small>${lifespan(p)}</small></button>`).join('');
+  const hits=D.people.filter(p=>p.name.toLowerCase().includes(q)).slice(0,12);
+  box.innerHTML=hits.map(p=>`<button data-id="${p.id}">${esc(p.name)} <small>${lifespan(p)}</small></button>`).join('')||'<p>'+(lang==='nl'?'Geen resultaten':'No matches')+'</p>';
   box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.innerHTML='';openPerson(b.dataset.id);});};
 /* ---------- Passcode gate ---------- */
 async function sha256(s){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));

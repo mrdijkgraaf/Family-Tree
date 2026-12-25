@@ -30,3 +30,8 @@ SOFTWARE.
 Password screen: Nicolaas Stampioen, Kaart van de generale dijkage van Voorne
 (1661), public domain. Resized and encoded as WebP for local delivery.
 https://commons.wikimedia.org/wiki/File:Kaart_van_de_generale_dijkage_van_Voorne_(1661)_Nicolaas_Stampioen.jpg
+
+Archive gallery. Public domain maps, resized for local WebP delivery.
+https://commons.wikimedia.org/wiki/File:Blaeu_1645_-_Delflandia_Schielandia_et_insulae_trans_Mosam_illis_objacentes_ut_Voorna_Overflackea_Goerea_Yeslmonda_etc.jpg
+https://commons.wikimedia.org/wiki/File:Brielle_1649_Blaeu_HR%C2%B2.JPG
+https://commons.wikimedia.org/wiki/File:Atlas_de_Wit_1698-pl024-Brielle-KB_PPN_145205088.jpg

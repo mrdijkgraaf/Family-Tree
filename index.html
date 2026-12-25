@@ -31,7 +31,8 @@
     <h1 id="site-title"><a id="home-link" href="#nl-matthijs">Dijkgraaf <em>&amp; de Jong</em></a></h1>
     <p id="site-sub"></p>
   </div>
-  <div class="controls">
+  <button id="options" aria-expanded="false" aria-controls="settings">⌄</button>
+  <div class="controls" id="settings" hidden>
     <label><span id="center-label">Middelpunt</span>
       <select id="center-select">
         <option value="matthijs-dijkgraaf">Matthijs</option>
@@ -42,12 +43,19 @@
     <div class="lang" role="group" aria-label="Taal / Language">
       <button id="lang-nl" class="on">NL</button><button id="lang-en">EN</button>
     </div>
-    <input id="search" type="search" placeholder="Zoek persoon…">
-    <div id="search-results"></div>
+    <div id="more"></div>
   </div>
+  <div class="find">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+    <input id="search" aria-label="Zoeken / Search" type="search" placeholder="Zoek persoon…">
+    <kbd>⌘ K</kbd><div id="search-results"></div>
+  </div>
+  <button id="add-file">+</button>
+  <input id="file-picker" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden>
   <nav id="tabs"></nav>
 </header>
 <main>
+  <section id="view-artifacts" class="view" hidden></section>
   <section id="view-fan" class="view"></section>
   <section id="view-classic" class="view" hidden></section>
   <section id="view-3d" class="view" hidden></section>
@@ -58,12 +66,14 @@
   <section id="view-sources" class="view" hidden></section>
   <section id="view-summary" class="view" hidden></section>
 </main>
+<dialog id="viewer"></dialog>
 <aside id="panel" hidden></aside>
 <footer id="footer"></footer>
 </div>
 <script src="data.js"></script>
 <script src="netherlands.js"></script>
 <script src="history.js"></script>
+<script src="workspace.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
