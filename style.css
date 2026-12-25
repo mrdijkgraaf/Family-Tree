@@ -176,3 +176,19 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 .facts-head select{max-width:100%}
 #home-link{color:inherit;text-decoration:none}
 #home-link:hover,#home-link:focus-visible{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+
+/* Alternate ancestor fan */
+.fan-shape{display:inline-flex;gap:3px;padding:4px;border:1px solid var(--line);border-radius:40px;background:var(--card);color:var(--ink);font:500 14px system-ui;cursor:pointer;margin-bottom:16px}
+.fan-shape button{background:none;border:0;color:inherit;cursor:pointer;font:inherit;padding:7px 16px;border-radius:30px}
+.fan-shape button[aria-pressed=true]{background:var(--ink);color:white}
+#view-fan.wide-fan:not([hidden]){display:flex;flex-direction:column;align-items:center}
+.wide-fan .intro{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;padding:0 0 14px}
+.wide-fan .intro :is(.legend,.kicker,p,h2){display:none}
+.wide-fan .intro :is(.fan-shape,.lineage,.fan-back){margin:0}
+.wide-fan .lineage{max-width:min(100%,440px)}
+#view-fan.wide-fan .intro :is(.detail,.fan-back){border-radius:30px;padding:11px 16px}
+#view-fan.wide-fan svg{max-height:66vh}
+.wide-fan .fan-seg{stroke:#fffaf0;stroke-width:.7}
+.wide-fan .fan-seg:hover,.wide-fan .fan-seg:focus-visible{stroke:var(--ink);stroke-width:1.6;opacity:1}
+.wide-fan circle.fan-seg{fill:var(--ink)}
+.fan-tip{position:fixed;z-index:10;pointer-events:none;color:white;background:#2c302b;border-radius:20px;padding:9px 16px;font:14px/1.35 system-ui;max-width:calc(100vw - 12px);box-shadow:0 4px 12px #0001}
