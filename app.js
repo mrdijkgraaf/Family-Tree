@@ -461,8 +461,8 @@ function personFacts(people){
 }
 
 function renderFacts(){
-  const nl=lang==='nl',all=factsScope==='all';
-  const people=all?D.people:scoped();
+  const nl=lang==='nl',all=factsScope==='all',direct=factsScope==='direct';
+  const people=all?D.people:direct?[...ancestors(centerId).values()].map(entry=>entry.p):scoped();
   const {names,places,ages,ageByPerson,mean,median}=personFacts(people);
   const format=n=>n==null?'—':n.toLocaleString(lang,{maximumFractionDigits:1});
   const metric=(title,value)=>`<div><dt>${title}</dt><dd>${value}</dd></div>`;
@@ -488,9 +488,11 @@ function renderFacts(){
     <div class="facts-head"><h2>${nl?'De familie in cijfers':'Family facts'}</h2>
       <select aria-label="${nl?'Bereik':'Scope'}">
         <option value="all" ${all?'selected':''}>${nl?'Hele stamboom':'Whole tree'}</option>
-        <option value="selection" ${all?'':'selected'}>${nl?'Huidige selectie':'Current selection'} · ${selected}</option>
+        <option value="direct" ${direct?'selected':''}>${nl?'Directe lijn':'Direct line'} · ${selected}</option>
+        <option value="selection" ${factsScope==='selection'?'selected':''}>${nl?'Huidige selectie':'Current selection'} · ${selected}</option>
       </select>
     </div>
+    ${direct?`<p>${nl?`${selected} en alle voorouders via beide ouders. Iedere persoon telt één keer.`:`${selected} and ancestors on both sides. Each person is counted once.`}</p>`:''}
     <dl class="facts-stats">
       ${metric(nl?'Personen':'People',people.length)}
       ${metric(nl?'Verschillende voornamen':'Distinct first names',names.length)}
@@ -543,7 +545,7 @@ function renderFacts(){
       if(results.getBoundingClientRect().top<0)results.scrollIntoView();
     };
   }
-  $('#view-facts select').onchange=e=>{$('#panel').hidden=true;factsScope=e.target.value;renderFacts()};
+  $('#view-facts select').onchange=e=>{$('#panel').hidden=true;factsScope=e.target.value;renderFacts();$('#view-facts select').focus({preventScroll:true})};
 }
 
 /* ---------- Shell ---------- */
