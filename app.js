@@ -2,7 +2,7 @@
 /* Family Tree standalone app. Data lives in data.js (window.FAMILY_DATA).
    Passcode gate: SHA-256 hash only. This is a polite lock, not security —
    see README.md. Use Cloudflare Access for real protection. */
-const PASS_HASH='464fe49659f1515a21b098f7003f915dd7adbcf18b08738327af4dfbb2f14a04';
+const PASS_HASH='1cd19bc29c259f99521f1a3413fa6d733ff6673d39a68f0a329370f1c4eb6210';
 const D=window.FAMILY_DATA;
 const byId=new Map(D.people.map(p=>[p.id,p]));
 let lang=(location.hash.match(/en/)||[])[0]?'en':'nl';
