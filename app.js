@@ -64,34 +64,64 @@ function legend(people){const t=T[lang];const used=[...new Set(people.map(p=>p.b
   return `<div class="legend">${used.map(b=>`<span><span class="dot" style="background:${COL[b]}"></span>${esc(t.branches[b]||b)}</span>`).join('')}</div>`;}
 /* ---------- Fan chart ---------- */
 function renderFan(){const t=T[lang];const people=scoped();
-  const maxGen=7,cx=420,cy=420,R=400;
+  // Allocate outer arcs by recorded leaves so a deep line stays selectable.
+  let line=[];
+  function measure(id,path=[]){
+    const p=byId.get(id);
+    if(!p||path.includes(p))return null;
+    const chain=path.concat(p);
+    if(chain.length>line.length)line=chain;
+    const father=measure(p.father,chain),mother=measure(p.mother,chain);
+    return {p,father,mother,size:Math.max(1,(father?.size||0)+(mother?.size||0))};
+  }
+  const root=measure(centerId),cx=420,cy=420;
+  const step=350/Math.max(1,line.length-1);
+  const oldest=line.at(-1),nl=lang==='nl';
+  const status=p=>esc((CONF[p.confidence]||CONF.Unknown)[lang]);
   let segs='';
-  function seg(id,gen,a0,a1){const p=byId.get(id);if(!p||gen>maxGen)return;
-    const r0=gen===0?0:60+(gen-1)*52,r1=gen===0?60:60+gen*52;
+  function seg(node,gen,a0,a1){const {p,father,mother}=node,id=p.id;
+    const r0=gen===0?0:60+(gen-1)*step,r1=gen===0?60:60+gen*step;
     const pt=(r,a)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
     if(gen===0){segs+=`<circle class="fan-seg" data-id="${id}" cx="${cx}" cy="${cy}" r="60" fill="${COL[p.branch]}"/><text x="${cx}" y="${cy}" text-anchor="middle" font-size="15" fill="#fff" style="fill:#fff">${esc(p.name.split(' ')[0])}</text>`;}
     else{const [x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0,a1),[x3,y3]=pt(r0,a0);
       const large=(a1-a0)>Math.PI?1:0;
-      segs+=`<path class="fan-seg" data-id="${id}" fill="${COL[p.branch]}" fill-opacity="${1-gen*0.09}" d="M${x0},${y0} A${r1},${r1} 0 ${large} 1 ${x1},${y1} L${x2},${y2} A${r0},${r0} 0 ${large} 0 ${x3},${y3} Z"><title>${esc(p.name)} ${lifespan(p)}</title></path>`;
-      if(a1-a0>0.16&&gen<=4){const mid=(a0+a1)/2,[tx,ty]=pt((r0+r1)/2,mid);
-        segs+=`<text x="${tx}" y="${ty}" text-anchor="middle" style="fill:${gen<=2?'#fff':'#18261f'}" font-size="${gen<3?13:10}" transform="rotate(${mid*180/Math.PI+(Math.cos(mid)<0?180:0)} ${tx} ${ty})" pointer-events="none">${esc(p.name.split(' ').slice(-1)[0])}</text>`;}}
-    const mid=(a0+a1)/2;
-    if(p.father)seg(p.father,gen+1,a0,mid);
-    if(p.mother)seg(p.mother,gen+1,mid,a1);
+      segs+=`<path class="fan-seg" data-id="${id}" fill="${COL[p.branch]}" fill-opacity="${1-gen*0.63/Math.max(1,line.length-1)}" d="M${x0},${y0} A${r1},${r1} 0 ${large} 1 ${x1},${y1} L${x2},${y2} A${r0},${r0} 0 ${large} 0 ${x3},${y3} Z"><title>${esc(p.name)} ${lifespan(p)}</title></path>`;
+      const mid=(a0+a1)/2,r=(r0+r1)/2,[tx,ty]=pt(r,mid);
+      const label=gen>4?yr(p.birth):p.name.split(' ').at(-1);
+      const angle=mid*180/Math.PI;
+      const rotation=angle+90+(Math.sin(mid)>0?180:0);
+      if(label!=='?' && r*(a1-a0)>label.length*7+6){
+        segs+=`<text x="${tx}" y="${ty}" dominant-baseline="middle" text-anchor="middle" style="fill:${gen<=4?'#fff':'#18261f'}" font-size="12" transform="rotate(${rotation} ${tx} ${ty})">${esc(label)}</text>`;
+      }
+    }
+    const split=gen<2?0.5:(father?.size||0)/node.size;
+    const mid=a0+(a1-a0)*split;
+    if(father)seg(father,gen+1,a0,mid);
+    if(mother)seg(mother,gen+1,mid,a1);
   }
-  seg(centerId,0,-Math.PI,Math.PI);
+  seg(root,0,-Math.PI,Math.PI);
   $('#view-fan').innerHTML=`<div class="intro">
   <div class="kicker">${lang==='nl'?'Kwartierstaat':'Ancestor chart'} &nbsp; / &nbsp; ${people.length} ${lang==='nl'?'personen':'people'}</div>
   <h2>${lang==='nl'?'De familie van':'The family of'}<br><em>${esc(byId.get(centerId).name.split(' ').find(n=>['Matthijs','Pia','Robbert'].includes(n))||$('#center-select').selectedOptions[0].text)}</em></h2>
   <p>${lang==='nl'?'Lees de waaier van binnen naar buiten. Elke ring gaat één generatie terug. Kies een naam voor het verhaal erachter.':'Read from the centre outwards. Each ring takes you back one generation. Select a name to read their story.'}</p>
+  <details class="lineage">
+    <summary>${line.length} ${nl?'generaties':'generations'} · ${nl?'tot':'to'} ${esc(oldest.name)} (${oldest.birth?.length===4?'ca. ':''}${yr(oldest.birth)}) · ${status(oldest)}</summary>
+    ${line.map(p=>`<button data-person="${esc(p.id)}"><span>${yr(p.birth)} &nbsp; ${esc(p.name)}</span><small>${status(p)}</small></button>`).join('')}
+  </details>
   ${legend(people)}
   <button class="detail">${lang==='nl'?'Bekijk profiel':'View profile'} &nbsp; ↗</button></div>
    <svg viewBox="0 0 840 840" width="100%" style="max-width:840px;display:block;margin:auto">${segs}</svg>`;
+  document.querySelectorAll('.lineage button').forEach(button=>{
+    button.onclick=()=>openPerson(button.dataset.person);
+  });
   $('.detail').onclick=()=>openPerson(centerId);
   document.querySelectorAll('.fan-seg').forEach(el=>{
     el.setAttribute('tabindex','0');
     el.setAttribute('role','button');
-    el.setAttribute('aria-label',byId.get(el.dataset.id).name);
+    const person=byId.get(el.dataset.id);
+    const description=person.name+' · '+lifespan(person)+' · '+status(person);
+    el.setAttribute('aria-label',description);
+    if(el.querySelector('title'))el.querySelector('title').textContent=description;
     el.onclick=()=>openPerson(el.dataset.id);
     el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.onclick()}};
   });
