@@ -15,6 +15,20 @@ Save and push findings only to the research branch. Leave main unchanged.
 Ask before publishing, contacting anyone or placing orders.
 ```
 
+## Local research tools
+
+This branch pins [Matt Prusak’s autoresearch-genealogy](tools/autoresearch-genealogy) and [Isaac Gemal’s Family History Starter](tools/family-history-starter) as Git submodules. From a Git clone on the research branch, with Python 3.9+ and a new private destination, run
+
+```sh
+git fetch origin main:refs/remotes/origin/main
+git submodule update --init
+python3 research/prepare.py ~/family-review
+```
+
+For a separate checkout use `--data /path/to/main/data.js`. The script parses JSON without executing site code. It creates a local parent-link GEDCOM, check.txt, questions.md and family.html. It also builds a separate starter workspace with the ancestor-gaps snapshot in Tables/Questions.csv. The other four tables start empty so a lead cannot accidentally become evidence. Use the starter’s RESUME.txt for later sessions in that private copy.
+
+**Keep the output private.** Profiles without a simple death year or ISO death date use placeholders in GEDCOM. The questions use published historical names. Family structure may still identify people. Only parent links and selected years are exported. Spouse-only links, notes, citations and profile ratings are excluded. The toolkit's default assumptions about immediate relatives and scores for unsourced links do not establish or change our confidence labels. Follow [the handoff](research/HANDOFF.md) for all evidence decisions. No automatic sync, research schedule or website update runs.
+
 ## Website documentation
 
 This branch holds an older copy of the website. Use the [main README](https://github.com/mrdijkgraaf/Family-Tree/blob/main/README.md) for current deployment instructions.

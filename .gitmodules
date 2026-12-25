@@ -1,0 +1,6 @@
+[submodule "autoresearch-genealogy"]
+	path = tools/autoresearch-genealogy
+	url = https://github.com/mattprusak/autoresearch-genealogy.git
+[submodule "family-history-starter"]
+	path = tools/family-history-starter
+	url = https://github.com/IsaacGemal/family-history-starter.git
