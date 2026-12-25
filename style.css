@@ -111,3 +111,12 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 .facts-charts section:last-child i{background:#426e83}
 #view-facts p{color:var(--muted);max-width:85ch;line-height:1.55}
 @media(max-width:900px){.facts-stats{grid-template-columns:1fr 1fr}.facts-charts{grid-template-columns:1fr;gap:0}}
+.fan-choice{position:relative;display:inline-block;max-width:100%;padding-right:.58em;overflow-wrap:anywhere;line-height:1.1}
+.fan-choice::after{content:"";position:absolute;right:.12em;top:.36em;width:.21em;height:.21em;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.fan-choice select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:18px Georgia,serif}
+.fan-choice:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+.fan-choice:hover em{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.1em}
+.fan-back{margin-left:8px;padding:12px 16px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 14px system-ui;cursor:pointer}
+.fan-back:hover{background:var(--card)}
+#center-select{max-width: min(230px,54vw)}
+#view-fan .intro{min-width:0}
