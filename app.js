@@ -222,6 +222,75 @@ function renderCards(view,items){$(view).innerHTML=`<div class="grid">${items.ma
   document.querySelectorAll(view+' [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));}
 function renderSummary(){const chapters=D.chapters||[];
   $('#view-summary').innerHTML=chapters.map((c,i)=>`<h2>${i+1}. ${esc(lang==='nl'?c.titleNL:c.titleEN)}</h2><p>${esc(lang==='nl'?c.nl:c.en)}</p>`).join('');}
+/* ---------- Facts ---------- */
+let factsScope='all';
+function personFacts(people){
+  const names=new Map(),places=new Map(),ages=[];
+  const count=(map,key)=>map.set(key,(map.get(key)||0)+1);
+  const rank=map=>[...map].sort(([a,x],[b,y])=>y-x||a.localeCompare(b,'nl'));
+  function fullDate(s){
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return false;
+    const date=new Date(s);
+    return Number.isFinite(date.valueOf())&&date.toISOString().startsWith(s);
+  }
+  for(const p of people){
+    if(p.birthPlace)count(places,p.birthPlace);
+    if(/doodgeboren/i.test(p.name))continue;
+    const first=p.name.trim().split(/[\s/]/)[0];
+    if(first&&!/^(N\.N\.|NN|Onbekend|Unknown)$/i.test(first))count(names,first);
+    if(fullDate(p.birth)&&fullDate(p.death)&&p.death>=p.birth){
+      const years=Number(yr(p.death))-Number(yr(p.birth));
+      ages.push(years-Number(p.death.slice(5)<p.birth.slice(5)));
+    }
+  }
+  ages.sort((a,b)=>a-b);
+  const n=ages.length;
+  return {names:rank(names),places:rank(places),ages,
+    mean:n?ages.reduce((a,b)=>a+b,0)/n:null,
+    median:n?(ages[Math.floor((n-1)/2)]+ages[Math.floor(n/2)])/2:null};
+}
+
+function renderFacts(){
+  const nl=lang==='nl',all=factsScope==='all';
+  const people=all?D.people:scoped();
+  const {names,places,ages,mean,median}=personFacts(people);
+  const format=n=>n==null?'—':n.toLocaleString(lang,{maximumFractionDigits:1});
+  const metric=(title,value)=>`<div><dt>${title}</dt><dd>${value}</dd></div>`;
+  function chart(title,rows){
+    const max=Math.max(1,...rows.map(row=>row[1]));
+    return `<section><h3>${title}</h3>${rows.map(([label,n])=>`
+      <div class="fact-row"><span>${esc(label)}</span><i style="width:${100*n/max}%"></i><b>${n}</b></div>`).join('')||'—'}</section>`;
+  }
+  const bands=[0,1,20,40,60,80,100];
+  const distribution=bands.map((lo,i)=>{
+    const hi=bands[i+1]??Infinity;
+    return [lo===0?'< 1':lo===100?'100+':lo+'–'+(hi-1),ages.filter(a=>a>=lo&&a<hi).length];
+  });
+  const selected=esc($('#center-select').selectedOptions[0].text);
+  $('#view-facts').innerHTML=`
+    <div class="facts-head"><h2>${nl?'De familie in cijfers':'Family facts'}</h2>
+      <select aria-label="${nl?'Bereik':'Scope'}">
+        <option value="all" ${all?'selected':''}>${nl?'Hele stamboom':'Whole tree'}</option>
+        <option value="selection" ${all?'':'selected'}>${nl?'Huidige selectie':'Current selection'} · ${selected}</option>
+      </select>
+    </div>
+    <dl class="facts-stats">
+      ${metric(nl?'Personen':'People',people.length)}
+      ${metric(nl?'Verschillende voornamen':'Distinct first names',names.length)}
+      ${metric(nl?'Gemiddelde leeftijd bij overlijden':'Mean age at death',format(mean))}
+      ${metric(nl?'Mediane leeftijd bij overlijden':'Median age at death',format(median))}
+    </dl>
+    <div class="facts-charts">
+      ${chart(nl?'Meest voorkomende voornamen':'Most common first names',names.slice(0,8))}
+      ${chart(nl?'Leeftijd bij overlijden':'Age at death',distribution)}
+      ${chart(nl?'Geboorteplaatsen':'Birthplaces',places.slice(0,8))}
+    </div>
+    <p>${nl?
+      `Leeftijd in voltooide jaren voor ${ages.length} van de ${people.length} personen met volledige geboorte- en overlijdensdatums. Doodgeborenen zijn uitgesloten van de leeftijds- en naamtellingen. We tellen de eerste vermelde voornaam. Spellingvarianten blijven apart. Alle zekerheidsniveaus tellen mee.`:
+      `Age in completed years for ${ages.length} of ${people.length} people with full birth and death dates. Stillbirths are excluded from age and name counts. We count the first listed given name and keep spelling variants separate. All confidence levels are included.`}</p>`;
+  $('#view-facts select').onchange=e=>{factsScope=e.target.value;renderFacts()};
+}
+
 /* ---------- Shell ---------- */
 function render(){document.documentElement.lang=lang;const t=T[lang];const people=scoped();
   document.documentElement.lang=lang;
@@ -229,14 +298,14 @@ function render(){document.documentElement.lang=lang;const t=T[lang];const peopl
   $('#center-label').textContent=t.center;$('#search').placeholder=t.search;
   $('#center-select').value=centerId;
   $('#lang-nl').classList.toggle('on',lang==='nl');$('#lang-en').classList.toggle('on',lang==='en');
-  const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['sources',t.tabs.sources],['summary',t.tabs.summary]];
+  const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['facts',lang==='nl'?'Feiten':'Facts'],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['sources',t.tabs.sources],['summary',t.tabs.summary]];
   $('#tabs').innerHTML=tabDefs.map(([id,label])=>`<button data-tab="${id}" class="${tab===id?'on':''}">${label}</button>`).join('');
   document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render();});
-  for(const id of ['fan','classic','3d','timeline','places','explore','sources','summary'])
+  for(const id of ['fan','classic','3d','facts','timeline','places','explore','sources','summary'])
     $('#view-'+id).hidden=!(tab===id||(tab==='d3'&&id==='3d'));
   $('#footer').textContent=t.footer;setHash();
   if(tab==='fan')renderFan();else if(tab==='classic')renderClassic();else if(tab==='d3')render3D();
-  else if(tab==='timeline')renderTimeline();else if(tab==='places')renderPlaces();
+  else if(tab==='facts')renderFacts();else if(tab==='timeline')renderTimeline();else if(tab==='places')renderPlaces();
   else if(tab==='explore')renderCards('#view-explore',D.connections||[]);
   else if(tab==='sources')renderCards('#view-sources',D.sources||[]);
   else if(tab==='summary')renderSummary();
