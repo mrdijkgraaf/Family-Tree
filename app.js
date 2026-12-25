@@ -390,11 +390,17 @@ const WORLD_POINTS={ // [lon,lat] approximate
  'South Bend, Washington, USA':[-123.8,46.7],'Vancouver, Washington, USA':[-122.7,45.6],
  'Iquitos, Peru':[-73.2,-3.7],'Paramaribo, Suriname':[-55.2,5.85],
  'Australia':[134,-25],'Sabana Grande, Puerto Rico':[-66.95,18.08],
+ 'Watsonville, California, USA':[-121.76,36.91],'South Bend, Indiana, USA (waarschijnlijk / probable)':[-86.25,41.68],
+ 'Iquitos, Peru / Portland, Oregon, USA (betwist / disputed)':[-73.2,-3.7],'Wenen / Vienna, Austria':[16.37,48.21],
+ 'Kolomyja':[25.04,48.53],'Auschwitz (samengesteld / compiled)':[19.2,50.03],'Rome, Italy':[12.5,41.9],
+ 'Princeton, New Jersey, USA':[-74.66,40.35],'Toronto / Canada (bestemming onbekend)':[-79.38,43.65],
  'Amsterdam':[4.9,52.37],'Nederland / Netherlands':[5.3,52.2]
 };
 const MIGRATION_POINTS=[ // story places without birth/death place fields
  {name:'Paramaribo, Suriname',people:['jacoba-florijn-rita']},
- {name:'Australia',people:['bernardina-florijn-diny','johannes-potvliet']}
+ {name:'Australia',people:['bernardina-florijn-diny','johannes-potvliet']},
+ {name:'Rome, Italy',people:['adri-noordholland','cornelis-noordholland-1840']},
+ {name:'Princeton, New Jersey, USA',people:['robbert-dijkgraaf','pia-de-jong']}
 ];
 function renderPlaces(){
   const nl=lang==='nl',places=new Map();
