@@ -373,6 +373,13 @@
    "nl": "Precies twee Noordhollands: Adri (1849) en Cornelis (1840), beiden Uithoorn. Dossiers opvraagbaar.",
    "titleEN": "Zouavenmuseum register",
    "titleNL": "Zoeavenmuseum-register"
+  },
+  {
+   "confidence": "Probable",
+   "nl": "Vier onderzoeksbestanden 26 december 2026 (de Jong, Jansen, Dijkgraaf, Florijn); index-/transcriptieniveau, geen originele scan gelezen, conflicten bewaard.",
+   "en": "Four research files 26 December 2026 (de Jong, Jansen, Dijkgraaf, Florijn); index/transcription level, no original scan read, conflicts preserved.",
+   "titleEN": "Research round 3",
+   "titleNL": "Onderzoek ronde 3"
   }
  ],
  "stories": [
@@ -424,8 +431,8 @@
   {
    "titleNL": "Kleermakers overal",
    "titleEN": "Tailors everywhere",
-   "nl": "Jansen, Valkonet, Heijster, Adri de zoeaaf en Moerman waren kleermakers; Francina was naaister en Adriana coupeuse. De naald loopt door Culemborg, Tiel en Uithoorn.",
-   "en": "Jansen, Valkonet, Heijster, Adri the Zouave and Moerman were tailors; Francina was a seamstress and Adriana a dressmaker. The needle runs through Culemborg, Tiel and Uithoorn.",
+   "nl": "Valkonet en Heijster waren kleermakers, Adri de zoeaaf ook; Johannes Jansen was juist klompenmaker in Culemborg. Francina was naaister en Adriana coupeuse. De naald — en de klomp — lopen door Culemborg, Tiel en Uithoorn.",
+   "en": "Valkonet and Heijster were tailors, as was Adri the Zouave; Johannes Jansen was a clog-maker in Culemborg. Francina was a seamstress and Adriana a dressmaker. The needle — and the clog — run through Culemborg, Tiel and Uithoorn.",
    "confidence": "Probable",
    "branches": [
     "jansen",
@@ -640,8 +647,8 @@
   {
    "titleNL": "Leiden: bakkers, potten, schoenen",
    "titleEN": "Leiden: bakers, pots, shoes",
-   "nl": "Lambertus de Jong en zijn broer Philippus waren broodbakkers in Leiden; hun vader Jacobus Filippus handelde in potten; de volgende generatie maakte schoenen. Bakkers, potten, schoenen: één Leidse eeuw.",
-   "en": "Lambertus de Jong and his brother Philippus were Leiden bread bakers; their father Jacobus Filippus dealt in pots; the next generation made shoes. Bakers, pots, shoes: one Leiden century.",
+   "nl": "Lambertus de Jong en zijn broer Philippus waren broodbakkers in Leiden; hun vader Jacobus Filippus handelde in potten, net als zijn ouders Philippus in Delft en Catharina Bees in Leiden. Bakkers, potten, schoenen: één Leidse eeuw.",
+   "en": "Lambertus de Jong and his brother Philippus were Leiden bread bakers; their father Jacobus Filippus dealt in pots, like his parents Philippus in Delft and Catharina Bees in Leiden. Bakers, pots, shoes: one Leiden century.",
    "confidence": "Probable",
    "branches": [
     "dejong"
@@ -649,7 +656,9 @@
    "people": [
     "lambertus-de-jong-1835",
     "jacobus-filippus-de-jong",
-    "jacobus-cornelis-de-jong-1862"
+    "jacobus-cornelis-de-jong-1862",
+    "philippus-de-jong-potdealer",
+    "catharina-bees"
    ],
    "person": "lambertus-de-jong-1835"
   },
@@ -686,8 +695,8 @@
   {
    "titleNL": "Drie kusten",
    "titleEN": "Three coasts",
-   "nl": "Jacob Dijkgraaf hertrouwde in Brooklyn in 1939; Job eindigde in Aptos, Californië; nicht Jacoba 'Ko' in Iquitos, Peru. Broers naar tegenoverliggende kusten, een nicht naar de Amazone.",
-   "en": "Jacob Dijkgraaf remarried in Brooklyn in 1939; Job ended in Aptos, California; niece Jacoba 'Ko' in Iquitos, Peru. Brothers to opposite coasts, a niece to the Amazon.",
+   "nl": "Jacob Dijkgraaf hertrouwde in Brooklyn in 1939 en eindigde in Pacific County, Washington; Job in Aptos, Californië; nicht Jacoba 'Ko' trouwde Henry Sucher, directeur herontwikkeling in South Bend, Indiana, en overleed in juli 2006 — Iquitos volgens familietraditie, met een woonadres bij Portland in Amerikaanse gegevens.",
+   "en": "Jacob Dijkgraaf remarried in Brooklyn in 1939 and ended in Pacific County, Washington; Job in Aptos, California; niece Jacoba 'Ko' married Henry Sucher, redevelopment director in South Bend, Indiana, and died in July 2006 — Iquitos by family tradition, with a Portland-area residence in American records.",
    "confidence": "Probable",
    "branches": [
     "dijkgraaf"
@@ -695,7 +704,8 @@
    "people": [
     "jacob-dijkgraaf-1892",
     "job-dijkgraaf-1908",
-    "jacoba-ko-dijkgraaf-1928"
+    "jacoba-ko-dijkgraaf-1928",
+    "henry-sucher"
    ],
    "person": "jacob-dijkgraaf-1892"
   },
@@ -718,8 +728,8 @@
   {
    "titleNL": "Elf kilometer",
    "titleEN": "Eleven kilometres",
-   "nl": "De mediane verhuizing van geboorte- naar sterfplaats is 11 km. De grootste is Ko naar Iquitos: 9.480 km. De meeste levens bleven lokaal; een paar waaierden wereldwijd uit.",
-   "en": "The median birth-to-death move is 11 km. The biggest is Ko to Iquitos: 9,480 km. Most lives stayed local; a few scattered worldwide.",
+   "nl": "De mediane verhuizing van geboorte- naar sterfplaats is 11 km. Ko's einde blijft betwist: Iquitos in de familietraditie, Portland in Amerikaanse gegevens. De meeste levens bleven lokaal; een paar waaierden wereldwijd uit.",
+   "en": "The median birth-to-death move is 11 km. Ko's end remains disputed: Iquitos in family tradition, Portland in American records. Most lives stayed local; a few scattered worldwide.",
    "confidence": "Probable",
    "branches": [
     "dijkgraaf",
@@ -746,6 +756,24 @@
    ],
    "people": [],
    "person": null
+  },
+  {
+   "titleNL": "Negen kinderen",
+   "titleEN": "Nine children",
+   "nl": "Teun Dijkgraaf en Aartje Koert kregen negen kinderen. Hester trouwde Bob Peters, Jobje Jo Wansing, Corrie Toon de Lange, Elly Joop van der Tholen en Teun Neeltje Nieuwkoop; Jo, Wim en Tanny trouwden ook, maar hun echtgenoten zijn in de openbare bron privacy-afgeschermd.",
+   "en": "Teun Dijkgraaf and Aartje Koert had nine children. Hester married Bob Peters, Jobje Jo Wansing, Corrie Toon de Lange, Elly Joop van der Tholen and Teun Neeltje Nieuwkoop; Jo, Wim and Tanny also married, but their spouses are privacy-filtered in the public source.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf"
+   ],
+   "people": [
+    "hester-dijkgraaf-1915",
+    "jobje-dijkgraaf-1916",
+    "cornelia-corrie-dijkgraaf-1921",
+    "aaltje-elly-dijkgraaf-1922",
+    "teunis-teun-dijkgraaf-1924"
+   ],
+   "person": "hester-dijkgraaf-1915"
   }
  ]
 }
