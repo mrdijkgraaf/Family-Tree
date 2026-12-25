@@ -1,0 +1,744 @@
+{
+ "regina-cornelia-maria-jansen": {
+  "occNL": "grafisch vormgever (Scheffer's Reclame, Ridderkerk); schilderes",
+  "occEN": "graphic designer (Scheffer's Reclame, Ridderkerk); painter",
+  "category": "arts",
+  "confidence": "family-stated",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "jan-jansen": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "rita-jansen": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "henricus-johannes-jansen": {
+  "occNL": "manufacturier",
+  "occEN": "textile/clothing dealer-manufacturer",
+  "category": "trade",
+  "confidence": "confirmed-index",
+  "source": "Marriage 13 Nov 1929 Tiel, Gelders Archief 0207A, Tiel Huwelijksregister 12535.02 akte 90 https://www.openarchieven.nl/gld:CA72FC52-D2FE-43EF-B030-5F71C97B608F"
+ },
+ "elizabeth-antonia-heijster": {
+  "occNL": "onderwijzeres",
+  "occEN": "schoolteacher",
+  "category": "education",
+  "confidence": "confirmed-index",
+  "source": "Marriage 13 Nov 1929 Tiel https://www.openarchieven.nl/gld:CA72FC52-D2FE-43EF-B030-5F71C97B608F"
+ },
+ "johannes-cornelis-jansen": {
+  "occNL": "manufacturier; koopman",
+  "occEN": "textile/clothing dealer-manufacturer; merchant",
+  "category": "trade",
+  "confidence": "confirmed-index",
+  "source": "Manufacturier in son Henricus's 1929 Tiel marriage https://www.openarchieven.nl/gld:CA72FC52-D2FE-43EF-B030-5F71C97B608F ; koopman family-stated in data-jansen.json."
+ },
+ "cornelia-johanna-corn": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed-index",
+  "source": "Death 24 Jun 1924 Culemborg, Gelders Archief 0207A 8172.08 akte 62 https://www.openarchieven.nl/gld:8831EAD5-1EF5-46B5-B875-DA5B0FDA5B82"
+ },
+ "johannes-jansen-kleermaker": {
+  "occNL": "klompenmaker",
+  "occEN": "clog maker",
+  "category": "crafts",
+  "confidence": "confirmed-index",
+  "source": "Correction: 1861 Culemborg birth akte son Johannes Cornelis (Gelders Archief 0207 5914.06 akte 161) gives klompenmaker, not kleermaker (family-stated in data). https://www.openarchieven.nl/gld:9AC389AC-CF5A-4F77-BAE5-DAF5D497011B"
+ },
+ "maria-van-suijlekom": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed-index",
+  "source": "Birth son Johannes Cornelis Jansen 22 Sep 1861 Culemborg, Gelders Archief 0207 5914.06 akte 161 https://www.openarchieven.nl/gld:9AC389AC-CF5A-4F77-BAE5-DAF5D497011B"
+ },
+ "jan-van-suijlekom": {
+  "occNL": "vischverkoper",
+  "occEN": "fish seller/fishmonger",
+  "category": "trade",
+  "confidence": "confirmed-index",
+  "source": "Marriage 24 Nov 1821 Culemborg, Gelders Archief 0207 5906.11 akte 27 https://www.openarchieven.nl/gld:BF5B4AB8-ED6A-41D7-ACAD-EF7E61132813"
+ },
+ "antonia-van-hesteren": {
+  "occNL": "arbeidster",
+  "occEN": "female labourer",
+  "category": "labour",
+  "confidence": "confirmed-index",
+  "source": "Marriage 24 Nov 1821 Culemborg https://www.openarchieven.nl/gld:BF5B4AB8-ED6A-41D7-ACAD-EF7E61132813"
+ },
+ "maria-van-zuilenkom-1822": {
+  "occNL": "stoelenmaaktster",
+  "occEN": "chair maker (female)",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "henricus-corn-1796": {
+  "occNL": "rijksfortwachter; opzigter der wezen",
+  "occEN": "state fort guard; orphan supervisor",
+  "category": "government",
+  "confidence": "probable",
+  "source": "Rijksfortwachter existing data (Fort Everdingen context); opzigter der wezen Vlissingen population register 1851-1855, Zeeuws Archief 7434 inv.466 fol.12 https://www.openarchieven.nl/zar:BC2D0D4D-C47A-439D-AFD9-3E9F1EA01AB9 ; remarried Everdingen 1866 age 70, so henricus-corn-jong node is same man."
+ },
+ "henricus-corn-jong": {
+  "occNL": null,
+  "occEN": null,
+  "category": "other",
+  "confidence": "identity-disproven",
+  "source": "Phantom node: 1866 Everdingen groom was Henricus Corn age 70 b.1796, widower of Aldegonda https://www.openarchieven.nl/hua:83A1C88C-2526-46A1-A06F-8BD757FD8BFC — merge/remove node, no separate occupation."
+ },
+ "aldegonda-helena-jansen": {
+  "occNL": "opzigster",
+  "occEN": "female supervisor",
+  "category": "services",
+  "confidence": "confirmed-index",
+  "source": "Vlissingen population register 1851-1855, Zeeuws Archief 7434 inv.466 fol.12 https://www.openarchieven.nl/zar:39609F8F-C44B-43C4-8AF4-F7DCA4BF1250"
+ },
+ "johannes-johannes-jansen": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "maria-franciska-tommers": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "nn-korn-1832": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joannes-korn": {
+  "occNL": "tamboer in garnizoen te Nijmegen",
+  "occEN": "drummer in the Nijmegen garrison",
+  "category": "military",
+  "confidence": "confirmed-index",
+  "source": "DTB marriage 4 Dec 1785 Nijmegen, Regionaal Archief Nijmegen 510 reg.1182 fol.111 https://www.openarchieven.nl/ran:B85D0C0D-0647-4240-B175-FE2A6386C55A"
+ },
+ "cornelia-van-brunselaar": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "marcus-korn": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johanna-sisoo": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johannes-henricus-corn": {
+  "occNL": "bakker; huisknecht",
+  "occEN": "baker; domestic servant",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "anna-maria-cornelissen": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed-index",
+  "source": "Marriage 25 May 1900 Nijmegen, Gelders Archief 0207 1124.01 akte 129 https://www.openarchieven.nl/gld:467C9AD6-4708-4A8F-8D50-EE1AF9F1C900"
+ },
+ "hendrikus-korn-1876": {
+  "occNL": null,
+  "occEN": null,
+  "category": "other",
+  "confidence": "confirmed",
+  "source": "Infant b.22 Oct 1876 d.5 Nov 1876 Everdingen; veldwachter in records was witness Jacobus van den Broek."
+ },
+ "francina-maria-valkonet": {
+  "occNL": "naaister",
+  "occEN": "seamstress",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "johannes-fredericus-valkonet-1805": {
+  "occNL": "kleermaker",
+  "occEN": "tailor",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "maria-labe": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed-index",
+  "source": "Death 30 Jun 1848 Culemborg, Gelders Archief 0207 5840.07 akte 207 https://www.openarchieven.nl/gld:6993CE1E-E248-4741-87A7-9446A87FDE9D"
+ },
+ "eustachius-labe": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "anna-tonus": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed-index",
+  "source": "Daughter Maria's marriage 9 Feb 1828 Culemborg, Gelders Archief 0207 5905.05 akte 7 https://www.openarchieven.nl/gld:E0CD4FAF-323D-4ADB-B469-83B38A9C283C"
+ },
+ "philippus-jacobus-athanasius-valkonet": {
+  "occNL": "stoelenmaker",
+  "occEN": "chair maker",
+  "category": "crafts",
+  "confidence": "confirmed-index",
+  "source": "Marriage 18 Nov 1867 Culemborg, Gelders Archief 0207 5900.03 akte 47 https://www.openarchieven.nl/gld:2DD6890B-0535-4F09-B10F-5D185BB8B6AF"
+ },
+ "francina-maria-valkonet-1843": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "theodorus-franciscus-valkonet": {
+  "occNL": "broodbakker",
+  "occEN": "bread baker",
+  "category": "crafts",
+  "confidence": "confirmed-index",
+  "source": "Marriage 2 Jan 1878 's-Gravenhage, Haags Gemeentearchief 0335-01 reg.673 akte 2 https://www.openarchieven.nl/hga:1D7DBAAB-9F98-475F-BC59-9B7428B14969"
+ },
+ "johannes-albertus-valkonet": {
+  "occNL": "schipper; sjouwer; stoutwerker",
+  "occEN": "skipper; porter/labourer; stout worker",
+  "category": "maritime",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "gertrudis-zielhorst": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "jacobus-zielhorst-d1811": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "probable",
+  "source": "Compiled transcription son's marriage 15 Jan 1823 Culemborg (Gelders Archief 207 inv.5906 akte 1) https://www.genealogieonline.nl/en/stamboom-menting/I48118.php ; OpenArchieven index says 'geen beroep vermeld' — verify scan."
+ },
+ "johanna-verkerk": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "probable",
+  "source": "Same 1823 son's marriage transcription/index discrepancy as jacobus-zielhorst-d1811."
+ },
+ "johanna-wilhelmina-valkonet": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "jacobus-bernardus-valkonet": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "albertus-fransicus-valkonet": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johannes-fredericus-valkenet-oud": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "alida-rodegre": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "jan-jillis-valkenet": {
+  "occNL": "beurtschipper Culemborg-Rotterdam",
+  "occEN": "scheduled barge skipper Culemborg-Rotterdam",
+  "category": "maritime",
+  "confidence": "possible",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "wilhelmina-van-swol": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "jacobus-ter-sielhorst": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "sara-van-werkhoven": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "wilhelmus-zielhorst-van-elteren": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joanna-van-werkhoven": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "willem-zielhorst-1716": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joanna-pellen": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johannes-jacobus-heijster": {
+  "occNL": "meubelmaker",
+  "occEN": "furniture maker",
+  "category": "crafts",
+  "confidence": "family-stated",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "regina-ruijs": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "regina-maria-heijster": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed",
+  "source": "BS Huwelijk Tiel 15 Apr 1931 akte 19, bride beroep zonder beroep — https://www.genealogieonline.nl/stamboom-van-everdingen-en-wegman/I1196090081.php"
+ },
+ "hermanus-hendrikus-van-everdingen": {
+  "occNL": "bakker (Tiel)",
+  "occEN": "baker (Tiel)",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "cornelis-johannes-van-everdingen": {
+  "occNL": "broodbakker; brood- en banketbakker (Zandstraat 21, Culemborg); zonder beroep bij overlijden 1952",
+  "occEN": "bread baker; bread-and-pastry baker; no occupation at death",
+  "category": "crafts",
+  "confidence": "confirmed",
+  "source": "BS Huwelijk Culemborg 30 May 1900 broodbakker; 1927 bakery permit Zandstraat 21; BS Overlijden Culemborg 22 Jan 1952 zonder beroep — https://www.genealogieonline.nl/stamboom-van-everdingen-en-wegman/I1196070323.php"
+ },
+ "gerarda-johanna-miltenburg": {
+  "occNL": "zonder beroep",
+  "occEN": "no occupation recorded",
+  "category": "other",
+  "confidence": "confirmed",
+  "source": "BS Huwelijk Culemborg 30 May 1900 and BS Overlijden Culemborg 16 May 1951, both zonder beroep — https://www.genealogieonline.nl/stamboom-van-everdingen-en-wegman/I1196090071.php"
+ },
+ "geertruida-johanna-heijster": {
+  "occNL": "lerares",
+  "occEN": "teacher",
+  "category": "education",
+  "confidence": "confirmed",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "francisca-catharina-heyster": {
+  "occNL": "katholiek psychologe/pedagoge; Margriet-columniste",
+  "occEN": "Catholic psychologist/pedagogue; Margriet columnist",
+  "category": "science",
+  "confidence": "confirmed",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "martinus-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "helena-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johannes-gerardus-heijster-1861": {
+  "occNL": "kleermaker",
+  "occEN": "tailor",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "maria-gerdina-schoots": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "dirkje-maria-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "other",
+  "confidence": "confirmed",
+  "source": "Infant, died 4 Sep 1901; no occupation possible — https://www.genealogieonline.nl/en/stamboom-loosschilder/I952.php"
+ },
+ "martinus-josephus-heijster-1866": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "hendrika-van-frankfort": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johanna-heijster-1889": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "martinus-josephus-heijster-1890": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "janna-berta-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "leonardus-johannes-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "petrus-johan-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johannes-gerardus-heijster-1799": {
+  "occNL": "kleermaker",
+  "occEN": "tailor",
+  "category": "crafts",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "elisabeth-peeters": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "jantje-sina-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "hendrina-catharina-heijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johannes-victor-heijster-1829": {
+  "occNL": null,
+  "occEN": null,
+  "category": "other",
+  "confidence": "confirmed",
+  "source": "Child aged 10, died 15 Mar 1840; BS Overlijden Tiel 16 Mar 1840 akte 30 — https://www.genealogieonline.nl/genealogie-velders/I7639.php"
+ },
+ "elizabeth-heijster-1838": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "willem-heijster-1868": {
+  "occNL": "barbier",
+  "occEN": "barber",
+  "category": "services",
+  "confidence": "probable",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "hendrika-peperkamp": {
+  "occNL": "dienstbode; zonder beroep (1892 e.v.)",
+  "occEN": "domestic servant; no occupation recorded from marriage on",
+  "category": "domestic",
+  "confidence": "probable",
+  "source": "Dienstbode compiled unsourced https://www.genealogieonline.nl/stamboom-boris-bas/I22268.php ; zonder beroep BS Huwelijk Valburg 24 Mar 1892 akte 2 (Gelders Archief 0207 inv.2955.02) via WieWasWie https://www.wiewaswie.nl/nl/persoon/ark:37283/bbb8c1nx"
+ },
+ "johannes-victor-heijster-oud": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "jansje-van-leerdam": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "wilhelmus-hijster-kloten": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "geertruida-van-varik": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "maria-sophia-hijster": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joannes-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "wilhelmina-van-ham": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joanna-wilhelmina-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joannes-henricus-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joanna-bartholomena-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "gijsbertus-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joannes-bek-jong": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joanna-petronella-van-den-heuvel": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "thomas-bek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "bartholomeus-van-ham": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "joanna-spijker": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "helena-van-ham": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "maria-van-ham": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "francis-ruijs": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "petronella-hermans": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "roelof-ruijs": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johanna-de-laat": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "willem-hermans": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "anne-maria-van-der-linden": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "nicolaas-van-der-linden": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "johanna-cornelissen": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ },
+ "baltus-ruijs": {
+  "occNL": "boer (cluster)",
+  "occEN": "farmer (cluster attribution)",
+  "category": "agriculture",
+  "confidence": "possible",
+  "source": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
+ },
+ "honoria-ruijs": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
+ }
+}
