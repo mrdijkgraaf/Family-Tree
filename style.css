@@ -49,7 +49,9 @@ input[type=range]{width:min(560px,90%)}
 body{background:radial-gradient(ellipse at 68% 32%,#fffdf4,transparent 58%),var(--bg)}
 #gate{max-width:1460px;margin:auto;grid-template-columns:42% 58%;padding:5vw;position:relative}
 #gate-form{max-width:475px;text-align:left;background:none;box-shadow:none;border:0;padding:0 2vw}
-.cover{width:100%;mask-image:linear-gradient(90deg,transparent,#000 12% 90%,transparent)}
+.cover{width:94%;margin:0 0 0 auto}
+.cover img{display:block;width:100%;height:auto;box-shadow:0 12px 30px #49351b24,0 1px 3px #49351b35}
+.cover figcaption{margin-top:16px;text-align:center;font:small-caps 15px Georgia,serif;letter-spacing:1.5px;color:var(--muted)}
 #gate h1,.title h1,.intro h2{font-size:clamp(48px,6.6vw,112px);font-weight:400;line-height:.96;letter-spacing:-.05em;margin:28px 0}
 em{font-weight:400;color:var(--accent)}
 .kicker,#tabs,.controls,.badge,#gate button,footer{font:600 12px/1.5 system-ui,sans-serif}
@@ -83,7 +85,7 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 @media(max-width:850px){
 #gate,#view-fan:not([hidden]){grid-template-columns:1fr}
 #gate{padding-top:55px;align-content:center}
-#gate-form{margin:auto;width:100%}.cover{max-width:440px;margin:auto}
+#gate-form{margin:auto;width:100%}.cover{max-width:440px;margin:32px auto 0}.cover figcaption{font-size:13px;letter-spacing:1px}
 #gate h1{margin:18px 0}#gate-text{margin:0}
 .controls{margin-top:16px;width:100%;gap:8px}#search{width:100%;flex-basis:100%}#search-results{top:100%;width:100%}
 #tabs{gap:22px}.intro h2{font-size:38px;margin:12px 0}

@@ -26,3 +26,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Password screen: Nicolaas Stampioen, Kaart van de generale dijkage van Voorne
+(1661), public domain. Resized and encoded as WebP for local delivery.
+https://commons.wikimedia.org/wiki/File:Kaart_van_de_generale_dijkage_van_Voorne_(1661)_Nicolaas_Stampioen.jpg
