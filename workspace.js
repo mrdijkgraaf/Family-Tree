@@ -25,7 +25,7 @@ function navigation(defs){
     $(selector).querySelectorAll('button').forEach(b=>b.onclick=()=>visit(b.dataset.tab));
   };
   tabs('#tabs',['fan','artifacts','timeline','places','summary']);
-  tabs('#more',['facts','sources','explore','classic','d3']);
+  tabs('#more',['facts','stories','sources','explore','classic','d3']);
 }
 document.addEventListener('DOMContentLoaded',()=>{
   $('#options').onclick=()=>settings($('#settings').hidden);

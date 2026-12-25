@@ -15,18 +15,18 @@ const fanTrail=[];
 let tab='fan';
 const T={
  nl:{sub:n=>`${n} personen · Nederlands eerst · zekerheid altijd vermeld`,center:'Middelpunt',search:'Zoek persoon…',
-  tabs:{fan:'Waaier',classic:'Klassieke boom',d3:'3D-boom','timeline':'Tijdlijn',places:'Plaatsen',explore:'Ontdek',sources:'Bronnen',summary:'Samenvatting'},
+  tabs:{fan:'Waaier',classic:'Klassieke boom',d3:'3D-boom','timeline':'Tijdlijn',places:'Plaatsen',explore:'Ontdek',stories:'Verhalen',sources:'Bronnen',summary:'Samenvatting'},
   branches:{dijkgraaf:'Dijkgraaf',jansen:'Jansen / Heijster',dejong:'de Jong / Noordholland',florijn:'Florijn / Rusting'},
-  born:'Geboren',died:'Overleden',occ:'Beroep',father:'Vader',mother:'Moeder',spouse:'Partner',children:'Kinderen',confidence:'Zekerheid',
+  born:'Geboren',died:'Overleden',occ:'Beroep',occUnknown:'Beroep onbekend',occNone:'Geen beroep vermeld',occChild:'—',allOcc:'Alle beroepen',father:'Vader',mother:'Moeder',spouse:'Partner',children:'Kinderen',confidence:'Zekerheid',
   fanHint:'Klik een segment voor de persoon. Broers/zussen van Matthijs: Jurriaan en Charlotte staan naast hem in het middelpunt.',
   classicHint:'Sleep om te bewegen, scroll/knijp om te zoomen, klik een vakje.',
   d3Hint:'Sleep om te draaien, scroll om te zoomen, klik een bol.',
   alive:'Wie leefde er in jaar',placesHint:'Geboorte- en sterfplaatsen, geteld. Klik een plaats voor de mensen.',
   footer:'Gebouwd 25 december 2026 uit familieonderzoek. Labels: Bevestigd / Waarschijnlijk / Familie / Mogelijk / Onbekend. Niets is opgewaardeerd zonder bewijs.'},
  en:{sub:n=>`${n} people · Dutch first · confidence always labelled`,center:'Centred on',search:'Search person…',
-  tabs:{fan:'Fan chart',classic:'Classic tree',d3:'3D tree',timeline:'Timeline',places:'Places',explore:'Explore',sources:'Sources',summary:'Summary'},
+  tabs:{fan:'Fan chart',classic:'Classic tree',d3:'3D tree',timeline:'Timeline',places:'Places',explore:'Explore',stories:'Stories',sources:'Sources',summary:'Summary'},
   branches:{dijkgraaf:'Dijkgraaf',jansen:'Jansen / Heijster',dejong:'de Jong / Noordholland',florijn:'Florijn / Rusting'},
-  born:'Born',died:'Died',occ:'Occupation',father:'Father',mother:'Mother',spouse:'Spouse',children:'Children',confidence:'Confidence',
+  born:'Born',died:'Died',occ:'Occupation',occUnknown:'Occupation unknown',occNone:'No occupation recorded',occChild:'—',allOcc:'All occupations',father:'Father',mother:'Mother',spouse:'Spouse',children:'Children',confidence:'Confidence',
   fanHint:'Click a segment for the person. Matthijs’s siblings Jurriaan and Charlotte stand beside him at the centre.',
   classicHint:'Drag to pan, scroll/pinch to zoom, click a box.',
   d3Hint:'Drag to rotate, scroll to zoom, click a sphere.',
@@ -35,6 +35,37 @@ const T={
 };
 const CONF={Confirmed:{nl:'Bevestigd',en:'Confirmed'},Probable:{nl:'Waarschijnlijk',en:'Probable'},'Family-stated':{nl:'Familie',en:'Family-stated'},Possible:{nl:'Mogelijk',en:'Possible'},Unknown:{nl:'Onbekend',en:'Unknown'}};
 const COL={dijkgraaf:'#206052',jansen:'#cc9049',dejong:'#ae5036',florijn:'#416c85'};
+/* ---------- Occupations ---------- */
+const OCC={
+ agriculture:{nl:'Landbouw',en:'Agriculture',col:'#5a7d2a',icon:'M4 20 C4 10 10 4 20 4 C20 14 14 20 4 20 M4 20 C8 14 12 10 18 6'},
+ crafts:{nl:'Ambacht',en:'Crafts',col:'#9a5b2e',icon:'M14 4 L20 10 L12 18 L6 12 Z M6 12 L3 21 L12 18'},
+ trade:{nl:'Handel',en:'Trade',col:'#b7791f',icon:'M4 8 H20 L18 20 H6 Z M8 8 C8 4 16 4 16 8'},
+ maritime:{nl:'Scheepvaart',en:'Maritime',col:'#2e6f8e',icon:'M12 3 V15 M5 15 H19 L16 20 H8 Z M12 5 L18 12 H12'},
+ transport:{nl:'Vervoer',en:'Transport',col:'#6b5b95',icon:'M4 16 H20 M6 16 V8 H18 V16 M8 20 a2 2 0 1 0 0.01 0 M16 20 a2 2 0 1 0 0.01 0'},
+ industry:{nl:'Industrie',en:'Industry',col:'#7a4a3a',icon:'M4 20 V10 L10 13 V10 L16 13 V6 H20 V20 Z'},
+ services:{nl:'Diensten',en:'Services',col:'#3f7d6b',icon:'M5 12 a7 7 0 0 1 14 0 M12 5 V3 M5 12 H3 M21 12 H19 M8 20 H16'},
+ domestic:{nl:'Huishouden',en:'Household',col:'#a06a8a',icon:'M4 11 L12 4 L20 11 M6 10 V20 H18 V10'},
+ education:{nl:'Onderwijs',en:'Education',col:'#416c85',icon:'M3 8 L12 4 L21 8 L12 12 Z M7 10 V16 C7 18 17 18 17 16 V10'},
+ religion:{nl:'Kerk & zorg',en:'Church & care',col:'#8a6d3b',icon:'M12 3 V21 M7 8 H17'},
+ government:{nl:'Overheid',en:'Government',col:'#4a5d7a',icon:'M4 20 H20 M6 20 V10 M10 20 V10 M14 20 V10 M18 20 V10 M3 10 L12 4 L21 10 Z'},
+ arts:{nl:'Kunst & letters',en:'Arts & letters',col:'#ae5036',icon:'M5 19 C9 5 15 5 19 5 C19 12 13 19 5 19 M5 19 L3 21'},
+ science:{nl:'Wetenschap',en:'Science',col:'#206052',icon:'M12 3 a4 4 0 1 0 0.01 0 M5 21 a7 7 0 0 1 14 0'},
+ military:{nl:'Militair',en:'Military',col:'#5d6148',icon:'M12 3 L19 6 V12 C19 17 15 20 12 21 C9 20 5 17 5 12 V6 Z'},
+ labour:{nl:'Arbeid',en:'Labour',col:'#7d6a4f',icon:'M4 20 L14 6 M14 6 L18 4 L20 8 L16 10 M4 20 L7 21 L6 17'},
+ other:{nl:'Overig',en:'Other',col:'#6b655a',icon:'M12 5 a2 2 0 1 0 0.01 0 M12 12 a2 2 0 1 0 0.01 0 M12 19 a2 2 0 1 0 0.01 0'},
+ none:{nl:'Geen beroep vermeld',en:'No occupation recorded',col:'#9a958a',icon:'M5 12 H19'},
+ unknown:{nl:'Beroep onbekend',en:'Occupation unknown',col:'#b5aea0',icon:'M9 9 a3 3 0 1 1 4 3 C12 13 12 14 12 16 M12 20 a0.5 0.5 0 1 0 0.01 0'}
+};
+const occCat=p=>OCC[p.occCategory]?p.occCategory:(p.occNL?'other':'unknown');
+function occText(p){const t=T[lang];
+  if(p.occNL)return lang==='nl'?p.occNL:(p.occEN||p.occNL);
+  if(p.occCategory==='none')return t.occNone;
+  return t.occUnknown;}
+function occIcon(p,size=14){const c=OCC[occCat(p)];
+  return `<svg class="occ-icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${c.col}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${c.icon}"/></svg>`;}
+function occChip(p,cls=''){const c=OCC[occCat(p)];
+  return `<span class="occ-chip ${cls}" style="--occ:${c.col}">${occIcon(p)}<span>${esc(occText(p))}</span></span>`;}
+function centreBranches(){return centerId==='pia-de-jong'?['dejong','florijn']:centerId==='robbert-dijkgraaf'?['dijkgraaf','jansen']:['dijkgraaf','jansen','dejong','florijn'];}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const yr=d=>d?String(d).slice(0,4):'?';
@@ -81,8 +112,11 @@ function openPerson(id){const p=byId.get(id);if(!p)return;const t=T[lang];
    <span class="badge">${esc((CONF[p.confidence]||CONF.Unknown)[lang])}</span>
    <h2>${esc(p.name)}</h2><p>${esc(lifespan(p))}</p>
    <div class="profile-tabs">${sections.map((label,i)=>`<button aria-pressed="${i===0}">${label}</button>`).join('')}</div>
-   <section><p>${t.born}: ${esc(p.birth||'?')} ${esc(p.birthPlace||'')}<br>${t.died}: ${esc(p.death||'—')} ${esc(p.deathPlace||'')}
-   ${p.occ?`<br>${t.occ}: ${esc(p.occ)}`:''}</p>${note?`<p>${esc(note)}</p>`:''}</section>
+   <section><div class="occ-panel">${occChip(p,'big')}
+     <small>${esc(OCC[occCat(p)][lang])}${p.occConfidence&&p.occNL?' · '+esc((CONF[p.occConfidence]||CONF.Unknown)[lang]):''}</small>
+     ${p.occSource?`<details class="occ-source"><summary>${lang==='nl'?'Bron beroep':'Occupation source'}</summary><p>${esc(p.occSource)}</p></details>`:''}
+   </div>
+   <p>${t.born}: ${esc(p.birth||'?')} ${esc(p.birthPlace||'')}<br>${t.died}: ${esc(p.death||'—')} ${esc(p.deathPlace||'')}</p>${note?`<p>${esc(note)}</p>`:''}</section>
    <section hidden><p>${t.father}: ${link(p.father)}<br>${t.mother}: ${link(p.mother)}<br>${t.spouse}: ${link(p.spouse)}</p>
    ${kids.length?`<p>${t.children}<br>${kids.map(k=>link(k.id)).join('<br>')}</p>`:''}
    ${siblings.length?`<p>${tr('Gedeelde ouder','Shared parent')}<br>${siblings.map(k=>link(k.id)).join('<br>')}</p>`:''}</section>
@@ -184,7 +218,7 @@ function renderFan(){const t=T[lang];const people=scoped();
     (nl?'Kies een voorouder om die in het midden te zetten. Klik op het midden voor het profiel.':'Select an ancestor to centre the chart on them. Click the centre to open the profile.')}</p>
   <details class="lineage">
     <summary>${line.length} ${nl?'generaties':'generations'} · ${nl?'tot':'to'} ${esc(oldest.name)} (${oldest.birth?.length===4?'ca. ':''}${yr(oldest.birth)}) · ${status(oldest)}</summary>
-    ${line.map(p=>`<button data-person="${esc(p.id)}"><span>${yr(p.birth)} &nbsp; ${esc(p.name)}</span><small>${status(p)}</small></button>`).join('')}
+    ${line.map(p=>`<button data-person="${esc(p.id)}"><span>${yr(p.birth)} &nbsp; ${esc(p.name)}<br><small class="occ-line">${esc(occText(p))}</small></span><small>${status(p)}</small></button>`).join('')}
   </details>
   ${legend(people)}
   <button class="detail">${lang==='nl'?'Bekijk profiel':'View profile'} &nbsp; ↗</button>
@@ -224,7 +258,7 @@ function renderFan(){const t=T[lang];const people=scoped();
     el.setAttribute('tabindex','0');
     el.setAttribute('role','button');
     const person=byId.get(el.dataset.id);
-    const description=person.name+' · '+lifespan(person)+' · '+status(person);
+    const description=person.name+' · '+lifespan(person)+' · '+occText(person)+' · '+status(person);
     el.setAttribute('aria-label',description);
     el.querySelector('title')?.remove();
     el.onpointermove=e=>{if(e.pointerType!=='touch')showTip(el,e.clientX,e.clientY)};
@@ -253,9 +287,12 @@ function renderClassic(){const t=T[lang];const people=scoped();const anc=ancesto
   let lines='',boxes='';
   for(const {x,y,p} of pos.values()){for(const par of [p.father,p.mother]){if(par&&pos.has(par)){const q=pos.get(par);
     lines+=`<path d="M${x+200},${y+30} C ${x+230},${y+30} ${q.x-30},${q.y+30} ${q.x},${q.y+30}" fill="none" stroke="#c9bda6"/>`;}}
-    boxes+=`<g class="person-box" data-id="${p.id}" transform="translate(${x},${y})"><rect width="200" height="60" rx="8" style="stroke:${COL[p.branch]}"/>
-     <text x="10" y="24" font-size="14">${esc(p.name.length>26?p.name.slice(0,25)+'…':p.name)}</text>
-     <text x="10" y="44" font-size="12" fill="#6b655a">${lifespan(p)} · ${esc(p.birthPlace||'')}</text></g>`;}
+    const occ=occText(p);
+    boxes+=`<g class="person-box" data-id="${p.id}" transform="translate(${x},${y})"><title>${esc(p.name)} · ${esc(occ)}</title><rect width="200" height="68" rx="8" style="stroke:${COL[p.branch]}"/>
+     <circle cx="16" cy="52" r="5" fill="${OCC[occCat(p)].col}"/>
+     <text x="10" y="22" font-size="14">${esc(p.name.length>26?p.name.slice(0,25)+'…':p.name)}</text>
+     <text x="10" y="40" font-size="12" fill="#6b655a">${lifespan(p)} · ${esc(p.birthPlace||'')}</text>
+     <text x="27" y="56" font-size="11.5" fill="${OCC[occCat(p)].col}">${esc(occ.length>30?occ.slice(0,29)+'…':occ)}</text></g>`;}
   $('#view-classic').innerHTML=`${legend(people)}<p class="hint">${t.classicHint}</p>
    <div class="zoom"><button data-z="in">+</button><button data-z="out">−</button><button data-z="fit">Fit</button></div>
    <div id="classic-wrap"><svg id="classic-svg" width="100%" height="100%"><g id="classic-g" transform="translate(${classic.x},${classic.y}) scale(${classic.k})">${lines}${boxes}</g></svg></div>`;
@@ -343,25 +380,51 @@ function renderTimeline(){const t=T[lang];const people=scoped();const ids=new Se
   });
 }
 /* ---------- Places ---------- */
+let placeMode='both',mapScope='nl';
+const WORLD_POINTS={ // [lon,lat] approximate
+ 'Lashburn, Saskatchewan, Canada':[-109.6,53.1],'Maidstone, Saskatchewan, Canada':[-109.3,53.1],
+ 'Saskatchewan, Canada':[-106,52.1],'Vernon, British Columbia, Canada':[-119.3,50.3],
+ 'Winnipeg, Manitoba, Canada':[-97.1,49.9],'Aptos, California, USA':[-121.9,36.98],
+ 'Buffalo, Missouri, USA':[-93.1,37.6],'Dracut, Massachusetts, USA':[-71.3,42.7],
+ 'Newton, Massachusetts, USA':[-71.2,42.3],'New York, USA':[-74,40.7],
+ 'South Bend, Washington, USA':[-123.8,46.7],'Vancouver, Washington, USA':[-122.7,45.6],
+ 'Iquitos, Peru':[-73.2,-3.7],'Paramaribo, Suriname':[-55.2,5.85],
+ 'Australia':[134,-25],'Sabana Grande, Puerto Rico':[-66.95,18.08],
+ 'Amsterdam':[4.9,52.37],'Nederland / Netherlands':[5.3,52.2]
+};
+const MIGRATION_POINTS=[ // story places without birth/death place fields
+ {name:'Paramaribo, Suriname',people:['jacoba-florijn-rita']},
+ {name:'Australia',people:['bernardina-florijn-diny','johannes-potvliet']}
+];
 function renderPlaces(){
   const nl=lang==='nl',places=new Map();
+  const add=(place,p,kind)=>{if(!place)return;
+    if(!places.has(place))places.set(place,{born:[],died:[],all:new Map()});
+    const e=places.get(place);e[kind].push(p);e.all.set(p.id,p);};
   for(const p of scoped()){
-    for(const place of new Set([p.birthPlace,p.deathPlace])){
-      if(!place)continue;
-      if(!places.has(place))places.set(place,[]);
-      places.get(place).push(p);
-    }
+    if(placeMode!=='died')add(p.birthPlace,p,'born');
+    if(placeMode!=='born')add(p.deathPlace,p,'died');
   }
-  const rows=[...places].sort(([a,x],[b,y])=>y.length-x.length||a.localeCompare(b,'nl'));
-  const mapped=rows.filter(([name])=>Object.hasOwn(townPoints,name));
+  const membersOf=e=>[...e.all.values()];
+  const rows=[...places].map(([name,e])=>[name,membersOf(e),e])
+    .sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'nl'));
+  const mapped=rows.filter(([name])=>typeof townPoints!=='undefined'&&Object.hasOwn(townPoints,name));
+  const worldRows=rows.filter(([name])=>WORLD_POINTS[name]);
   const view=$('#view-places');
+  const modeBtn=(v,label)=>`<button data-mode="${v}" aria-pressed="${placeMode===v}">${label}</button>`;
+  const scopeBtn=(v,label)=>`<button data-scope="${v}" aria-pressed="${mapScope===v}">${label}</button>`;
   view.innerHTML=`
-    <button id="places-toggle" aria-expanded="false">${nl?'Alle plaatsen':'All places'} · ${rows.length}</button>
+    <div class="facts-head"><h2>${nl?'Familie op de kaart':'Family on the map'}</h2>
+    <button id="places-toggle" aria-expanded="false">${nl?'Alle plaatsen':'All places'} · ${rows.length}</button></div>
+    <div class="map-filters" role="group" aria-label="${nl?'Kaartfilters':'Map filters'}">
+      <span class="seg">${modeBtn('born',nl?'Geboren':'Born')}${modeBtn('died',nl?'Overleden':'Died')}${modeBtn('both',nl?'Beide':'Both')}</span>
+      <span class="seg">${scopeBtn('nl','Nederland')}${scopeBtn('world',nl?'Wereld':'World')}</span>
+    </div>
     <div class="atlas">
       <div>
         <div class="map-frame">
-          <svg viewBox="0 0 600 700" aria-label="${nl?'Kaart van Nederland':'Map of the Netherlands'}">
-            <g id="provinces">${provincePaths.map(d=>`<path d="${d}"/>`).join('')}</g>
+          <svg viewBox="0 0 600 700" aria-label="${mapScope==='world'?(nl?'Wereldkaart (schematisch)':'World map (schematic)'):(nl?'Kaart van Nederland':'Map of the Netherlands')}">
+            ${mapScope==='nl'?`<g id="provinces">${typeof provincePaths!=='undefined'?provincePaths.map(d=>`<path d="${d}"/>`).join(''):''}</g>`:`<g id="world-grid"></g>`}
             <g id="map-labels" aria-hidden="true"></g><g id="pins"></g>
           </svg>
           <div class="map-tools">
@@ -371,7 +434,9 @@ function renderPlaces(){
           </div>
           <output id="map-caption"></output>
         </div>
-        <p class="map-note">${nl?'De cijfers tellen personen per plaats. Kies een groene groep om in te zoomen. Plaatsen zijn bij benadering weergegeven op een moderne kaart.':'Numbers count people per place. Select a green cluster to zoom in. Locations are approximate on a modern map.'}</p>
+        <p class="map-note">${mapScope==='world'
+          ?(nl?'Schematische wereldkaart: lengte-/breedtegraad bij benadering. Canada (Saskatchewan, Manitoba, British Columbia), VS, Peru, Suriname en Australië zijn zichtbaar.':'Schematic world map: approximate longitude/latitude. Canada (Saskatchewan, Manitoba, British Columbia), USA, Peru, Suriname and Australia are shown.')
+          :(nl?'De cijfers tellen personen per plaats. Kies een groene groep om in te zoomen. Plaatsen zijn bij benadering weergegeven op een moderne kaart.':'Numbers count people per place. Select a green cluster to zoom in. Locations are approximate on a modern map.')}</p>
         <small><a href="MAP-LICENSE.txt">GeoNames · CC BY 4.0 / Click That ’Hood · MIT</a></small>
       </div>
       <section class="gazetteer" hidden><button class="close-places" aria-label="${nl?'Sluiten':'Close'}">×</button>
@@ -382,6 +447,11 @@ function renderPlaces(){
         <div id="town-people" aria-live="polite"></div>
       </section>
     </div>`;
+  function showPlaces(open){$('.gazetteer').hidden=!open;$('#places-toggle').setAttribute('aria-expanded',String(open));if(open)$('.gazetteer').scrollTop=0;}
+  $('#places-toggle').onclick=()=>showPlaces($('.gazetteer').hidden);
+  $('.close-places').onclick=()=>showPlaces(false);
+  view.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{placeMode=b.dataset.mode;renderPlaces();});
+  view.querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>{mapScope=b.dataset.scope;renderPlaces();});
   let selected='',scale=1,cx=300,cy=350;
   const svg=view.querySelector('svg'),pins=$('#pins'),list=$('#town-list');
   function drawList(){
@@ -390,96 +460,110 @@ function renderPlaces(){
       `<button data-index="${i}" aria-pressed="${selected===name}">${esc(name)} <b>${members.length}</b></button>`:'').join('')||(nl?'Geen plaatsen gevonden':'No matches');
     list.querySelectorAll('button').forEach(button=>button.onclick=()=>choose(rows[button.dataset.index][0]));
   }
-  function showPlaces(open){
-    $('.gazetteer').hidden=!open;
-    $('#places-toggle').setAttribute('aria-expanded',String(open));
-    if(open)$('.gazetteer').scrollTop=0;
-  }
-  $('#places-toggle').onclick=()=>showPlaces($('.gazetteer').hidden);
-  $('.close-places').onclick=()=>showPlaces(false);
   function choose(name){
     showPlaces(true);
     selected=name;
-    const point=townPoints[name];
-    if(point){
-      [cx,cy]=point;
+    if(mapScope==='nl'&&typeof townPoints!=='undefined'&&townPoints[name]){
+      [cx,cy]=townPoints[name];
       const distances=mapped.filter(([other])=>other!==name).map(([other])=>{
-        const [x,y]=townPoints[other];
-        return Math.hypot(x-cx,y-cy);
-      });
-      const needed=2**Math.ceil(Math.log2(45/Math.min(...distances)));
+        const [x,y]=townPoints[other];return Math.hypot(x-cx,y-cy);});
+      const needed=distances.length?2**Math.ceil(Math.log2(45/Math.min(...distances))):2;
       scale=Math.min(32,Math.max(scale,needed,2));
     }
-    const members=places.get(name);
-    $('#town-people').innerHTML=`<h3 tabindex="-1">${esc(name)} · ${members.length}</h3>
-      ${point?'':`<small>${nl?'Geen markering op de kaart':'No marker on this map'}</small>`}
-      <div class="member-grid">${members.map(p=>{
+    const entry=places.get(name);
+    const members=entry?membersOf(entry):[];
+    const mig=MIGRATION_POINTS.find(m=>m.name===name);
+    const migPeople=mig?mig.people.map(id=>byId.get(id)).filter(Boolean):[];
+    const all=[...new Map([...members,...migPeople].map(p=>[p.id,p])).values()];
+    $('#town-people').innerHTML=`<h3 tabindex="-1">${esc(name)} · ${all.length}</h3>
+      <div class="member-grid">${all.map(p=>{
         const dates=[];
-        if(p.birthPlace===name)dates.push('✳ '+yr(p.birth));
-        if(p.deathPlace===name)dates.push('† '+yr(p.death));
-        return `<button data-person="${esc(p.id)}"><strong>${esc(p.name)} ↗</strong><small>${esc(dates.join(' · '))}</small></button>`;
+        if(p.birthPlace===name&&placeMode!=='died')dates.push('✳ '+yr(p.birth));
+        if(p.deathPlace===name&&placeMode!=='born')dates.push('† '+yr(p.death));
+        if(migPeople.includes(p)&&!dates.length)dates.push(nl?'emigratie / werk':'migration / work');
+        return `<button data-person="${esc(p.id)}"><strong>${esc(p.name)} ↗</strong><small>${esc(dates.join(' · '))}</small>${occChip(p)}</button>`;
       }).join('')}</div>`;
     $('#town-people').querySelectorAll('button').forEach(b=>b.onclick=()=>openPerson(b.dataset.person));
-    drawList();
-    drawMap();
+    drawList();drawMap();
     const heading=$('#town-people h3');
-    heading.focus({preventScroll:true});
-    heading.scrollIntoView({block:'nearest'});
+    heading.focus({preventScroll:true});heading.scrollIntoView({block:'nearest'});
   }
   function zoom(factor,x=cx,y=cy){
     scale=Math.max(1,Math.min(32,scale*factor));
-    cx=scale===1?300:x;
-    cy=scale===1?350:y;
-    drawMap();
+    cx=scale===1?300:x;cy=scale===1?350:y;drawMap();
+  }
+  function drawWorld(){
+    const proj=([lon,lat])=>[ (lon+180)/360*600, (90-lat)/180*700 ];
+    const grid=$('#world-grid');
+    if(grid){let g='';
+      for(let lon=-180;lon<=180;lon+=30){const[x]=proj([lon,0]);g+=`<line x1="${x}" y1="0" x2="${x}" y2="700"/>`;}
+      for(let lat=-60;lat<=90;lat+=30){const[,y]=proj([0,lat]);g+=`<line x1="0" y1="${y}" x2="600" y2="${y}"/>`;}
+      // schematic continent hints (very approximate ellipses)
+      g+=`<ellipse cx="105" cy="235" rx="95" ry="85"/><ellipse cx="165" cy="430" rx="48" ry="95"/>
+          <ellipse cx="315" cy="215" rx="55" ry="42"/><ellipse cx="330" cy="360" rx="62" ry="95"/>
+          <ellipse cx="455" cy="250" rx="120" ry="80"/><ellipse cx="495" cy="455" rx="58" ry="42"/>`;
+      grid.innerHTML=g;}
+    const items=worldRows.map(([name,members])=>({name,members,point:WORLD_POINTS[name]}));
+    for(const m of MIGRATION_POINTS){
+      if(!items.some(i=>i.name===m.name))
+        items.push({name:m.name,members:m.people.map(id=>byId.get(id)).filter(Boolean),point:WORLD_POINTS[m.name],migration:true});
+    }
+    $('#map-labels').innerHTML=items.map(({name,point})=>{const[x,y]=proj(point);
+      return `<text x="${Math.min(590,x+20)}" y="${y+5}">${esc(name.split(',')[0])}</text>`;}).join('');
+    pins.innerHTML=items.map(({name,members,point,migration},i)=>{const[x,y]=proj(point);
+      return `<g role="button" tabindex="0" aria-label="${esc(name)} (${members.length})" data-world="${esc(name)}"
+        transform="translate(${x} ${y})" class="pin ${migration?'migration':''} ${selected===name?'chosen':''}">
+        <title>${esc(name)}</title><circle r="16"/><text y="6" text-anchor="middle">${members.length}</text></g>`;}).join('');
+    const caption=$('#map-caption');
+    caption.textContent=selected||(nl?'Kies een plaats — Canada staat linksboven':'Choose a place — Canada is top left');
+    for(const pin of pins.children){
+      pin.onmouseenter=pin.onfocus=()=>caption.textContent=pin.dataset.world;
+      pin.onclick=()=>choose(pin.dataset.world);
+      pin.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pin.onclick()}};
+    }
+    view.querySelectorAll('[data-zoom]').forEach(b=>b.disabled=true);
   }
   function drawMap(){
+    if(mapScope==='world')return drawWorld();
     const project=([x,y])=>[300+(x-cx)*scale,350+(y-cy)*scale];
-    $('#provinces').setAttribute('transform',`translate(300 350) scale(${scale}) translate(${-cx} ${-cy})`);
+    const prov=$('#provinces');
+    if(prov)prov.setAttribute('transform',`translate(300 350) scale(${scale}) translate(${-cx} ${-cy})`);
     const groups=[];
     for(const [name,members] of mapped){
       const [x,y]=project(townPoints[name]);
       let group=groups.find(g=>Math.hypot(g.x-x,g.y-y)<44);
       if(!group){group={x,y,names:[],members:new Set()};groups.push(group)}
-      group.names.push(name);
-      members.forEach(p=>group.members.add(p.id));
+      group.names.push(name);members.forEach(p=>group.members.add(p.id));
     }
     const anchors=scale===1?['Amsterdam','Brielle','Leiden','Tiel','Roermond','Zwolle','Hoorn','Goes']:
       [...new Set([selected,...mapped.map(([name])=>name)])].filter(name=>townPoints[name]);
     const labels=[];
     for(const name of anchors){
-      const [x,y]=project(townPoints[name]);
-      const width=name.length*9+10;
+      const [x,y]=project(townPoints[name]);const width=name.length*9+10;
       if(x<0||x>600||y<0||y>700||labels.length>=12)continue;
       for(const [left,top] of [[x+26,y-11],[x-width-26,y-11],[x-width/2,y-48],[x-width/2,y+26]]){
         if(left<3||left+width>597||top<72||top>628)continue;
         if(groups.some(g=>g.x>left-23&&g.x<left+width+23&&g.y>top-23&&g.y<top+45))continue;
         if(labels.some(l=>l.left<left+width&&l.left+l.width>left&&Math.abs(l.top-top)<25))continue;
-        labels.push({left,top,width,name});
-        break;
+        labels.push({left,top,width,name});break;
       }
     }
     $('#map-labels').innerHTML=labels.map(l=>`<text x="${l.left+4}" y="${l.top+17}">${esc(l.name)}</text>`).join('');
     pins.innerHTML=groups.map(({x,y,names,members},i)=>{
       if(x<0||y<0||x>600||y>700)return '';
-      const active=names.includes(selected),multi=names.length>1;
-      const title=names.join(' · ');
+      const active=names.includes(selected),multi=names.length>1,title=names.join(' · ');
       return `<g role="button" tabindex="0" aria-label="${esc(title)} (${members.size})" data-pin="${i}"
         transform="translate(${x} ${y})" class="pin ${multi?'cluster':''} ${active?'chosen':''}">
-        <title>${esc(title)}</title>
-        <circle r="${multi?21:16}"/><text y="6" text-anchor="middle">${members.size}</text></g>`;
+        <title>${esc(title)}</title><circle r="${multi?21:16}"/><text y="6" text-anchor="middle">${members.size}</text></g>`;
     }).join('');
     const caption=$('#map-caption');
-    const resetCaption=()=>caption.textContent=townPoints[selected]?selected: (nl?'Kies een plaats':'Choose a place');
+    const resetCaption=()=>caption.textContent=(typeof townPoints!=='undefined'&&townPoints[selected])?selected:(nl?'Kies een plaats':'Choose a place');
     resetCaption();
     for(const pin of pins.children){
       const group=groups[pin.dataset.pin];
       pin.onmouseenter=pin.onfocus=()=>caption.textContent=group.names.join(' · ');
       pin.onmouseleave=pin.onblur=resetCaption;
-      pin.onclick=()=>{
-        if(group.names.length>1&&scale<32){
-          zoom(2,...townPoints[group.names[0]]);
-        }else choose(group.names[0]);
-      };
+      pin.onclick=()=>{if(group.names.length>1&&scale<32)zoom(2,...townPoints[group.names[0]]);else choose(group.names[0]);};
       pin.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pin.onclick()}};
     }
     view.querySelector('[data-zoom="2"]').disabled=scale===32;
@@ -488,21 +572,12 @@ function renderPlaces(){
   view.querySelectorAll('[data-zoom]').forEach(button=>button.onclick=()=>zoom(+button.dataset.zoom));
   $('#place-search').oninput=drawList;
   let drag;
-  svg.onpointerdown=e=>{
-    if(scale>1&&!e.target.closest('.pin')){
-      svg.setPointerCapture(e.pointerId);
-      drag=[e.clientX,e.clientY,cx,cy];
-    }
-  };
-  svg.onpointermove=e=>{
-    if(!drag)return;
-    const unit=1/svg.getScreenCTM().a/scale;
+  svg.onpointerdown=e=>{if(mapScope==='nl'&&scale>1&&!e.target.closest('.pin')){svg.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,cx,cy];}};
+  svg.onpointermove=e=>{if(!drag)return;const unit=600/svg.getBoundingClientRect().width/scale;
     cx=Math.min(600,Math.max(0,drag[2]+(drag[0]-e.clientX)*unit));
-    cy=Math.min(700,Math.max(0,drag[3]+(drag[1]-e.clientY)*unit));
-    drawMap();
-  };
+    cy=Math.min(700,Math.max(0,drag[3]+(drag[1]-e.clientY)*unit));drawMap();};
   svg.onlostpointercapture=()=>drag=null;
-  svg.onwheel=e=>{
+  svg.onwheel=e=>{if(mapScope!=='nl')return;
     e.preventDefault();
     const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
     const next=Math.max(1,Math.min(32,scale*(e.deltaY<0?1.25:.8)));
@@ -511,15 +586,84 @@ function renderPlaces(){
   };
   drawMap();drawList();
 }
+
 /* ---------- Explore / Sources / Summary ---------- */
 function renderCards(view,items){$(view).innerHTML=`<div class="grid">${items.map(c=>`<div class="card">
   <span class="badge">${esc((CONF[c.confidence]||CONF.Unknown)[lang])}</span>
   <h3>${esc(lang==='nl'?c.titleNL:c.titleEN)}</h3><p>${esc(lang==='nl'?c.nl:c.en)}</p>
-  ${c.person&&byId.has(c.person)?`<a data-person="${c.person}" style="cursor:pointer;text-decoration:underline;color:var(--accent)">${esc(byId.get(c.person).name)}</a>`:''}
+  ${(c.people||(c.person?[c.person]:[])).filter(id=>byId.has(id)).map(id=>`<a data-person="${id}" style="cursor:pointer;text-decoration:underline;color:var(--accent);margin-right:.6em">${esc(byId.get(id).name)}</a>`).join('')}
   ${c.url?`<br><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.url)}</a>`:''}</div>`).join('')}</div>`;
   document.querySelectorAll(view+' [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));}
 function renderSummary(){const chapters=D.chapters||[];
   $('#view-summary').innerHTML=chapters.map((c,i)=>`<h2>${i+1}. ${esc(lang==='nl'?c.titleNL:c.titleEN)}</h2><p>${esc(lang==='nl'?c.nl:c.en)}</p>`).join('');}
+/* ---------- Explore: occupations + connections ---------- */
+let occFilter='all';
+function renderExplore(){
+  const nl=lang==='nl',people=scoped();
+  const known=people.filter(p=>p.occNL);
+  const byCat=new Map();
+  for(const p of known){const c=occCat(p);if(!byCat.has(c))byCat.set(c,[]);byCat.get(c).push(p);}
+  const cats=[...byCat].sort((a,b)=>b[1].length-a[1].length);
+  if(occFilter!=='all'&&!byCat.has(occFilter))occFilter='all';
+  const max=Math.max(1,...cats.map(([,m])=>m.length));
+  const centuries=[1500,1600,1700,1800,1900,2000];
+  const timeRows=centuries.map(c0=>{
+    const inC=known.filter(p=>{const y=parseInt(yr(p.birth));return y>=c0&&y<c0+100;});
+    const counts={};for(const p of inC)counts[occCat(p)]=(counts[occCat(p)]||0)+1;
+    const top=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,3)
+      .map(([c,n])=>`${OCC[c][lang]} ${n}`).join(' · ');
+    return `<div class="occ-time"><b>${c0}s</b><span class="occ-bar"><i style="width:${known.length?100*inC.length/Math.max(1,...centuries.map(c=>known.filter(p=>{const y=parseInt(yr(p.birth));return y>=c&&y<c+100;}).length)):0}%"></i></span><span>${inC.length}${top?' — '+esc(top):''}</span></div>`;
+  }).join('');
+  const list=(occFilter==='all'?known:(byCat.get(occFilter)||[]))
+    .slice().sort((a,b)=>(a.birth||'9999').localeCompare(b.birth||'9999'));
+  const branches=centreBranches();
+  const conns=(D.connections||[]).filter(c=>!c.branches?.length||c.branches.some(b=>branches.includes(b)));
+  $('#view-explore').innerHTML=`
+   <div class="facts-head"><h2>${nl?'Beroepen':'Occupations'}</h2>
+     <select id="occ-cat-filter" aria-label="${nl?'Filter op beroepscategorie':'Filter by occupation category'}">
+       <option value="all" ${occFilter==='all'?'selected':''}>${T[lang].allOcc} (${known.length})</option>
+       ${cats.map(([c,m])=>`<option value="${c}" ${occFilter===c?'selected':''}>${esc(OCC[c][lang])} (${m.length})</option>`).join('')}
+     </select></div>
+   <p class="hint">${nl?`Beroep bekend bij ${known.length} van ${people.length} personen in deze selectie. Onbekend blijft onbekend — niets is aangevuld zonder bron.`:`Occupation known for ${known.length} of ${people.length} people in this selection. Unknown stays unknown — nothing filled in without a source.`}</p>
+   <div class="occ-cats">${cats.map(([c,m])=>`<button class="occ-cat ${occFilter===c?'on':''}" data-cat="${c}" style="--occ:${OCC[c].col}">
+     <span>${esc(OCC[c][lang])}</span><i style="width:${100*m.length/max}%"></i><b>${m.length}</b></button>`).join('')}</div>
+   <h3>${nl?'Beroepen door de eeuwen':'Occupations over time'}</h3>
+   <p class="hint">${nl?'Naar geboorte-eeuw, alleen personen met bekend beroep.':'By birth century, people with a known occupation only.'}</p>
+   ${timeRows}
+   <h3>${occFilter==='all'?(nl?'Alle bekende beroepen':'All known occupations'):esc(OCC[occFilter][lang])} · ${list.length}</h3>
+   <div class="member-grid occ-people">${list.map(p=>`<button data-person="${esc(p.id)}"><strong>${esc(p.name)} ↗</strong>
+     <small>${esc(lifespan(p))}</small>${occChip(p)}</button>`).join('')||'—'}</div>
+   <h3 style="margin-top:2.5rem">${nl?'Verbindingen':'Connections'}</h3>
+   <div class="grid" id="explore-connections"></div>`;
+  const sel=$('#occ-cat-filter');
+  sel.onchange=()=>{occFilter=sel.value;renderExplore();$('#occ-cat-filter').focus({preventScroll:true});};
+  document.querySelectorAll('.occ-cat').forEach(b=>b.onclick=()=>{occFilter=occFilter===b.dataset.cat?'all':b.dataset.cat;renderExplore();});
+  document.querySelectorAll('#view-explore [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
+  renderCardsInto('#explore-connections',conns);
+}
+function renderCardsInto(sel,items){
+  const el=document.querySelector(sel);if(!el)return;
+  el.innerHTML=items.map(c=>`<div class="card">
+   <span class="badge">${esc((CONF[c.confidence]||CONF.Unknown)[lang])}</span>
+   <h3>${esc(lang==='nl'?c.titleNL:c.titleEN)}</h3><p>${esc(lang==='nl'?c.nl:c.en)}</p>
+   ${(c.people||(c.person?[c.person]:[])).filter(id=>byId.has(id)).map(id=>`<a data-person="${id}" style="cursor:pointer;text-decoration:underline;color:var(--accent);margin-right:.6em">${esc(byId.get(id).name)}</a>`).join('')}
+   ${c.url?`<br><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.url)}</a>`:''}</div>`).join('');
+  el.querySelectorAll('[data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
+}
+/* ---------- Stories ---------- */
+function renderStories(){
+  const nl=lang==='nl',branches=centreBranches();
+  const stories=(D.stories||[]).filter(c=>!c.branches?.length||c.branches.some(b=>branches.includes(b)));
+  const chapters=D.chapters||[];
+  $('#view-stories').innerHTML=`
+   <div class="facts-head"><h2>${nl?'Verhalen & interessante punten':'Stories & interesting points'}</h2></div>
+   <p class="hint">${nl?'Korte verhalen uit het onderzoek, met zekerheidslabel. Klik een naam voor het profiel met beroep.':'Short stories from the research, confidence-labelled. Click a name for the profile with occupation.'}</p>
+   <div class="grid" id="story-cards"></div>
+   <h3 style="margin-top:2.5rem">${nl?'Hoofdstukken':'Chapters'}</h3>
+   ${chapters.map((c,i)=>`<article class="story-chapter"><h4>${i+1}. ${esc(nl?c.titleNL:c.titleEN)}</h4><p>${esc(nl?c.nl:c.en)}</p></article>`).join('')}`;
+  renderCardsInto('#story-cards',stories);
+}
+
 /* ---------- Facts ---------- */
 let factsScope='all';
 function personFacts(people){
@@ -646,6 +790,11 @@ function render(){document.documentElement.lang=lang;const t=T[lang];const peopl
   $('#home-link').title=lang==='nl'?'Naar de startpagina':'Back to home';
   $('#site-sub').textContent=t.sub(people.length);
   $('#center-label').textContent=t.center;$('#search').placeholder=t.search;
+  const occSel=$('#occ-search-filter');
+  if(occSel){const cur=occSel.value||'all';
+    occSel.innerHTML=`<option value="all">${t.allOcc}</option>`+
+      Object.keys(OCC).filter(c=>c!=='unknown').map(c=>`<option value="${c}">${esc(OCC[c][lang])}</option>`).join('');
+    occSel.value=[...occSel.options].some(o=>o.value===cur)?cur:'all';}
   const picker=$('#center-select');
   picker.querySelector('[data-ancestor]')?.remove();
   if(![...centres.values()].includes(centerId)){
@@ -655,14 +804,15 @@ function render(){document.documentElement.lang=lang;const t=T[lang];const peopl
   }
   picker.value=centerId;
   $('#lang-nl').classList.toggle('on',lang==='nl');$('#lang-en').classList.toggle('on',lang==='en');
-  const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['facts',lang==='nl'?'Feiten':'Facts'],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['sources',t.tabs.sources],['summary',t.tabs.summary]];
+  const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['facts',lang==='nl'?'Feiten':'Facts'],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['stories',t.tabs.stories],['sources',t.tabs.sources],['summary',t.tabs.summary]];
   navigation(tabDefs);
-  for(const id of ['artifacts','fan','classic','3d','facts','timeline','places','explore','sources','summary'])
+  for(const id of ['artifacts','fan','classic','3d','facts','timeline','places','explore','stories','sources','summary'])
     $('#view-'+id).hidden=!(tab===id||(tab==='d3'&&id==='3d'));
   $('#footer').textContent=t.footer;setHash();
   if(tab==='artifacts')gallery();else if(tab==='fan')renderFan();else if(tab==='classic')renderClassic();else if(tab==='d3')render3D();
   else if(tab==='facts')renderFacts();else if(tab==='timeline')renderTimeline();else if(tab==='places')renderPlaces();
-  else if(tab==='explore')renderCards('#view-explore',D.connections||[]);
+  else if(tab==='explore')renderExplore();
+  else if(tab==='stories')renderStories();
   else if(tab==='sources')renderCards('#view-sources',D.sources||[]);
   else if(tab==='summary')renderSummary();
 }
@@ -677,11 +827,18 @@ $('#home-link').onclick=e=>{
 $('#lang-nl').onclick=()=>{lang='nl';render();};
 $('#lang-en').onclick=()=>{lang='en';render();};
 $('#center-select').onchange=e=>changeCentre(e.target.value);
-$('#search').oninput=e=>{const q=e.target.value.toLowerCase().trim();const box=$('#search-results');
-  if(q.length<2){box.innerHTML='';return;}
-  const hits=D.people.filter(p=>p.name.toLowerCase().includes(q)).slice(0,12);
-  box.innerHTML=hits.map(p=>`<button data-id="${p.id}">${esc(p.name)} <small>${lifespan(p)}</small></button>`).join('')||'<p>'+(lang==='nl'?'Geen resultaten':'No matches')+'</p>';
-  box.querySelectorAll('button').forEach(b=>b.onclick=()=>{box.innerHTML='';openPerson(b.dataset.id);});};
+function runSearch(){const q=$('#search').value.toLowerCase().trim();const box=$('#search-results');
+  const cat=$('#occ-search-filter')?.value||'all';
+  if(q.length<2&&cat==='all'){box.innerHTML='';return;}
+  const hits=scoped().filter(p=>(cat==='all'||occCat(p)===cat)&&
+    (!q||p.name.toLowerCase().includes(q)||(p.occNL||'').toLowerCase().includes(q)||
+     (p.occEN||'').toLowerCase().includes(q)||OCC[occCat(p)].nl.toLowerCase().includes(q)||
+     OCC[occCat(p)].en.toLowerCase().includes(q))).slice(0,20);
+  box.innerHTML=hits.map(p=>`<button data-id="${p.id}">${esc(p.name)} <small>${lifespan(p)}</small><br>${occChip(p)}</button>`).join('')
+    ||`<button disabled>${lang==='nl'?'Niets gevonden':'No matches'}</button>`;
+  box.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{box.innerHTML='';openPerson(b.dataset.id);});}
+$('#search').oninput=runSearch;
+document.addEventListener('change',e=>{if(e.target.id==='occ-search-filter')runSearch();});
 /* ---------- Passcode gate ---------- */
 async function sha256(s){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));
   return[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');}

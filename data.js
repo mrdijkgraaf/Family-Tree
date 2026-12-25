@@ -15,7 +15,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Dochter van Koos en Trees; koos de naam de Jong te houden. Kinderen: zie tak Dijkgraaf.",
-   "noteEN": "Daughter of Koos and Trees; kept the name de Jong. Children: see Dijkgraaf branch."
+   "noteEN": "Daughter of Koos and Trees; kept the name de Jong. Children: see Dijkgraaf branch.",
+   "occNL": "schrijfster",
+   "occEN": "writer",
+   "occCategory": "arts",
+   "occConfidence": "confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jacobus-joseph-de-jong-1958",
@@ -24,14 +29,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Goes",
    "deathPlace": null,
-   "occ": "Royal Dutch Shell (c.2015)",
+   "occ": "werkzaam bij Royal Dutch Shell (ca. 2015) / Royal Dutch Shell (c.2015)",
    "father": "koos-noordholland-de-jong",
    "mother": "trees-florijn",
    "spouse": null,
    "branch": "dejong",
    "confidence": "Family-stated",
    "noteNL": "Oudste kind van Koos en Trees, broer van Pia.",
-   "noteEN": "Eldest child of Koos and Trees, Pia's brother."
+   "noteEN": "Eldest child of Koos and Trees, Pia's brother.",
+   "occNL": "werkzaam bij Royal Dutch Shell (ca. 2015)",
+   "occEN": "Royal Dutch Shell (c.2015)",
+   "occCategory": "other",
+   "occConfidence": "family-stated",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jozef-gabriel-maria-noordholland-de-jong",
@@ -47,7 +57,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Family-stated",
    "noteNL": "Jongste broer van Pia; Wageningen, werkte in Tanzania.",
-   "noteEN": "Pia's younger brother; Wageningen, worked in Tanzania."
+   "noteEN": "Pia's younger brother; Wageningen, worked in Tanzania.",
+   "occNL": "waterbouwkundig ingenieur",
+   "occEN": "water engineer",
+   "occCategory": "industry",
+   "occConfidence": "family-stated",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "koos-noordholland-de-jong",
@@ -63,7 +78,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Family-stated",
    "noteNL": "Geboren als de Jong; nam in 1989 Noordholland aan, nadat Theo dat in 1964 deed. Roeier, medeoprichter R.V. Aeneas.",
-   "noteEN": "Born de Jong; took Noordholland in 1989, after Theo did so in 1964. Rower, co-founder of R.V. Aeneas."
+   "noteEN": "Born de Jong; took Noordholland in 1989, after Theo did so in 1964. Rower, co-founder of R.V. Aeneas.",
+   "occNL": "waterbouwkundig ingenieur, Rijkswaterstaat",
+   "occEN": "hydraulic engineer",
+   "occCategory": "government",
+   "occConfidence": "family-stated",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "trees-florijn",
@@ -72,14 +92,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Hoorn",
    "deathPlace": null,
-   "occ": null,
+   "occ": "eerste baan in een apotheek (Amsterdam); later huisvrouw / first job in a pharmacy (Amsterdam); later homemaker",
    "father": "bernardus-florijn",
    "mother": "veronica-rusting",
    "spouse": "koos-noordholland-de-jong",
    "branch": "florijn",
    "confidence": "Confirmed",
    "noteNL": "Familie/Familieboek: burgerlijk huwelijk Amsterdam 17 mei 1956 Jacobus Cornelis de Jong, kerkelijk 29 nov 1957 St. Ritakerk Amsterdam. Groeide op in Amsterdam, hongerwinter; roeide nog op 86-jarige leeftijd (2016).",
-   "noteEN": "Family/Familieboek: civil marriage Amsterdam 17 May 1956 Jacobus Cornelis de Jong, church wedding 29 Nov 1957 St Rita, Amsterdam. Grew up in Amsterdam, hunger winter; still rowing at 86 (2016)."
+   "noteEN": "Family/Familieboek: civil marriage Amsterdam 17 May 1956 Jacobus Cornelis de Jong, church wedding 29 Nov 1957 St Rita, Amsterdam. Grew up in Amsterdam, hunger winter; still rowing at 86 (2016).",
+   "occNL": "eerste baan in een apotheek (Amsterdam); later huisvrouw",
+   "occEN": "first job in a pharmacy (Amsterdam); later homemaker",
+   "occCategory": "services",
+   "occConfidence": "Probable",
+   "occSource": "Published, not in family-answers-2026-12-25.md: Pia de Jong column 'The talking cure' (June 2021) via research-dejong.md — first job at a pharmacy, Amsterdam childhood; Princeton Magazine profile via research-dejong.md/research-context.md — homemaker, raised three children. Exact role title unknown: research-innovative-institutions-trade.md §12 warns do not upgrade to pharmacist/apothekersassistente; site only as 'first job in a pharmacy'."
   },
   {
    "id": "theo-noordholland-de-jong",
@@ -88,14 +113,19 @@ window.FAMILY_DATA = {
    "death": "2002-01-10",
    "birthPlace": null,
    "deathPlace": "Sassenheim (begraven / buried)",
-   "occ": null,
+   "occ": "auteur over katholieke iconografie (identiteit waarschijnlijk) / author on Catholic iconography (identity probable)",
    "father": "jacobus-joseph-de-jong-1897",
    "mother": "alida-maria-noordholland",
    "spouse": null,
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Broer van Koos; nam in 1964 als eerste Noordholland aan zodat de naam niet uitstierf.",
-   "noteEN": "Koos's brother; first to take Noordholland in 1964 so the name would not die out."
+   "noteEN": "Koos's brother; first to take Noordholland in 1964 so the name would not die out.",
+   "occNL": "auteur over katholieke iconografie (identiteit waarschijnlijk)",
+   "occEN": "author on Catholic iconography (identity probable)",
+   "occCategory": "arts",
+   "occConfidence": "Possible",
+   "occSource": "research-noordholland.md: 'Théo Noordholland de Jong' cited via Persée for «Du Roi Très Chrétien au Christ-Roi. Aspects iconographiques…»; identity Probable/almost certain, not proven - wording deliberately not stronger than 'author on iconography'."
   },
   {
    "id": "ria-de-jong",
@@ -111,7 +141,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Family-stated",
    "noteNL": "Zus van Koos en Theo; verdere gegevens onbekend.",
-   "noteEN": "Sister of Koos and Theo; further details unknown."
+   "noteEN": "Sister of Koos and Theo; further details unknown.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Family-stated sister of Koos only (family answers 25 Dec 2026); no public trace, full/married name unknown - nothing to search yet."
   },
   {
    "id": "jacobus-joseph-de-jong-1897",
@@ -127,7 +162,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Leidse behanger, huwde Alida in Amsterdam 1926; woonden Amsterdam-Noord, later Limburg.",
-   "noteEN": "Leiden upholsterer, married Alida in Amsterdam 1926; lived Amsterdam-Noord, later Limburg."
+   "noteEN": "Leiden upholsterer, married Alida in Amsterdam 1926; lived Amsterdam-Noord, later Limburg.",
+   "occNL": "behanger",
+   "occEN": "upholsterer",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "alida-maria-noordholland",
@@ -143,7 +183,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Jongste Noordholland-kind; haar achternaam werd in 1964/1989 door haar zoons aangenomen.",
-   "noteEN": "Youngest Noordholland child; her surname was taken on by her sons in 1964/1989."
+   "noteEN": "Youngest Noordholland child; her surname was taken on by her sons in 1964/1989.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in research-noordholland.md / github-research files or web 25 Dec 2026. Breaker: Amsterdam gezinskaart / CBG persoonskaart (ordered 25 Dec 2026, order 169127)."
   },
   {
    "id": "jacobus-cornelis-de-jong-1862",
@@ -159,7 +204,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Schoenmaker te Leiden, later Amsterdam; huwde Augusta Herreur te Leiden 31 aug 1887.",
-   "noteEN": "Shoemaker in Leiden, later Amsterdam; married Augusta Herreur at Leiden 31 Aug 1887."
+   "noteEN": "Shoemaker in Leiden, later Amsterdam; married Augusta Herreur at Leiden 31 Aug 1887.",
+   "occNL": "schoenmaker",
+   "occEN": "shoemaker",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "augusta-herreur",
@@ -168,14 +218,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Amsterdam",
    "deathPlace": null,
-   "occ": null,
+   "occ": "zonder beroep (1887) / no occupation recorded",
    "father": null,
    "mother": "allegonda-herreur",
    "spouse": "jacobus-cornelis-de-jong-1862",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder Allegonda Herreur, vader onbekend in samengestelde stamboom; mogelijk verwant aan Leidse Heruer-familie.",
-   "noteEN": "Mother Allegonda Herreur, father unknown in compiled tree; possibly kin to the Leiden Heruer family."
+   "noteEN": "Mother Allegonda Herreur, father unknown in compiled tree; possibly kin to the Leiden Heruer family.",
+   "occNL": "zonder beroep (1887)",
+   "occEN": "no occupation recorded",
+   "occCategory": "none",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage act Leiden 31 Aug 1887, ELO 0516 inv.4883 akte 218 (WieWasWie extract, via github-research/new-gaps-dejong.md): beroep 'zonder'. Not rendered as homemaker - no such evidence."
   },
   {
    "id": "allegonda-herreur",
@@ -184,14 +239,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "dienstbode / domestic servant",
    "father": null,
    "mother": null,
    "spouse": null,
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Alleen bekend als moeder van Augusta.",
-   "noteEN": "Known only as Augusta's mother."
+   "noteEN": "Known only as Augusta's mother.",
+   "occNL": "dienstbode",
+   "occEN": "domestic servant",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "github-research/new-gaps-dejong.md / research-dejong.md: dienstbode Amsterdam, SAA 5000/872 p.2657; 'zonder beroep' at death 1910. Unmarried mother of Augusta."
   },
   {
    "id": "lambertus-jacobus-antonius-de-jong",
@@ -207,7 +267,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Oudere broer van Jacobus Joseph; Jasonstraat 43-hs Amsterdam. Eerder gehuwd met Theodora Aarnts (1917).",
-   "noteEN": "Elder brother of Jacobus Joseph; Jasonstraat 43-hs Amsterdam. First married Theodora Aarnts (1917)."
+   "noteEN": "Elder brother of Jacobus Joseph; Jasonstraat 43-hs Amsterdam. First married Theodora Aarnts (1917).",
+   "occNL": "schoenmaker",
+   "occEN": "shoemaker",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "theodora-aarnts",
@@ -223,7 +288,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Lambertus, gehuwd Amsterdam 17 jan 1917.",
-   "noteEN": "First wife of Lambertus, married Amsterdam 17 Jan 1917."
+   "noteEN": "First wife of Lambertus, married Amsterdam 17 Jan 1917.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: m. Amsterdam 17 Jan 1917 Lambertus Jacobus Antonius de Jong (GenealogieOnline Koenders), no beroep for her. Breaker: Amsterdam marriage akte 1917 / gezinskaart."
   },
   {
    "id": "johanna-koenders",
@@ -239,7 +309,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Tweede vrouw van Lambertus, gehuwd Amsterdam 10 juni 1920; later Bernardushuis.",
-   "noteEN": "Second wife of Lambertus, married Amsterdam 10 June 1920; later Bernardushuis."
+   "noteEN": "Second wife of Lambertus, married Amsterdam 10 June 1920; later Bernardushuis.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: m. Amsterdam 10 Jun 1920, witnesses named, no beroep for her (GenealogieOnline Koenders). Breaker: Amsterdam marriage akte 1920 / gezinskaart."
   },
   {
    "id": "johannes-hermanus-koenders",
@@ -255,7 +330,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Anna Koenders.",
-   "noteEN": "Father of Anna Koenders."
+   "noteEN": "Father of Anna Koenders.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "euphemia-blauwhof",
@@ -271,7 +351,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Anna Koenders.",
-   "noteEN": "Mother of Anna Koenders."
+   "noteEN": "Mother of Anna Koenders.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "maria-elisabeth-de-jong-1900",
@@ -287,7 +372,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Alleen in samengestelde stamboom humanitarisme.nl.",
-   "noteEN": "Only in the compiled humanitarisme.nl tree."
+   "noteEN": "Only in the compiled humanitarisme.nl tree.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in research-dejong.md; youngest child of Jacobus Cornelis x Augusta, b. 1900."
   },
   {
    "id": "lambertus-de-jong-1835",
@@ -303,7 +393,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Leidse broodbakker; hertrouwde 15 nov 1865 Maria Cornelia Duijkers.",
-   "noteEN": "Leiden baker; remarried Maria Cornelia Duijkers 15 Nov 1865."
+   "noteEN": "Leiden baker; remarried Maria Cornelia Duijkers 15 Nov 1865.",
+   "occNL": "broodbakker",
+   "occEN": "baker",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "elisabeth-de-vrind",
@@ -319,7 +414,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Lambertus, gehuwd Leiden 1 dec 1858.",
-   "noteEN": "First wife of Lambertus, married Leiden 1 Dec 1858."
+   "noteEN": "First wife of Lambertus, married Leiden 1 Dec 1858.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in research-dejong.md / new-gaps-dejong.md; d. 22 Aug 1865 aged 29. Breaker: Leiden marriage akte 1 Dec 1858 (beroep bruid)."
   },
   {
    "id": "maria-cornelia-duijkers",
@@ -328,14 +428,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Leiden",
    "deathPlace": null,
-   "occ": null,
+   "occ": "naaister / seamstress",
    "father": null,
    "mother": null,
    "spouse": "lambertus-de-jong-1835",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Tweede vrouw van Lambertus de Jong.",
-   "noteEN": "Second wife of Lambertus de Jong."
+   "noteEN": "Second wife of Lambertus de Jong.",
+   "occNL": "naaister",
+   "occEN": "seamstress",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "research-dejong.md: naaister, b. Rotterdam 29 Nov 1835, m1 Leiden 8 Sep 1858 Cornelis van Schooten, m2 15 Nov 1865 Lambertus de Jong. Compiled source http://www.voy.com/104873/3/38.html - identity matches birth date, akte not yet read."
   },
   {
    "id": "hendrica-de-jong-1859",
@@ -351,7 +456,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Zus van Jacobus Cornelis; mogelijk gehuwd met Johannes Franciscus van Gils.",
-   "noteEN": "Sister of Jacobus Cornelis; possibly married Johannes Franciscus van Gils."
+   "noteEN": "Sister of Jacobus Cornelis; possibly married Johannes Franciscus van Gils.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: son Lambertus van Gils, schoenmaker, is not her; 'Hoerige Heintje' of Leiden is not shown to be her - nothing assigned."
   },
   {
    "id": "jacobus-filippus-de-jong",
@@ -367,7 +477,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Hendrika Figelet te Leiden 18 sep 1823; ouders onbekend.",
-   "noteEN": "Married Hendrika Figelet at Leiden 18 Sep 1823; parents unknown."
+   "noteEN": "Married Hendrika Figelet at Leiden 18 Sep 1823; parents unknown.",
+   "occNL": "koopman in potten",
+   "occEN": "pottery merchant",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "hendrika-figelet",
@@ -383,7 +498,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Naaister te Leiden.",
-   "noteEN": "Seamstress in Leiden."
+   "noteEN": "Seamstress in Leiden.",
+   "occNL": "naaister",
+   "occEN": "seamstress",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "philippus-jacobus-de-jong",
@@ -399,7 +519,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Oudere broer van Lambertus, eveneens broodbakker.",
-   "noteEN": "Elder brother of Lambertus, also a baker."
+   "noteEN": "Elder brother of Lambertus, also a baker.",
+   "occNL": "broodbakker",
+   "occEN": "baker",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "bartholomeus-figelet",
@@ -415,7 +540,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Vader van Hendrika Figelet.",
-   "noteEN": "Father of Hendrika Figelet."
+   "noteEN": "Father of Hendrika Figelet.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in research-dejong.md / github-research/new-gaps-dejong.md (line extended to François Friolet c.1644 Verviers, secondary). Breaker: Leiden RK/civil death act 1846."
   },
   {
    "id": "johanna-maria-de-laar",
@@ -431,7 +561,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Moeder van Hendrika Figelet.",
-   "noteEN": "Mother of Hendrika Figelet."
+   "noteEN": "Mother of Hendrika Figelet.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found; named as daughter of Hendrik van der Laar x Gertruda Wagemaker (research-dejong.md)."
   },
   {
    "id": "abraham-de-vrind-1805",
@@ -440,14 +575,19 @@ window.FAMILY_DATA = {
    "death": "1877",
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "opperman / metselaar / hod carrier / mason",
    "father": null,
    "mother": null,
    "spouse": "elisabeth-clavan",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Elisabeth Clavan te Leiden 10 dec 1829.",
-   "noteEN": "Married Elisabeth Clavan at Leiden 10 Dec 1829."
+   "noteEN": "Married Elisabeth Clavan at Leiden 10 Dec 1829.",
+   "occNL": "opperman / metselaar",
+   "occEN": "hod carrier / mason",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "github-research/new-gaps-dejong.md: opperman/metselaar, m. Leiden 10 Dec 1829 akte 234."
   },
   {
    "id": "elisabeth-clavan",
@@ -456,14 +596,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "spinster / spinner",
    "father": null,
    "mother": null,
    "spouse": "abraham-de-vrind-1805",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vrouw van Abraham de Vrind.",
-   "noteEN": "Wife of Abraham de Vrind."
+   "noteEN": "Wife of Abraham de Vrind.",
+   "occNL": "spinster",
+   "occEN": "spinner",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "github-research/new-gaps-dejong.md: spinster at marriage Leiden 10 Dec 1829 akte 234; bapt. Leiden RK St-Jorissteeg 29 Apr 1805, ELO 1004 inv.297."
   },
   {
    "id": "maria-de-vrind",
@@ -472,14 +617,19 @@ window.FAMILY_DATA = {
    "death": "1905-10-26",
    "birthPlace": "Leiden",
    "deathPlace": null,
-   "occ": null,
+   "occ": "zonder beroep (1854) / no occupation recorded",
    "father": "abraham-de-vrind-1805",
    "mother": "elisabeth-clavan",
    "spouse": "wilhelmus-lagas",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Zus van Elisabeth de Vrind.",
-   "noteEN": "Sister of Elisabeth de Vrind."
+   "noteEN": "Sister of Elisabeth de Vrind.",
+   "occNL": "zonder beroep (1854)",
+   "occEN": "no occupation recorded",
+   "occCategory": "none",
+   "occConfidence": "Probable",
+   "occSource": "WieWasWie index, marriage Leiden 9 Aug 1854, ELO 0516 inv.4845 akte 144: beroep 'zonder', likewise at children's births. https://www.wiewaswie.nl/nl/persoon/ark:37283/bbcdm6c6 Not rendered as homemaker."
   },
   {
    "id": "wilhelmus-lagas",
@@ -488,14 +638,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "wolkammer / wool comber",
    "father": null,
    "mother": null,
    "spouse": "maria-de-vrind",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Maria de Vrind te Leiden 9 aug 1854.",
-   "noteEN": "Married Maria de Vrind at Leiden 9 Aug 1854."
+   "noteEN": "Married Maria de Vrind at Leiden 9 Aug 1854.",
+   "occNL": "wolkammer",
+   "occEN": "wool comber",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "WieWasWie index, marriage Leiden 9 Aug 1854, ELO 0516 inv.4845 akte 144: beroep wolkammer (a second source says machinewerker - conflict kept, index wording used). https://www.wiewaswie.nl/nl/persoon/ark:37283/bbcd4p8m"
   },
   {
    "id": "abraham-de-vrind-1838",
@@ -511,7 +666,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Broer van Elisabeth de Vrind, metselaar.",
-   "noteEN": "Brother of Elisabeth de Vrind, mason."
+   "noteEN": "Brother of Elisabeth de Vrind, mason.",
+   "occNL": "metselaar",
+   "occEN": "mason",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "johanna-cornelia-tepol",
@@ -527,7 +687,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Abraham de Vrind in 1860.",
-   "noteEN": "Married Abraham de Vrind in 1860."
+   "noteEN": "Married Abraham de Vrind in 1860.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "pieter-heruer",
@@ -543,7 +708,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Leidse schoenmaker; mogelijk grootvader/verwant van Augusta Herreur, niet bewezen.",
-   "noteEN": "Leiden shoemaker; possible grandfather/kin of Augusta Herreur, not proven."
+   "noteEN": "Leiden shoemaker; possible grandfather/kin of Augusta Herreur, not proven.",
+   "occNL": "schoenmaker",
+   "occEN": "shoemaker",
+   "occCategory": "crafts",
+   "occConfidence": "possible",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "catharina-kramp-hubertus",
@@ -552,14 +722,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "werkster / charwoman / cleaning woman",
    "father": null,
    "mother": null,
    "spouse": "pieter-heruer",
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Vrouw van Pieter Heruer; achternaam als Kramp en Hubertus vermeld.",
-   "noteEN": "Wife of Pieter Heruer; surname recorded as Kramp and Hubertus."
+   "noteEN": "Wife of Pieter Heruer; surname recorded as Kramp and Hubertus.",
+   "occNL": "werkster",
+   "occEN": "charwoman / cleaning woman",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "github-research/new-gaps-dejong.md: werkster 1828 and still werkster living 1858, ELO 0516/4819 akte 198. 'Hubertus' is an alias, not a second husband."
   },
   {
    "id": "martinus-laurens-heruer",
@@ -575,7 +750,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Getuige bij geboorte Lambertus de Jong 1889; mogelijk oom van Augusta.",
-   "noteEN": "Witness at Lambertus de Jong's birth 1889; possible uncle of Augusta."
+   "noteEN": "Witness at Lambertus de Jong's birth 1889; possible uncle of Augusta.",
+   "occNL": "sigarenmaker, later kastelein",
+   "occEN": "cigar maker, later innkeeper",
+   "occCategory": "industry",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelia-uljee",
@@ -584,14 +764,19 @@ window.FAMILY_DATA = {
    "death": "1918",
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "vergunninghoudster (1918) / licence holder (1918, likely inn licence)",
    "father": "hendrik-uljee",
    "mother": "cornelia-van-leeuwen-uljee",
    "spouse": "martinus-laurens-heruer",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Martinus Heruer te Leiden 13 mei 1874.",
-   "noteEN": "Married Martinus Heruer at Leiden 13 May 1874."
+   "noteEN": "Married Martinus Heruer at Leiden 13 May 1874.",
+   "occNL": "vergunninghoudster (1918)",
+   "occEN": "licence holder (1918, likely inn licence)",
+   "occCategory": "services",
+   "occConfidence": "Probable",
+   "occSource": "GenealogieOnline Stamboom Van Rijn, Cornelia Uljee (1852-1918): 'Profession: 1918 vergunninghoudster' (compiled; plausibly the inn licence after husband Martinus Heruer, kastelein - verify in the akte). https://www.genealogieonline.nl/en/stamboom-van-rijn/I195358.php"
   },
   {
    "id": "hendrik-uljee",
@@ -607,7 +792,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Cornelia Uljee.",
-   "noteEN": "Father of Cornelia Uljee."
+   "noteEN": "Father of Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "cornelia-van-leeuwen-uljee",
@@ -623,7 +813,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Cornelia Uljee.",
-   "noteEN": "Mother of Cornelia Uljee."
+   "noteEN": "Mother of Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "johannes-heruer",
@@ -639,7 +834,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Broer van Martinus; hertrouwde Helena van der Mark 1892.",
-   "noteEN": "Brother of Martinus; remarried Helena van der Mark 1892."
+   "noteEN": "Brother of Martinus; remarried Helena van der Mark 1892.",
+   "occNL": "kalverslachter",
+   "occEN": "calf slaughterer",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jannetje-prins",
@@ -655,7 +855,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Johannes Heruer, gehuwd 1874, gescheiden 1892.",
-   "noteEN": "First wife of Johannes Heruer, married 1874, divorced 1892."
+   "noteEN": "First wife of Johannes Heruer, married 1874, divorced 1892.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "helena-van-der-mark",
@@ -671,7 +876,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Tweede vrouw van Johannes Heruer, gehuwd Leiden 17 aug 1892.",
-   "noteEN": "Second wife of Johannes Heruer, married Leiden 17 Aug 1892."
+   "noteEN": "Second wife of Johannes Heruer, married Leiden 17 Aug 1892.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "hendrik-heruer",
@@ -680,14 +890,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Leiden",
    "deathPlace": null,
-   "occ": null,
+   "occ": "schoenmaker / shoemaker",
    "father": "pieter-heruer",
    "mother": "catharina-kramp-hubertus",
    "spouse": "jannetje-maria-labordus",
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Broer van Martinus en Johannes Heruer.",
-   "noteEN": "Brother of Martinus and Johannes Heruer."
+   "noteEN": "Brother of Martinus and Johannes Heruer.",
+   "occNL": "schoenmaker",
+   "occEN": "shoemaker",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "github-research/new-gaps-dejong.md: schoenmaker, m. Leiden 23 Jun 1858 Jannetje Maria Labordus, ELO 0516/4849 akte 148."
   },
   {
    "id": "jannetje-maria-labordus",
@@ -703,7 +918,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vrouw van Hendrik Heruer.",
-   "noteEN": "Wife of Hendrik Heruer."
+   "noteEN": "Wife of Hendrik Heruer.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "johannes-hendricus-heruer",
@@ -719,7 +939,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Mogelijke broer in Leidse Heruer-gezin.",
-   "noteEN": "Possible brother in the Leiden Heruer family."
+   "noteEN": "Possible brother in the Leiden Heruer family.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "hillegonda-heruer",
@@ -735,7 +960,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Mogelijke zus in Leidse Heruer-gezin.",
-   "noteEN": "Possible sister in the Leiden Heruer family."
+   "noteEN": "Possible sister in the Leiden Heruer family.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "catharina-heruer",
@@ -751,7 +981,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Mogelijke zus in Leidse Heruer-gezin.",
-   "noteEN": "Possible sister in the Leiden Heruer family."
+   "noteEN": "Possible sister in the Leiden Heruer family.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "martinus-petrus-heruer",
@@ -767,7 +1002,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Born and died 1874 (data-dejong.json). No occupation - child."
   },
   {
    "id": "catharina-hillegonda-heruer",
@@ -783,7 +1023,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "petrus-hendrik-heruer",
@@ -799,7 +1044,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "1878-1880 (data-dejong.json). No occupation - child."
   },
   {
    "id": "hendricus-pieter-heruer",
@@ -815,7 +1065,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": "bierbottelaar",
+   "occEN": "beer bottler",
+   "occCategory": "industry",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "gustaaf-ferdinand-heruer",
@@ -831,7 +1086,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": "metselaar",
+   "occEN": "mason",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelia-alida-johanna-heruer",
@@ -847,7 +1107,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "maria-augusta-aldegonda-heruer",
@@ -863,7 +1128,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "martinus-laurens-heruer-1890",
@@ -879,7 +1149,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": "metselaar",
+   "occEN": "mason",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "alida-hillegonda-heruer",
@@ -895,7 +1170,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "johan-heruer",
@@ -911,7 +1191,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Martinus Heruer en Cornelia Uljee.",
-   "noteEN": "Child of Martinus Heruer and Cornelia Uljee."
+   "noteEN": "Child of Martinus Heruer and Cornelia Uljee.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Born and died 1894 (data-dejong.json). No occupation - child."
   },
   {
    "id": "johannes-cornelis-roelandse",
@@ -920,14 +1205,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "metaaldraaier / metal turner / lathe operator",
    "father": null,
    "mother": null,
    "spouse": "catharina-hillegonda-heruer",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Catharina Hillegonda Heruer in 1898.",
-   "noteEN": "Married Catharina Hillegonda Heruer in 1898."
+   "noteEN": "Married Catharina Hillegonda Heruer in 1898.",
+   "occNL": "metaaldraaier",
+   "occEN": "metal turner / lathe operator",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "GenealogieOnline Stamboom Van Rijn (Cornelia Uljee page): Johannes Cornelis Roelandse 3 Mar 1875 Leiden akte 277 - 10 Feb 1963 akte 182, metaaldraaier, m. Leiden 25 May 1898 akte 173 Catharina Hillegonda Heruer. Not the Leiden painter Johannes Cornelis Roelandse (1888-1978) - different man. https://www.genealogieonline.nl/en/stamboom-van-rijn/I195358.php"
   },
   {
    "id": "petronella-kocken",
@@ -943,7 +1233,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Hendricus Pieter Heruer in 1905.",
-   "noteEN": "Married Hendricus Pieter Heruer in 1905."
+   "noteEN": "Married Hendricus Pieter Heruer in 1905.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "nicolaas-opdam",
@@ -959,7 +1254,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Maria Augusta Aldegonda Heruer in 1910; vijf kinderen.",
-   "noteEN": "Married Maria Augusta Aldegonda Heruer in 1910; five children."
+   "noteEN": "Married Maria Augusta Aldegonda Heruer in 1910; five children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: son Martinus Opdam was a teacher, not him; the Lisse Nicolaas Opdam, bloemist, is a different man - not merged."
   },
   {
    "id": "jan-herruer",
@@ -975,7 +1275,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Johannes Heruer.",
-   "noteEN": "Child of Johannes Heruer."
+   "noteEN": "Child of Johannes Heruer.",
+   "occNL": "koopman",
+   "occEN": "merchant",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "arie-heruer",
@@ -991,7 +1296,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Johannes Heruer.",
-   "noteEN": "Child of Johannes Heruer."
+   "noteEN": "Child of Johannes Heruer.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "1874-1875 (data-dejong.json). No occupation - child."
   },
   {
    "id": "pieter-heruer-1876",
@@ -1007,7 +1317,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Johannes Heruer.",
-   "noteEN": "Child of Johannes Heruer."
+   "noteEN": "Child of Johannes Heruer.",
+   "occNL": "koopman",
+   "occEN": "merchant",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "wilhelmina-heruer",
@@ -1023,7 +1338,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Johannes Heruer.",
-   "noteEN": "Child of Johannes Heruer."
+   "noteEN": "Child of Johannes Heruer.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "martinus-albertus-heruer",
@@ -1039,7 +1359,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Kind van Johannes Heruer.",
-   "noteEN": "Child of Johannes Heruer."
+   "noteEN": "Child of Johannes Heruer.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "1882-1884 (data-dejong.json). No occupation - child."
   },
   {
    "id": "jannetje-maria-herruer",
@@ -1055,7 +1380,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Dochter van Hendrik Heruer.",
-   "noteEN": "Daughter of Hendrik Heruer."
+   "noteEN": "Daughter of Hendrik Heruer.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "theodorus-willem-pet",
@@ -1064,14 +1394,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "vleeshouwersknecht; slager; arbeider aan de lichtfabriek / butcher's assistant; butcher; gasworks labourer",
    "father": null,
    "mother": null,
    "spouse": "jannetje-maria-herruer",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Jannetje Maria Herruer in 1894.",
-   "noteEN": "Married Jannetje Maria Herruer in 1894."
+   "noteEN": "Married Jannetje Maria Herruer in 1894.",
+   "occNL": "vleeshouwersknecht; slager; arbeider aan de lichtfabriek",
+   "occEN": "butcher's assistant; butcher; gasworks labourer",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "GenealogieOnline Genealogie van der Wal / Parlevliet: Theodorus Willem Pet b. Leiden 31 May 1874, d. 12 Feb 1948, m. Leiden 28 Feb 1894 Jannetje Maria Herruer; beroepen vleeshouwersknecht, arbeider Lichtfabriek, slager (compiled, no sources shown). https://www.genealogieonline.nl/genealogie-van-der-wal/I520641.php"
   },
   {
    "id": "cornelis-dirkse-noordholland",
@@ -1087,7 +1422,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Klaas Noordholland; naam bekend rond Noorden/Uithoorn.",
-   "noteEN": "Father of Klaas Noordholland; name known around Noorden/Uithoorn."
+   "noteEN": "Father of Klaas Noordholland; name known around Noorden/Uithoorn.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "jacoba-van-der-wanssem",
@@ -1103,7 +1443,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Klaas Noordholland.",
-   "noteEN": "Mother of Klaas Noordholland."
+   "noteEN": "Mother of Klaas Noordholland.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "klaas-noordholland",
@@ -1119,7 +1464,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Elisabeth van Leeuwen te Mijdrecht 9 mei 1834.",
-   "noteEN": "Married Elisabeth van Leeuwen at Mijdrecht 9 May 1834."
+   "noteEN": "Married Elisabeth van Leeuwen at Mijdrecht 9 May 1834.",
+   "occNL": "boerenarbeider",
+   "occEN": "farm labourer",
+   "occCategory": "agriculture",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "elisabeth-van-leeuwen",
@@ -1135,7 +1485,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van de Zouavenbroers Cornelis en Adri.",
-   "noteEN": "Mother of the Zouave brothers Cornelis and Adri."
+   "noteEN": "Mother of the Zouave brothers Cornelis and Adri.",
+   "occNL": "boerenmeid",
+   "occEN": "farm maid",
+   "occCategory": "agriculture",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelis-van-leeuwen",
@@ -1144,14 +1499,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "werkman / workman / labourer",
    "father": null,
    "mother": null,
    "spouse": "aaltje-blom",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Elisabeth van Leeuwen.",
-   "noteEN": "Father of Elisabeth van Leeuwen."
+   "noteEN": "Father of Elisabeth van Leeuwen.",
+   "occNL": "werkman",
+   "occEN": "workman / labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "research-noordholland.md / github-research/new-gaps-dejong.md: werkman, aged 74/79/84 in children's acts, d. Leimuiden 14 Oct 1857, ELO 123.1.16 deel 62 akte 38. Parents corrected to Thomas van Leeuwen x Lijsje Bitter."
   },
   {
    "id": "aaltje-blom",
@@ -1167,7 +1527,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Elisabeth van Leeuwen.",
-   "noteEN": "Mother of Elisabeth van Leeuwen."
+   "noteEN": "Mother of Elisabeth van Leeuwen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "cornelis-noordholland-1840",
@@ -1183,7 +1548,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Pauselijk zoeaaf; later wagenmaker, Oostenburgervoorstraat 57 Amsterdam.",
-   "noteEN": "Papal Zouave; later wagonmaker, Oostenburgervoorstraat 57 Amsterdam."
+   "noteEN": "Papal Zouave; later wagonmaker, Oostenburgervoorstraat 57 Amsterdam.",
+   "occNL": "wagenmaker",
+   "occEN": "wagonmaker; pauselijk zoeaaf / Papal Zouave",
+   "occCategory": "military",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "adri-noordholland",
@@ -1199,7 +1569,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Broer van Cornelis; tekende 16 dec 1867 voor twee jaar als pauselijk zoeaaf.",
-   "noteEN": "Brother of Cornelis; enlisted 16 Dec 1867 for two years as a Papal Zouave."
+   "noteEN": "Brother of Cornelis; enlisted 16 Dec 1867 for two years as a Papal Zouave.",
+   "occNL": "kleermaker",
+   "occEN": "tailor; pauselijk zoeaaf / Papal Zouave",
+   "occCategory": "military",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "dorothea-heiligers",
@@ -1215,7 +1590,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Cornelis te Haarlem 19 aug 1874; ouders onbekend, Jan Heiligers en Wilhelmina Wageman waarschijnlijk grootouders.",
-   "noteEN": "Married Cornelis at Haarlem 19 Aug 1874; parents unknown, Jan Heiligers and Wilhelmina Wageman probably grandparents."
+   "noteEN": "Married Cornelis at Haarlem 19 Aug 1874; parents unknown, Jan Heiligers and Wilhelmina Wageman probably grandparents.",
+   "occNL": "dienstbode",
+   "occEN": "domestic servant",
+   "occCategory": "government",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jan-heiligers",
@@ -1224,14 +1604,19 @@ window.FAMILY_DATA = {
    "death": "before 1832",
    "birthPlace": "Haarlem",
    "deathPlace": null,
-   "occ": null,
+   "occ": "kleermaker / tailor",
    "father": null,
    "mother": null,
    "spouse": "wilhelmina-wageman",
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Waarschijnlijk grootvader van Dorothea Heiligers, niet haar vader.",
-   "noteEN": "Probably Dorothea Heiligers's grandfather, not her father."
+   "noteEN": "Probably Dorothea Heiligers's grandfather, not her father.",
+   "occNL": "kleermaker",
+   "occEN": "tailor",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "github-research/new-dorothea.md: kleermaker per 1829 marriage index reference; his parentage (Martinus Heiligers x Willemijntje Kruijt) remains a hypothesis - occupation label kept Probable, identity not upgraded."
   },
   {
    "id": "wilhelmina-wageman",
@@ -1247,7 +1632,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Al weduwe in 1832; waarschijnlijk grootmoeder van Dorothea.",
-   "noteEN": "Already a widow in 1832; probably Dorothea's grandmother."
+   "noteEN": "Already a widow in 1832; probably Dorothea's grandmother.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "anna-maria-helena-noordholland",
@@ -1263,7 +1653,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Emigreerde naar de VS; begraven Newton Cemetery.",
-   "noteEN": "Emigrated to the USA; buried Newton Cemetery."
+   "noteEN": "Emigrated to the USA; buried Newton Cemetery.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "martin-boermeester",
@@ -1279,7 +1674,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Anna te Amsterdam 6 juni 1901; naar Massachusetts.",
-   "noteEN": "Married Anna at Amsterdam 6 June 1901; to Massachusetts."
+   "noteEN": "Married Anna at Amsterdam 6 June 1901; to Massachusetts.",
+   "occNL": "sigarenmaker",
+   "occEN": "cigar maker",
+   "occCategory": "industry",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jan-hendrik-boermeester",
@@ -1295,7 +1695,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Martin Boermeester.",
-   "noteEN": "Father of Martin Boermeester."
+   "noteEN": "Father of Martin Boermeester.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "janna-kalkhoven",
@@ -1311,7 +1716,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Martin Boermeester.",
-   "noteEN": "Mother of Martin Boermeester."
+   "noteEN": "Mother of Martin Boermeester.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "martin-boermeester-1916",
@@ -1327,7 +1737,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Volgende Boermeester-generatie in Massachusetts; ouderschap niet bewezen.",
-   "noteEN": "Next Boermeester generation in Massachusetts; parentage not proven."
+   "noteEN": "Next Boermeester generation in Massachusetts; parentage not proven.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: Newton High 1937 only. A Martin Boermeester Jr. in Bentley accounting commencement 1940 is a possible lead, parentage unproven - accountant NOT assigned."
   },
   {
    "id": "theresia-maria-cornelia-noordholland",
@@ -1343,7 +1758,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Bernardus Roelofs te Amsterdam 25 mei 1916.",
-   "noteEN": "Married Bernardus Roelofs at Amsterdam 25 May 1916."
+   "noteEN": "Married Bernardus Roelofs at Amsterdam 25 May 1916.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "bernardus-roelofs",
@@ -1359,7 +1779,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Hertrouwde Gerritje Henriet in 1952.",
-   "noteEN": "Remarried Gerritje Henriet in 1952."
+   "noteEN": "Remarried Gerritje Henriet in 1952.",
+   "occNL": "leerling-machinist",
+   "occEN": "apprentice machinist",
+   "occCategory": "industry",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "albertus-roelofs",
@@ -1375,7 +1800,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Bernardus Roelofs.",
-   "noteEN": "Father of Bernardus Roelofs."
+   "noteEN": "Father of Bernardus Roelofs.",
+   "occNL": "monteur",
+   "occEN": "mechanic",
+   "occCategory": "industry",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "geertruida-van-der-stroom",
@@ -1391,7 +1821,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Bernardus Roelofs.",
-   "noteEN": "Mother of Bernardus Roelofs."
+   "noteEN": "Mother of Bernardus Roelofs.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "elisabeth-clasina-adriana-noordholland-1879",
@@ -1407,7 +1842,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Waarschijnlijk jong gestorven; naam hergebruikt in 1889.",
-   "noteEN": "Probably died young; name reused in 1889."
+   "noteEN": "Probably died young; name reused in 1889.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "b. 10 Oct 1879, presumably died young - name reused for sister b. 1889 (research-noordholland.md). No occupation - child."
   },
   {
    "id": "dorothea-alida-noordholland",
@@ -1423,7 +1863,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Grootmoeder van journalist Jan Donkers via dochter Johanna.",
-   "noteEN": "Grandmother of journalist Jan Donkers via daughter Johanna."
+   "noteEN": "Grandmother of journalist Jan Donkers via daughter Johanna.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "johannes-frederik-reekers",
@@ -1439,7 +1884,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Dorothea Alida te Amsterdam 31 okt 1907.",
-   "noteEN": "Married Dorothea Alida at Amsterdam 31 Oct 1907."
+   "noteEN": "Married Dorothea Alida at Amsterdam 31 Oct 1907.",
+   "occNL": "werkman/zandvormer",
+   "occEN": "workman/sand moulder",
+   "occCategory": "industry",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jan-reekers",
@@ -1455,7 +1905,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Johannes Frederik Reekers.",
-   "noteEN": "Father of Johannes Frederik Reekers."
+   "noteEN": "Father of Johannes Frederik Reekers.",
+   "occNL": "koopman",
+   "occEN": "merchant",
+   "occCategory": "trade",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "johanna-maria-scheffer",
@@ -1471,7 +1926,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Johannes Frederik Reekers.",
-   "noteEN": "Mother of Johannes Frederik Reekers."
+   "noteEN": "Mother of Johannes Frederik Reekers.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "cornelis-johannes-noordholland",
@@ -1487,7 +1947,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Enige zoon; vertrok in 1923 naar Canada, bestemming onbekend.",
-   "noteEN": "Only son; left for Canada in 1923, destination unknown."
+   "noteEN": "Only son; left for Canada in 1923, destination unknown.",
+   "occNL": "scheepmaker",
+   "occEN": "shipwright",
+   "occCategory": "maritime",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "maria-fiereg",
@@ -1503,7 +1968,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Cornelis Johannes te Amsterdam 29 dec 1909.",
-   "noteEN": "Married Cornelis Johannes at Amsterdam 29 Dec 1909."
+   "noteEN": "Married Cornelis Johannes at Amsterdam 29 Dec 1909.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: marriage Amsterdam 29 Dec 1909 verified in index (research-noordholland.md), no beroep. Breaker: marriage akte / gezinskaart departure c.1923."
   },
   {
    "id": "jan-christiaan-fiereg",
@@ -1519,7 +1989,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Maria Fiereg.",
-   "noteEN": "Father of Maria Fiereg."
+   "noteEN": "Father of Maria Fiereg.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: named only as Maria Fiereg's father; no beroep. Breaker: Amsterdam marriage akte 1909 (parents' beroepen)."
   },
   {
    "id": "anna-wilhelmina-neijman",
@@ -1535,7 +2010,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Maria Fiereg.",
-   "noteEN": "Mother of Maria Fiereg."
+   "noteEN": "Mother of Maria Fiereg.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "cornelia-jacoba-noordholland",
@@ -1544,14 +2024,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Amsterdam (vermoed / presumed)",
    "deathPlace": "Saskatchewan, Canada",
-   "occ": null,
+   "occ": "boerin / farmer",
    "father": "cornelis-noordholland-1840",
    "mother": "dorothea-heiligers",
    "spouse": "hendrik-janus",
    "branch": "dejong",
    "confidence": "Family-stated",
    "noteNL": "Zus van Alida (familiebevestigd); huwde Hendrik Janus te Winnipeg 13 mrt 1919, boerde bij Waseca.",
-   "noteEN": "Sister of Alida (family-confirmed); married Hendrik Janus at Winnipeg 13 Mar 1919, farmed near Waseca."
+   "noteEN": "Sister of Alida (family-confirmed); married Hendrik Janus at Winnipeg 13 Mar 1919, farmed near Waseca.",
+   "occNL": "boerin",
+   "occEN": "farmer",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "research-janus.md / family answers 25 Dec 2026: farmed south of Waseca, Saskatchewan (Battlevale) with Hendrik Janus from 1919; six children from 1920. Family/obituary evidence, Probable-high; her Amsterdam birth act 3 Feb 1887 still not found."
   },
   {
    "id": "hendrik-janus",
@@ -1567,7 +2052,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Nederlandse emigrant; boerderij ten zuiden van Waseca, Battlevale.",
-   "noteEN": "Dutch emigrant; farm south of Waseca, Battlevale."
+   "noteEN": "Dutch emigrant; farm south of Waseca, Battlevale.",
+   "occNL": "boer",
+   "occEN": "farmer",
+   "occCategory": "agriculture",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "elisabeth-clasina-adriana-noordholland-1889",
@@ -1583,7 +2073,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Gerrit Jansma (niet Janus) te Amsterdam 15 nov 1916.",
-   "noteEN": "Married Gerrit Jansma (not Janus) at Amsterdam 15 Nov 1916."
+   "noteEN": "Married Gerrit Jansma (not Janus) at Amsterdam 15 Nov 1916.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "gerrit-jansma",
@@ -1599,7 +2094,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Man van Elisabeth Noordholland.",
-   "noteEN": "Husband of Elisabeth Noordholland."
+   "noteEN": "Husband of Elisabeth Noordholland.",
+   "occNL": "fourier der infanterie",
+   "occEN": "infantry quartermaster",
+   "occCategory": "military",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "hendrik-jansma",
@@ -1615,7 +2115,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Gerrit Jansma.",
-   "noteEN": "Father of Gerrit Jansma."
+   "noteEN": "Father of Gerrit Jansma.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "jacoba-gooijaarts",
@@ -1631,7 +2136,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Gerrit Jansma.",
-   "noteEN": "Mother of Gerrit Jansma."
+   "noteEN": "Mother of Gerrit Jansma.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "johanna-dorothea-reekers",
@@ -1647,7 +2157,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van journalist Jan Donkers.",
-   "noteEN": "Mother of journalist Jan Donkers."
+   "noteEN": "Mother of journalist Jan Donkers.",
+   "occNL": "machinestikster",
+   "occEN": "machine stitcher",
+   "occCategory": "crafts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "johannes-mattheus-donkers",
@@ -1656,14 +2171,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "chauffeur (1935), nachtwaker (1941), employé bij de PTT / chauffeur (1935), night watchman (1941), PTT employee",
    "father": null,
    "mother": null,
    "spouse": "johanna-dorothea-reekers",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Johanna Dorothea Reekers in 1935.",
-   "noteEN": "Married Johanna Dorothea Reekers in 1935."
+   "noteEN": "Married Johanna Dorothea Reekers in 1935.",
+   "occNL": "chauffeur (1935), nachtwaker (1941), employé bij de PTT",
+   "occEN": "chauffeur (1935), night watchman (1941), PTT employee",
+   "occCategory": "transport",
+   "occConfidence": "Probable",
+   "occSource": "Wijers kwartierstaat Donkers (compiled): Johannes Mattheus Donkers b. Ambt Almelo 23 Jul 1910, father of journalist Jan Donkers. https://www.hjmwijers.nl/Artes/Donkers-JM-kwst.htm"
   },
   {
    "id": "jan-donkers",
@@ -1679,7 +2199,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Journalist; zijn kwartierstaat documenteert de Noordholland-lijn.",
-   "noteEN": "Journalist; his pedigree chart documents the Noordholland line."
+   "noteEN": "Journalist; his pedigree chart documents the Noordholland line.",
+   "occNL": "journalist",
+   "occEN": "journalist",
+   "occCategory": "arts",
+   "occConfidence": "probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "johannes-frederik-theodorus-reekers",
@@ -1695,7 +2220,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Zoon van Dorothea Alida Noordholland.",
-   "noteEN": "Son of Dorothea Alida Noordholland."
+   "noteEN": "Son of Dorothea Alida Noordholland.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "geertruida-adam",
@@ -1711,7 +2241,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Johannes Frederik Theodorus Reekers in 1936.",
-   "noteEN": "Married Johannes Frederik Theodorus Reekers in 1936."
+   "noteEN": "Married Johannes Frederik Theodorus Reekers in 1936.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "dorothea-elisabeth-reekers",
@@ -1727,7 +2262,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Dochter van Dorothea Alida Noordholland.",
-   "noteEN": "Daughter of Dorothea Alida Noordholland."
+   "noteEN": "Daughter of Dorothea Alida Noordholland.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "willem-van-erp",
@@ -1743,7 +2283,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Huwde Dorothea Elisabeth Reekers in 1943.",
-   "noteEN": "Married Dorothea Elisabeth Reekers in 1943."
+   "noteEN": "Married Dorothea Elisabeth Reekers in 1943.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "philip-noordholland-reekers",
@@ -1759,7 +2304,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Apotheker te Vlissingen; mogelijke nakomeling van Dorothea Alida, onbewezen.",
-   "noteEN": "Pharmacist in Vlissingen; possible descendant of Dorothea Alida, unproven."
+   "noteEN": "Pharmacist in Vlissingen; possible descendant of Dorothea Alida, unproven.",
+   "occNL": "apotheker",
+   "occEN": "pharmacist",
+   "occCategory": "trade",
+   "occConfidence": "possible",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "dio-janus",
@@ -1775,7 +2325,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Oudste Janus-kind.",
-   "noteEN": "Eldest Janus child."
+   "noteEN": "Eldest Janus child.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026 (research-janus.md + exact-name): dates/parents only, no occupation. Not inferred as farmer from Saskatchewan family context."
   },
   {
    "id": "evelyn-kirk",
@@ -1791,7 +2346,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vrouw van Dio Janus.",
-   "noteEN": "Wife of Dio Janus."
+   "noteEN": "Wife of Dio Janus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "edna-alexander",
@@ -1807,7 +2367,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Possible",
    "noteNL": "Moeder van Evelyn Kirk.",
-   "noteEN": "Mother of Evelyn Kirk."
+   "noteEN": "Mother of Evelyn Kirk.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "harry-janus",
@@ -1816,14 +2381,19 @@ window.FAMILY_DATA = {
    "death": "2013-08-17",
    "birthPlace": "Lashburn, Saskatchewan, Canada",
    "deathPlace": "Vernon, British Columbia, Canada",
-   "occ": "Signal Corps, WWII",
+   "occ": "Verbindingsdienst (Signal Corps), WO II / Signal Corps, WWII",
    "father": "hendrik-janus",
    "mother": "cornelia-jacoba-noordholland",
    "spouse": "lil-szkwarek",
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Geboortejaar 1921/1922 in bronnen verschillend; diende in Engeland, Frankrijk, België, Nederland, Duitsland.",
-   "noteEN": "Birth year given as 1921/1922; served in England, France, Belgium, Holland, Germany."
+   "noteEN": "Birth year given as 1921/1922; served in England, France, Belgium, Holland, Germany.",
+   "occNL": "Verbindingsdienst (Signal Corps), WO II",
+   "occEN": "Signal Corps, WWII",
+   "occCategory": "military",
+   "occConfidence": "confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "lil-szkwarek",
@@ -1839,7 +2409,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Vrouw van Harry Janus; geen kinderen.",
-   "noteEN": "Wife of Harry Janus; no children."
+   "noteEN": "Wife of Harry Janus; no children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "research-janus.md: obituary gives Dorothy's sweet-shop work, none for Lil herself. Not inferred."
   },
   {
    "id": "dorothy-janus",
@@ -1848,14 +2423,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Lashburn, Saskatchewan, Canada",
    "deathPlace": null,
-   "occ": null,
+   "occ": "winkelbediende in een snoepwinkel (Brits-Columbia) / sweet-shop worker (British Columbia)",
    "father": "hendrik-janus",
    "mother": "cornelia-jacoba-noordholland",
    "spouse": "harold-skands",
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Geboortedatum in bronnen onzeker.",
-   "noteEN": "Birth date uncertain in sources."
+   "noteEN": "Birth date uncertain in sources.",
+   "occNL": "winkelbediende in een snoepwinkel (Brits-Columbia)",
+   "occEN": "sweet-shop worker (British Columbia)",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "research-janus.md via Lil Szkwarek obituary: Dorothy worked in a sweet shop in BC by c.1950 and introduced Lil to Harry. Identity Probable-high; her birth date is in conflict in sources."
   },
   {
    "id": "harold-skands",
@@ -1871,7 +2451,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Man van Dorothy Janus.",
-   "noteEN": "Husband of Dorothy Janus."
+   "noteEN": "Husband of Dorothy Janus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "william-janus",
@@ -1887,7 +2472,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Zoon van Hendrik en Cornelia Janus.",
-   "noteEN": "Son of Hendrik and Cornelia Janus."
+   "noteEN": "Son of Hendrik and Cornelia Janus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Web search 25 Dec 2026: dates/parents only (b. 10 Oct 1923/24 candidate, d. Oct 1997 Maidstone), no occupation found."
   },
   {
    "id": "evelyn-janus-william",
@@ -1903,7 +2493,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vrouw van Willie Janus, Maidstone.",
-   "noteEN": "Wife of Willie Janus, Maidstone."
+   "noteEN": "Wife of Willie Janus, Maidstone.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "kelly-janus",
@@ -1919,7 +2514,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Derde van vier kinderen van Willie en Evelyn; moeder van Kolby.",
-   "noteEN": "Third of four children of Willie and Evelyn; mother of Kolby."
+   "noteEN": "Third of four children of Willie and Evelyn; mother of Kolby.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "1967-2019; no occupation in research-janus.md or web 25 Dec 2026. Recent - left unknown."
   },
   {
    "id": "helena-janus-pike",
@@ -1935,7 +2535,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Nicht van Koos; onderwijzeres en familiehistorica te Waseca, contact met Nederlandse familie.",
-   "noteEN": "Koos's cousin; teacher and family historian at Waseca, in contact with Dutch family."
+   "noteEN": "Koos's cousin; teacher and family historian at Waseca, in contact with Dutch family.",
+   "occNL": "onderwijzeres",
+   "occEN": "teacher",
+   "occCategory": "education",
+   "occConfidence": "confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "ronald-pike",
@@ -1951,7 +2556,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Man van Helena Janus, boer bij Forest Bank/Waseca.",
-   "noteEN": "Husband of Helena Janus, farmer at Forest Bank/Waseca."
+   "noteEN": "Husband of Helena Janus, farmer at Forest Bank/Waseca.",
+   "occNL": "boer",
+   "occEN": "farmer",
+   "occCategory": "agriculture",
+   "occConfidence": "confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "everard-pike",
@@ -1967,7 +2577,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Vader van Ronald Pike, Lashburn/Waseca.",
-   "noteEN": "Father of Ronald Pike, Lashburn/Waseca."
+   "noteEN": "Father of Ronald Pike, Lashburn/Waseca.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "winifred-pike",
@@ -1983,7 +2598,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Moeder van Ronald Pike.",
-   "noteEN": "Mother of Ronald Pike."
+   "noteEN": "Mother of Ronald Pike.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "ellen-pike-oddan",
@@ -1992,14 +2612,19 @@ window.FAMILY_DATA = {
    "death": "2017-07-18",
    "birthPlace": "Maidstone, Saskatchewan, Canada",
    "deathPlace": "Maidstone, Saskatchewan, Canada",
-   "occ": null,
+   "occ": "lerares; later medewerkster van een provinciaal parlementslid, boerin/veehoudster en muzieklerares / teacher; later constituency assistant to an MLA, farmer/Hereford rancher and music teacher",
    "father": "ronald-pike",
    "mother": "helena-janus-pike",
    "spouse": "maurice-oddan",
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Enig bekend kind van Helena en Ronald Pike.",
-   "noteEN": "Only known child of Helena and Ronald Pike."
+   "noteEN": "Only known child of Helena and Ronald Pike.",
+   "occNL": "lerares; later medewerkster van een provinciaal parlementslid, boerin/veehoudster en muzieklerares",
+   "occEN": "teacher; later constituency assistant to an MLA, farmer/Hereford rancher and music teacher",
+   "occCategory": "agriculture",
+   "occConfidence": "Confirmed",
+   "occSource": "McCaw Funeral Service obituary, Phoebe 'Ellen' Oddan: taught Lloydminster, Lashburn, Waseca, Hillmond, Maidstone; Constituency Assistant for MLA Violet Stanger; farming/Hereford ranching; music teacher. https://mccawfuneralservice.com/tribute/details/2663/Ellen-Oddan/charities.html"
   },
   {
    "id": "maurice-oddan",
@@ -2015,7 +2640,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Man van Ellen Pike.",
-   "noteEN": "Husband of Ellen Pike."
+   "noteEN": "Husband of Ellen Pike.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "mark-oddan",
@@ -2031,7 +2661,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Confirmed",
    "noteNL": "Zoon van Ellen Pike en Maurice Oddan.",
-   "noteEN": "Son of Ellen Pike and Maurice Oddan."
+   "noteEN": "Son of Ellen Pike and Maurice Oddan.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "cornelia-nellie-janus",
@@ -2047,7 +2682,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Jongste Janus-kind.",
-   "noteEN": "Youngest Janus child."
+   "noteEN": "Youngest Janus child.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "ernie-bruder",
@@ -2063,7 +2703,12 @@ window.FAMILY_DATA = {
    "branch": "dejong",
    "confidence": "Probable",
    "noteNL": "Man van Nellie Janus.",
-   "noteEN": "Husband of Nellie Janus."
+   "noteEN": "Husband of Nellie Janus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "matthijs-dijkgraaf",
@@ -2079,7 +2724,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Family-stated",
    "noteNL": "Zoon van Robbert Dijkgraaf en Pia de Jong; de hoofdpersoon van deze stamboom.",
-   "noteEN": "Son of Robbert Dijkgraaf and Pia de Jong; the subject of this family tree."
+   "noteEN": "Son of Robbert Dijkgraaf and Pia de Jong; the subject of this family tree.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jurriaan-dijkgraaf",
@@ -2095,7 +2745,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Family-stated",
    "noteNL": "Oudste kind van Robbert Dijkgraaf en Pia de Jong.",
-   "noteEN": "Eldest child of Robbert Dijkgraaf and Pia de Jong."
+   "noteEN": "Eldest child of Robbert Dijkgraaf and Pia de Jong.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "charlotte-dijkgraaf",
@@ -2111,7 +2766,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Family-stated",
    "noteNL": "Jongste kind van Robbert Dijkgraaf en Pia de Jong.",
-   "noteEN": "Youngest child of Robbert Dijkgraaf and Pia de Jong."
+   "noteEN": "Youngest child of Robbert Dijkgraaf and Pia de Jong.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "robbert-dijkgraaf",
@@ -2120,14 +2780,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Ridderkerk",
    "deathPlace": null,
-   "occ": "theoretical physicist, professor and former minister",
+   "occ": "theoretisch fysicus, hoogleraar en oud-minister / theoretical physicist, professor and former minister",
    "father": "jacob-jaap-dijkgraaf-1930",
    "mother": "regina-cornelia-maria-jansen",
    "spouse": "pia-de-jong",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Enig kind van Jaap Dijkgraaf en Reggie Jansen; fysicus en minister van Onderwijs 2022-2024.",
-   "noteEN": "Only child of Jaap Dijkgraaf and Reggie Jansen; physicist and Dutch education minister 2022-2024."
+   "noteEN": "Only child of Jaap Dijkgraaf and Reggie Jansen; physicist and Dutch education minister 2022-2024.",
+   "occNL": "theoretisch fysicus, hoogleraar en oud-minister",
+   "occEN": "theoretical physicist, professor and former minister",
+   "occCategory": "science",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "hester-dijkgraaf-1915",
@@ -2136,14 +2801,19 @@ window.FAMILY_DATA = {
    "death": "1986-11-25",
    "birthPlace": "Delft",
    "deathPlace": "Bussum",
-   "occ": "Bijenkorf waitress",
+   "occ": "serveerster bij de Bijenkorf / Bijenkorf waitress",
    "father": "teunis-teun-dijkgraaf-1889",
    "mother": "aartje-koert",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Oudste van negen kinderen van Teun Dijkgraaf en Aartje Koert.",
-   "noteEN": "Eldest of nine children of Teun Dijkgraaf and Aartje Koert."
+   "noteEN": "Eldest of nine children of Teun Dijkgraaf and Aartje Koert.",
+   "occNL": "serveerster bij de Bijenkorf",
+   "occEN": "Bijenkorf waitress",
+   "occCategory": "services",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jobje-dijkgraaf-1916",
@@ -2159,7 +2829,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teun Dijkgraaf en Aartje Koert.",
-   "noteEN": "Daughter of Teun Dijkgraaf and Aartje Koert."
+   "noteEN": "Daughter of Teun Dijkgraaf and Aartje Koert.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "johanna-maria-dijkgraaf-1919",
@@ -2168,14 +2843,19 @@ window.FAMILY_DATA = {
    "death": "1971-07-24",
    "birthPlace": "Delft",
    "deathPlace": "Hilversum",
-   "occ": "domestic servant",
+   "occ": "dienstbode / domestic servant",
    "father": "teunis-teun-dijkgraaf-1889",
    "mother": "aartje-koert",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teun en Aartje; moeder van zeven kinderen, echtgenoot niet vermeld in bronnen.",
-   "noteEN": "Daughter of Teun and Aartje; mother of seven, spouse withheld in sources."
+   "noteEN": "Daughter of Teun and Aartje; mother of seven, spouse withheld in sources.",
+   "occNL": "dienstbode",
+   "occEN": "domestic servant",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelia-corrie-dijkgraaf-1921",
@@ -2191,7 +2871,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teun Dijkgraaf en Aartje Koert.",
-   "noteEN": "Daughter of Teun Dijkgraaf and Aartje Koert."
+   "noteEN": "Daughter of Teun Dijkgraaf and Aartje Koert.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "aaltje-elly-dijkgraaf-1922",
@@ -2200,14 +2885,19 @@ window.FAMILY_DATA = {
    "death": "1981-07-16",
    "birthPlace": "Brielle",
    "deathPlace": "Rotterdam",
-   "occ": "domestic servant",
+   "occ": "dienstbode / domestic servant",
    "father": "teunis-teun-dijkgraaf-1889",
    "mother": "aartje-koert",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teun Dijkgraaf en Aartje Koert.",
-   "noteEN": "Daughter of Teun Dijkgraaf and Aartje Koert."
+   "noteEN": "Daughter of Teun Dijkgraaf and Aartje Koert.",
+   "occNL": "dienstbode",
+   "occEN": "domestic servant",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "teunis-teun-dijkgraaf-1924",
@@ -2216,14 +2906,19 @@ window.FAMILY_DATA = {
    "death": "1988-12-23",
    "birthPlace": "Delft",
    "deathPlace": "Culemborg",
-   "occ": "cigar maker, bookkeeper and business manager",
+   "occ": "sigarenmaker, boekhouder en bedrijfsleider / cigar maker, bookkeeper and business manager",
    "father": "teunis-teun-dijkgraaf-1889",
    "mother": "aartje-koert",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teun en Aartje die zijn vader volgde in de sigarenhandel.",
-   "noteEN": "Son of Teun and Aartje who followed his father into the cigar trade."
+   "noteEN": "Son of Teun and Aartje who followed his father into the cigar trade.",
+   "occNL": "sigarenmaker, boekhouder en bedrijfsleider",
+   "occEN": "cigar maker, bookkeeper and business manager",
+   "occCategory": "industry",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "willem-wim-dijkgraaf-1927",
@@ -2232,14 +2927,19 @@ window.FAMILY_DATA = {
    "death": "2012-11-08",
    "birthPlace": "Delft",
    "deathPlace": "Culemborg",
-   "occ": "sales manager",
+   "occ": "verkoopmanager / sales manager",
    "father": "teunis-teun-dijkgraaf-1889",
    "mother": "aartje-koert",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teun Dijkgraaf en Aartje Koert; echtgenote niet vermeld in bronnen.",
-   "noteEN": "Son of Teun Dijkgraaf and Aartje Koert; spouse withheld in sources."
+   "noteEN": "Son of Teun Dijkgraaf and Aartje Koert; spouse withheld in sources.",
+   "occNL": "verkoopmanager",
+   "occEN": "sales manager",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jacob-jaap-dijkgraaf-1930",
@@ -2248,14 +2948,19 @@ window.FAMILY_DATA = {
    "death": "1988-05-02",
    "birthPlace": "Culemborg",
    "deathPlace": "Culemborg",
-   "occ": "EEG assistant, Port of Rotterdam",
+   "occ": "EEG-assistent, Havenbedrijf Rotterdam / EEG assistant, Port of Rotterdam",
    "father": "teunis-teun-dijkgraaf-1889",
    "mother": "aartje-koert",
    "spouse": "regina-cornelia-maria-jansen",
    "branch": "dijkgraaf",
    "confidence": "Family-stated",
    "noteNL": "Vader van Robbert; EEG-assistent bij het Havenbedrijf Rotterdam, niet kerkelijk, woonde in Ridderkerk.",
-   "noteEN": "Robbert's father; EEG assistant at the Port of Rotterdam, not religious, lived in Ridderkerk."
+   "noteEN": "Robbert's father; EEG assistant at the Port of Rotterdam, not religious, lived in Ridderkerk.",
+   "occNL": "EEG-assistent, Havenbedrijf Rotterdam",
+   "occEN": "EEG assistant, Port of Rotterdam",
+   "occCategory": "government",
+   "occConfidence": "Family-stated",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "tannetje-tanny-dijkgraaf-1932",
@@ -2271,7 +2976,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Jongste van de negen kinderen van Teun Dijkgraaf en Aartje Koert.",
-   "noteEN": "Youngest of the nine children of Teun Dijkgraaf and Aartje Koert."
+   "noteEN": "Youngest of the nine children of Teun Dijkgraaf and Aartje Koert.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "teunis-teun-dijkgraaf-1889",
@@ -2280,14 +2990,19 @@ window.FAMILY_DATA = {
    "death": "1969-10-12",
    "birthPlace": "Brielle",
    "deathPlace": "Culemborg",
-   "occ": "cigar maker (Trio factory, Culemborg)",
+   "occ": "sigarenmaker (Trio-fabriek, Culemborg) / cigar maker (Trio factory, Culemborg)",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": "aartje-koert",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Sigarenmaker die verhuisde Brielle-Delft-Culemborg; vader van negen kinderen waaronder Jaap.",
-   "noteEN": "Cigar maker who moved Brielle-Delft-Culemborg; father of nine including Jaap."
+   "noteEN": "Cigar maker who moved Brielle-Delft-Culemborg; father of nine including Jaap.",
+   "occNL": "sigarenmaker (Trio-fabriek, Culemborg)",
+   "occEN": "cigar maker (Trio factory, Culemborg)",
+   "occCategory": "industry",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "aartje-koert",
@@ -2303,7 +3018,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Laat kind wiens ouders stierven toen zij vier of vijf was; trouwde in 1914 te Brielle met Teun.",
-   "noteEN": "Late child whose parents died when she was four or five; married Teun in Brielle in 1914."
+   "noteEN": "Late child whose parents died when she was four or five; married Teun in Brielle in 1914.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "johanna-maria-koert",
@@ -2319,7 +3039,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Bekende oudere zus van Aartje Koert.",
-   "noteEN": "Known elder sister of Aartje Koert."
+   "noteEN": "Known elder sister of Aartje Koert.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelis-koert",
@@ -2335,7 +3060,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Aartje Koert.",
-   "noteEN": "Father of Aartje Koert."
+   "noteEN": "Father of Aartje Koert.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "hester-romijn",
@@ -2351,7 +3081,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Aartje Koert.",
-   "noteEN": "Mother of Aartje Koert."
+   "noteEN": "Mother of Aartje Koert.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "willem-koert",
@@ -2367,7 +3102,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Possible",
    "noteNL": "Trouwde in 1845 te Oude-Tonge met Tannetje Menheer; zijn identiteit blijft onopgelost.",
-   "noteEN": "Married Tannetje Menheer at Oude-Tonge in 1845; his identity remains unresolved."
+   "noteEN": "Married Tannetje Menheer at Oude-Tonge in 1845; his identity remains unresolved.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "tannetje-menheer",
@@ -2383,7 +3123,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Cornelis Koert, dochter van Cornelis Menheer en Lena Dekker.",
-   "noteEN": "Mother of Cornelis Koert, daughter of Cornelis Menheer and Lena Dekker."
+   "noteEN": "Mother of Cornelis Koert, daughter of Cornelis Menheer and Lena Dekker.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arij-romeijn",
@@ -2399,7 +3144,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Hester Romijn.",
-   "noteEN": "Father of Hester Romijn."
+   "noteEN": "Father of Hester Romijn.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "aaltje-arensman",
@@ -2415,7 +3165,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Hester Romijn; familie verhuisde van Zwaluwe naar Stad aan 't Haringvliet.",
-   "noteEN": "Mother of Hester Romijn; family moved from Zwaluwe to Stad aan 't Haringvliet."
+   "noteEN": "Mother of Hester Romijn; family moved from Zwaluwe to Stad aan 't Haringvliet.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "adriana-pietertje-dijkgraaf-1890",
@@ -2424,14 +3179,19 @@ window.FAMILY_DATA = {
    "death": "1935-03-03",
    "birthPlace": "Brielle",
    "deathPlace": "Velsen",
-   "occ": "seamstress",
+   "occ": "naaister / seamstress",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teunis en Jobje; moeder van Lena van Heijzen.",
-   "noteEN": "Daughter of Teunis and Jobje; mother of Lena van Heijzen."
+   "noteEN": "Daughter of Teunis and Jobje; mother of Lena van Heijzen.",
+   "occNL": "naaister",
+   "occEN": "seamstress",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jacob-dijkgraaf-1892",
@@ -2440,14 +3200,19 @@ window.FAMILY_DATA = {
    "death": "1967-05-11",
    "birthPlace": "Brielle",
    "deathPlace": "South Bend, Washington, USA",
-   "occ": "merchant-navy machinist, carpenter and mill worker",
+   "occ": "koopvaardij-machinist, timmerman en molenarbeider / merchant-navy machinist, carpenter and mill worker",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Emigrant naar de VS; hertrouwde in 1939 in Brooklyn, vader van Lorenzo Dykgraaf.",
-   "noteEN": "Emigrant to the USA; remarried in Brooklyn in 1939, father of Lorenzo Dykgraaf."
+   "noteEN": "Emigrant to the USA; remarried in Brooklyn in 1939, father of Lorenzo Dykgraaf.",
+   "occNL": "koopvaardij-machinist, timmerman en molenarbeider",
+   "occEN": "merchant-navy machinist, carpenter and mill worker",
+   "occCategory": "maritime",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "lorenzo-dykgraaf",
@@ -2456,14 +3221,19 @@ window.FAMILY_DATA = {
    "death": "1981-02-16",
    "birthPlace": "New York, USA",
    "deathPlace": "Vancouver, Washington, USA",
-   "occ": "SP&S Railway employee",
+   "occ": "werknemer SP&S Railway / SP&S Railway employee",
    "father": "jacob-dijkgraaf-1892",
    "mother": null,
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "In Amerika geboren zoon van emigrant Jacob Dijkgraaf.",
-   "noteEN": "American-born son of emigrant Jacob Dijkgraaf."
+   "noteEN": "American-born son of emigrant Jacob Dijkgraaf.",
+   "occNL": "werknemer SP&S Railway",
+   "occEN": "SP&S Railway employee",
+   "occCategory": "transport",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "sara-elizabeth-jacoba-dijkgraaf-1894",
@@ -2479,7 +3249,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Het lang ontbrekende vierde kind van Teunis en Jobje, gevonden in het Brielse bevolkingsregister.",
-   "noteEN": "The long-missing fourth child of Teunis and Jobje, found in the Brielle population register."
+   "noteEN": "The long-missing fourth child of Teunis and Jobje, found in the Brielle population register.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "pieter-piet-dijkgraaf-1896",
@@ -2488,14 +3263,19 @@ window.FAMILY_DATA = {
    "death": "1972-12-28",
    "birthPlace": "Brielle",
    "deathPlace": "'s-Gravenhage",
-   "occ": "adjutant non-commissioned officer, military administration",
+   "occ": "adjudant-onderofficier, militaire administratie / adjutant non-commissioned officer, military administration",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teunis en Jobje; vader van Frits en Bas Dijkgraaf.",
-   "noteEN": "Son of Teunis and Jobje; father of Frits and Bas Dijkgraaf."
+   "noteEN": "Son of Teunis and Jobje; father of Frits and Bas Dijkgraaf.",
+   "occNL": "adjudant-onderofficier, militaire administratie",
+   "occEN": "adjutant non-commissioned officer, military administration",
+   "occCategory": "religion",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelis-dijkgraaf-1898",
@@ -2504,14 +3284,19 @@ window.FAMILY_DATA = {
    "death": "1971-07-19",
    "birthPlace": "Brielle",
    "deathPlace": "Tilburg",
-   "occ": "electrician and supervisor",
+   "occ": "elektricien en opzichter / electrician and supervisor",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": "jitske-bennink",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teunis en Jobje; vader van chemicus Ir. Cornelis Dijkgraaf.",
-   "noteEN": "Son of Teunis and Jobje; father of chemist Ir. Cornelis Dijkgraaf."
+   "noteEN": "Son of Teunis and Jobje; father of chemist Ir. Cornelis Dijkgraaf.",
+   "occNL": "elektricien en opzichter",
+   "occEN": "electrician and supervisor",
+   "occCategory": "industry",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jitske-bennink",
@@ -2527,7 +3312,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vrouw van Cornelis Dijkgraaf (1898), getrouwd te Velsen in 1926.",
-   "noteEN": "Wife of Cornelis Dijkgraaf (1898), married Velsen 1926."
+   "noteEN": "Wife of Cornelis Dijkgraaf (1898), married Velsen 1926.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arij-dijkgraaf-1900",
@@ -2536,14 +3326,19 @@ window.FAMILY_DATA = {
    "death": "1978",
    "birthPlace": "Brielle",
    "deathPlace": null,
-   "occ": "PTT head supervisor, director of seamen's homes",
+   "occ": "hoofdopzichter PTT, directeur zeemanshuizen / PTT head supervisor, director of seamen's homes",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": "lijntje-t-mannetje",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teunis en Jobje; sterfdatum en -plaats verschillen tussen bronnen.",
-   "noteEN": "Son of Teunis and Jobje; death date and place conflict between sources."
+   "noteEN": "Son of Teunis and Jobje; death date and place conflict between sources.",
+   "occNL": "hoofdopzichter PTT, directeur zeemanshuizen",
+   "occEN": "PTT head supervisor, director of seamen's homes",
+   "occCategory": "government",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "lijntje-t-mannetje",
@@ -2559,7 +3354,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vrouw van Arij Dijkgraaf, getrouwd te Brielle in 1924; moeder van Teun en Ko.",
-   "noteEN": "Wife of Arij Dijkgraaf, married Brielle 1924; mother of Teun and Ko."
+   "noteEN": "Wife of Arij Dijkgraaf, married Brielle 1924; mother of Teun and Ko.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jacoba-ko-dijkgraaf-1928",
@@ -2575,7 +3375,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Arij Dijkgraaf die overleed in Iquitos, Peru.",
-   "noteEN": "Daughter of Arij Dijkgraaf who died in Iquitos, Peru."
+   "noteEN": "Daughter of Arij Dijkgraaf who died in Iquitos, Peru.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelia-dijkgraaf-1903",
@@ -2591,7 +3396,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teunis en Jobje die op zesjarige leeftijd overleed.",
-   "noteEN": "Daughter of Teunis and Jobje who died aged six."
+   "noteEN": "Daughter of Teunis and Jobje who died aged six.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "job-dijkgraaf-1908",
@@ -2600,14 +3410,19 @@ window.FAMILY_DATA = {
    "death": "1987-07-13",
    "birthPlace": "Brielle",
    "deathPlace": "Aptos, California, USA",
-   "occ": "carpenter, contractor and master carpenter",
+   "occ": "timmerman, aannemer en meester-timmerman / carpenter, contractor and master carpenter",
    "father": "teunis-dijkgraaf-1858",
    "mother": "jobje-van-dijk",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Jongste kind van Teunis en Jobje; emigreerde naar Californie.",
-   "noteEN": "Youngest child of Teunis and Jobje; emigrated to California."
+   "noteEN": "Youngest child of Teunis and Jobje; emigrated to California.",
+   "occNL": "timmerman, aannemer en meester-timmerman",
+   "occEN": "carpenter, contractor and master carpenter",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "henry-c-dijkgraaf",
@@ -2616,14 +3431,19 @@ window.FAMILY_DATA = {
    "death": "2008-10-07",
    "birthPlace": "Rotterdam",
    "deathPlace": "Buffalo, Missouri, USA",
-   "occ": "diesel engineer, Southern Pacific",
+   "occ": "dieselmonteur, Southern Pacific / diesel engineer, Southern Pacific",
    "father": "job-dijkgraaf-1908",
    "mother": null,
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van emigrant Job Dijkgraaf.",
-   "noteEN": "Son of emigrant Job Dijkgraaf."
+   "noteEN": "Son of emigrant Job Dijkgraaf.",
+   "occNL": "dieselmonteur, Southern Pacific",
+   "occEN": "diesel engineer, Southern Pacific",
+   "occCategory": "industry",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "teunis-dijkgraaf-1858",
@@ -2632,14 +3452,19 @@ window.FAMILY_DATA = {
    "death": "1942-01-31",
    "birthPlace": "Brielle",
    "deathPlace": "Delft",
-   "occ": "osier worker and market gardener",
+   "occ": "griendwerker en tuinder / osier worker and market gardener",
    "father": "teunis-dijkgraaf-1815",
    "mother": "cornelia-van-toledo",
    "spouse": "jobje-van-dijk",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Overgrootvader van Robbert, door Robbert zelf genoemd: geboren 1858, een van tien kinderen.",
-   "noteEN": "Robbert's great-grandfather, named by Robbert himself: born 1858, one of ten children."
+   "noteEN": "Robbert's great-grandfather, named by Robbert himself: born 1858, one of ten children.",
+   "occNL": "griendwerker en tuinder",
+   "occEN": "osier worker and market gardener",
+   "occCategory": "agriculture",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jobje-van-dijk",
@@ -2648,14 +3473,19 @@ window.FAMILY_DATA = {
    "death": "1952-04-30",
    "birthPlace": "Rozenburg",
    "deathPlace": "Rijswijk",
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": "pieter-van-dijk",
    "mother": "adriana-pietertje-moerman",
    "spouse": "teunis-dijkgraaf-1858",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Vrouw van Teunis (1858), getrouwd te Brielle in 1888; overleefde hem tien jaar.",
-   "noteEN": "Wife of Teunis (1858), married Brielle 1888; outlived him by ten years."
+   "noteEN": "Wife of Teunis (1858), married Brielle 1888; outlived him by ten years.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Genealogie Mostert: 'Beroep: ZONDER BEROEP (1888-1952)' https://www.genealogieonline.nl/genealogie_mostert/I60383.php; also research-voorneputten.md:329 / research-vp-spouses.md:31 citing Mostert and OpenArchieven Brielle bevolkingsregister https://www.openarchieven.nl/svp:50E7AF77-DA31-0E10-E053-CA00A8C0D2B4"
   },
   {
    "id": "pieter-van-dijk",
@@ -2664,14 +3494,19 @@ window.FAMILY_DATA = {
    "death": "1910",
    "birthPlace": "Rozenburg",
    "deathPlace": null,
-   "occ": "labourer",
+   "occ": "arbeider / labourer",
    "father": "jan-jansz-van-dijk",
    "mother": "ariaantje-voogt",
    "spouse": "adriana-pietertje-moerman",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Jobje van Dijk.",
-   "noteEN": "Father of Jobje van Dijk."
+   "noteEN": "Father of Jobje van Dijk.",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "adriana-pietertje-moerman",
@@ -2687,7 +3522,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Moeder van Jobje van Dijk; kon haar huwelijksakte niet ondertekenen.",
-   "noteEN": "Mother of Jobje van Dijk; could not sign her marriage record."
+   "noteEN": "Mother of Jobje van Dijk; could not sign her marriage record.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jan-jansz-van-dijk",
@@ -2696,14 +3536,19 @@ window.FAMILY_DATA = {
    "death": "1873-10-13",
    "birthPlace": "Rozenburg",
    "deathPlace": "Rozenburg",
-   "occ": "farm servant",
+   "occ": "boerenknecht / farm servant",
    "father": null,
    "mother": null,
    "spouse": "ariaantje-voogt",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootvader van Jobje van Dijk.",
-   "noteEN": "Grandfather of Jobje van Dijk."
+   "noteEN": "Grandfather of Jobje van Dijk.",
+   "occNL": "boerenknecht",
+   "occEN": "farm servant",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "ariaantje-voogt",
@@ -2712,14 +3557,19 @@ window.FAMILY_DATA = {
    "death": "1876-12-19",
    "birthPlace": "Rozenburg",
    "deathPlace": "Rozenburg",
-   "occ": "maidservant",
+   "occ": "dienstbode / maidservant",
    "father": null,
    "mother": null,
    "spouse": "jan-jansz-van-dijk",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Grootmoeder van Jobje van Dijk.",
-   "noteEN": "Grandmother of Jobje van Dijk."
+   "noteEN": "Grandmother of Jobje van Dijk.",
+   "occNL": "dienstbode",
+   "occEN": "maidservant",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "johan-jorrich-moerman",
@@ -2728,14 +3578,19 @@ window.FAMILY_DATA = {
    "death": "1896-01-28",
    "birthPlace": "Rockanje",
    "deathPlace": "Oostvoorne",
-   "occ": "labourer",
+   "occ": "arbeider / labourer",
    "father": null,
    "mother": null,
    "spouse": "jobje-warbout",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Grootvader van Jobje van Dijk, vernoemd naar zijn grootvader Johan Jorg de Boer.",
-   "noteEN": "Grandfather of Jobje van Dijk, named for his maternal grandfather Johan Jorg de Boer."
+   "noteEN": "Grandfather of Jobje van Dijk, named for his maternal grandfather Johan Jorg de Boer.",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jobje-warbout",
@@ -2751,7 +3606,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootmoeder en naamgeefster van Jobje van Dijk.",
-   "noteEN": "Grandmother and namesake of Jobje van Dijk."
+   "noteEN": "Grandmother and namesake of Jobje van Dijk.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "teunis-dijkgraaf-1815",
@@ -2760,14 +3620,19 @@ window.FAMILY_DATA = {
    "death": "1870-03-23",
    "birthPlace": "Piershil",
    "deathPlace": "Brielle",
-   "occ": "carpenter",
+   "occ": "timmerman / carpenter",
    "father": "pieter-dijkgraaf-1776",
    "mother": "magcheltje-meeldijk",
    "spouse": "cornelia-van-toledo",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Timmerman; vader van tien kinderen bij Cornelia van Toledo, van wie vier volwassen werden.",
-   "noteEN": "Carpenter; father of ten children by Cornelia van Toledo, four reaching adulthood."
+   "noteEN": "Carpenter; father of ten children by Cornelia van Toledo, four reaching adulthood.",
+   "occNL": "timmerman",
+   "occEN": "carpenter",
+   "occCategory": "crafts",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "fietje-van-der-bruggen",
@@ -2783,7 +3648,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Teunis (1815), moeder van Margrieta en Arij.",
-   "noteEN": "First wife of Teunis (1815), mother of Margrieta and Arij."
+   "noteEN": "First wife of Teunis (1815), mother of Margrieta and Arij.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "margrieta-maggeltje-dijkgraaf-1838",
@@ -2799,7 +3669,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Teunis (1815) en Fietje; moeder van de Kruijne-kinderen.",
-   "noteEN": "Daughter of Teunis (1815) and Fietje; mother of the Kruijne children."
+   "noteEN": "Daughter of Teunis (1815) and Fietje; mother of the Kruijne children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arij-dijkgraaf-1841",
@@ -2808,14 +3683,19 @@ window.FAMILY_DATA = {
    "death": "1928-03-31",
    "birthPlace": "Brielle",
    "deathPlace": "Brielle",
-   "occ": "osier worker and farm labourer",
+   "occ": "griendwerker en boerenarbeider / osier worker and farm labourer",
    "father": "teunis-dijkgraaf-1815",
    "mother": "fietje-van-der-bruggen",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teunis (1815) en Fietje van der Bruggen.",
-   "noteEN": "Son of Teunis (1815) and Fietje van der Bruggen."
+   "noteEN": "Son of Teunis (1815) and Fietje van der Bruggen.",
+   "occNL": "griendwerker en boerenarbeider",
+   "occEN": "osier worker and farm labourer",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "pieter-dijkgraaf-1847",
@@ -2824,14 +3704,19 @@ window.FAMILY_DATA = {
    "death": "1931-07-13",
    "birthPlace": "Brielle",
    "deathPlace": "Brielle",
-   "occ": "workman",
+   "occ": "werkman / workman",
    "father": "teunis-dijkgraaf-1815",
    "mother": "cornelia-van-toledo",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Oudste overlevende kind van Teunis (1815) en Cornelia van Toledo.",
-   "noteEN": "Eldest surviving child of Teunis (1815) and Cornelia van Toledo."
+   "noteEN": "Eldest surviving child of Teunis (1815) and Cornelia van Toledo.",
+   "occNL": "werkman",
+   "occEN": "workman",
+   "occCategory": "industry",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jacob-dijkgraaf-1849",
@@ -2847,7 +3732,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teunis en Cornelia die op zestienjarige leeftijd overleed.",
-   "noteEN": "Son of Teunis and Cornelia who died aged sixteen."
+   "noteEN": "Son of Teunis and Cornelia who died aged sixteen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelis-dijkgraaf-1856",
@@ -2856,14 +3746,19 @@ window.FAMILY_DATA = {
    "death": "1938-04-27",
    "birthPlace": "Brielle",
    "deathPlace": "Brielle",
-   "occ": "labourer and market gardener",
+   "occ": "arbeider en tuinder / labourer and market gardener",
    "father": "teunis-dijkgraaf-1815",
    "mother": "cornelia-van-toledo",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Teunis (1815) en Cornelia; vader van tien kinderen.",
-   "noteEN": "Son of Teunis (1815) and Cornelia; father of ten children."
+   "noteEN": "Son of Teunis (1815) and Cornelia; father of ten children.",
+   "occNL": "arbeider en tuinder",
+   "occEN": "labourer and market gardener",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "sara-elizabeth-dijkgraaf-1863",
@@ -2879,7 +3774,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Jongste overlevende kind van Teunis (1815) en Cornelia van Toledo.",
-   "noteEN": "Youngest surviving child of Teunis (1815) and Cornelia van Toledo."
+   "noteEN": "Youngest surviving child of Teunis (1815) and Cornelia van Toledo.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelia-van-toledo",
@@ -2895,7 +3795,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Tweede vrouw van Teunis (1815); als enige van het gezelschap kon zij niet ondertekenen.",
-   "noteEN": "Second wife of Teunis (1815); alone among the wedding party she could not sign."
+   "noteEN": "Second wife of Teunis (1815); alone among the wedding party she could not sign.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jacob-van-toledo",
@@ -2904,14 +3809,19 @@ window.FAMILY_DATA = {
    "death": "1852-01-17",
    "birthPlace": "Brielle",
    "deathPlace": "Brielle",
-   "occ": "labourer",
+   "occ": "arbeider / labourer",
    "father": "dirk-van-toledo",
    "mother": "arendje-van-der-voorden",
    "spouse": "sara-tempelaar",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Cornelia van Toledo.",
-   "noteEN": "Father of Cornelia van Toledo."
+   "noteEN": "Father of Cornelia van Toledo.",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "sara-tempelaar",
@@ -2920,14 +3830,19 @@ window.FAMILY_DATA = {
    "death": "1859-07-12",
    "birthPlace": "Poortugaal",
    "deathPlace": "Brielle",
-   "occ": "maidservant",
+   "occ": "dienstbode / maidservant",
    "father": "leendert-tempelaar",
    "mother": "cornelia-van-bree",
    "spouse": "jacob-van-toledo",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Cornelia van Toledo.",
-   "noteEN": "Mother of Cornelia van Toledo."
+   "noteEN": "Mother of Cornelia van Toledo.",
+   "occNL": "dienstbode",
+   "occEN": "maidservant",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "dirk-van-toledo",
@@ -2943,7 +3858,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootvader van Cornelia van Toledo.",
-   "noteEN": "Grandfather of Cornelia van Toledo."
+   "noteEN": "Grandfather of Cornelia van Toledo.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arendje-van-der-voorden",
@@ -2959,7 +3879,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootmoeder van Cornelia van Toledo.",
-   "noteEN": "Grandmother of Cornelia van Toledo."
+   "noteEN": "Grandmother of Cornelia van Toledo.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelis-adrianusz-van-toledo",
@@ -2975,7 +3900,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Overgrootvader van Cornelia van Toledo.",
-   "noteEN": "Great-grandfather of Cornelia van Toledo."
+   "noteEN": "Great-grandfather of Cornelia van Toledo.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jaapje-groenendijk",
@@ -2991,7 +3921,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Overgrootmoeder van Cornelia van Toledo, jong wees geworden.",
-   "noteEN": "Great-grandmother of Cornelia van Toledo, orphaned young."
+   "noteEN": "Great-grandmother of Cornelia van Toledo, orphaned young.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "adrianus-van-toledo",
@@ -3000,14 +3935,19 @@ window.FAMILY_DATA = {
    "death": "1734",
    "birthPlace": "Oudenhoorn",
    "deathPlace": null,
-   "occ": "wheelwright",
+   "occ": "wagenmaker / wheelwright",
    "father": "adam-van-toledo",
    "mother": "grietje-lambertsdr",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Wagenmaker te Oudenhoorn; vader van Cornelis Adrianusz.",
-   "noteEN": "Wheelwright at Oudenhoorn; father of Cornelis Adrianusz."
+   "noteEN": "Wheelwright at Oudenhoorn; father of Cornelis Adrianusz.",
+   "occNL": "wagenmaker",
+   "occEN": "wheelwright",
+   "occCategory": "transport",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "adam-van-toledo",
@@ -3016,14 +3956,19 @@ window.FAMILY_DATA = {
    "death": "1712-12-16",
    "birthPlace": "Schipluiden",
    "deathPlace": "Nieuw-Helvoet",
-   "occ": "wheelwright, schoolmaster, churchwarden",
+   "occ": "wagenmaker, schoolmeester en kerkvoogd / wheelwright, schoolmaster and churchwarden",
    "father": "joris-florisz-van-toledo",
    "mother": null,
    "spouse": "grietje-lambertsdr",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Verhuisde in 1666 van Schipluiden naar Voorne; de lijn van Toledo is Nederlands, niet Spaans.",
-   "noteEN": "Moved from Schipluiden to Voorne in 1666; the van Toledo line is Dutch, not Spanish."
+   "noteEN": "Moved from Schipluiden to Voorne in 1666; the van Toledo line is Dutch, not Spanish.",
+   "occNL": "wagenmaker, schoolmeester en kerkvoogd",
+   "occEN": "wheelwright, schoolmaster and churchwarden",
+   "occCategory": "education",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "grietje-lambertsdr",
@@ -3039,7 +3984,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Adrianus van Toledo.",
-   "noteEN": "Mother of Adrianus van Toledo."
+   "noteEN": "Mother of Adrianus van Toledo.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "joris-florisz-van-toledo",
@@ -3048,14 +3998,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "wheelwright",
+   "occ": "wagenmaker / wheelwright",
    "father": null,
    "mother": null,
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vroegste getraceerde wagenmaker van Toledo.",
-   "noteEN": "Earliest traced van Toledo wheelwright."
+   "noteEN": "Earliest traced van Toledo wheelwright.",
+   "occNL": "wagenmaker",
+   "occEN": "wheelwright",
+   "occCategory": "transport",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "leendert-tempelaar",
@@ -3064,14 +4019,19 @@ window.FAMILY_DATA = {
    "death": "1799-04-17",
    "birthPlace": "Poortugaal",
    "deathPlace": "Poortugaal",
-   "occ": "labourer",
+   "occ": "arbeider / labourer",
    "father": null,
    "mother": null,
    "spouse": "cornelia-van-bree",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Sara Tempelaar; trouwde als onvermogend.",
-   "noteEN": "Father of Sara Tempelaar; married as 'onvermogend' (without means)."
+   "noteEN": "Father of Sara Tempelaar; married as 'onvermogend' (without means).",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelia-van-bree",
@@ -3087,7 +4047,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Sara Tempelaar.",
-   "noteEN": "Mother of Sara Tempelaar."
+   "noteEN": "Mother of Sara Tempelaar.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "pieter-dijkgraaf-1776",
@@ -3096,14 +4061,19 @@ window.FAMILY_DATA = {
    "death": "1846-05-31",
    "birthPlace": "Heenvliet",
    "deathPlace": "Brielle",
-   "occ": "carpenter",
+   "occ": "timmerman / carpenter",
    "father": "cornelis-krelis-dijkgraaf-1741",
    "mother": "elisabeth-groen",
    "spouse": "magcheltje-meeldijk",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Timmerman; vader van Teunis (1815) bij zijn tweede vrouw Magcheltje Meeldijk.",
-   "noteEN": "Carpenter; father of Teunis (1815) by his second wife Magcheltje Meeldijk."
+   "noteEN": "Carpenter; father of Teunis (1815) by his second wife Magcheltje Meeldijk.",
+   "occNL": "timmerman",
+   "occEN": "carpenter",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "catharina-berkhout",
@@ -3119,7 +4089,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Pieter (1776); haar kinderen verhuisden naar Puttershoek.",
-   "noteEN": "First wife of Pieter (1776); her children moved to Puttershoek."
+   "noteEN": "First wife of Pieter (1776); her children moved to Puttershoek.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "dirk-berkhout",
@@ -3135,7 +4110,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Catharina Berkhout.",
-   "noteEN": "Father of Catharina Berkhout."
+   "noteEN": "Father of Catharina Berkhout.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jacomijntje-van-der-waal",
@@ -3151,7 +4131,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Catharina Berkhout, die 91 jaar werd.",
-   "noteEN": "Mother of Catharina Berkhout, who lived to 91."
+   "noteEN": "Mother of Catharina Berkhout, who lived to 91.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelis-dijkgraaf-1802",
@@ -3160,14 +4145,19 @@ window.FAMILY_DATA = {
    "death": "1884-08-12",
    "birthPlace": "Spijkenisse",
    "deathPlace": "Puttershoek",
-   "occ": "carpenter",
+   "occ": "timmerman / carpenter",
    "father": "pieter-dijkgraaf-1776",
    "mother": "catharina-berkhout",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Pieter en Catharina; al zijn zeven kinderen stierven als zuigeling.",
-   "noteEN": "Son of Pieter and Catharina; all seven of his children died in infancy."
+   "noteEN": "Son of Pieter and Catharina; all seven of his children died in infancy.",
+   "occNL": "timmerman",
+   "occEN": "carpenter",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jacomina-dijkgraaf-1805",
@@ -3183,7 +4173,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Pieter (1776) en Catharina Berkhout.",
-   "noteEN": "Daughter of Pieter (1776) and Catharina Berkhout."
+   "noteEN": "Daughter of Pieter (1776) and Catharina Berkhout.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "elisabeth-dijkgraaf-1808",
@@ -3199,7 +4194,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Pieter en Catharina; moeder van twaalf kinderen Kalis.",
-   "noteEN": "Daughter of Pieter and Catharina; mother of twelve Kalis children."
+   "noteEN": "Daughter of Pieter and Catharina; mother of twelve Kalis children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "alida-dijkgraaf-1811",
@@ -3215,7 +4215,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Jongste Berkhout-kind van Pieter (1776).",
-   "noteEN": "Youngest Berkhout child of Pieter (1776)."
+   "noteEN": "Youngest Berkhout child of Pieter (1776).",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "magcheltje-meeldijk",
@@ -3231,7 +4236,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Tweede vrouw van Pieter (1776) en moeder van Teunis (1815); doopdatum betwist.",
-   "noteEN": "Second wife of Pieter (1776) and mother of Teunis (1815); baptism date disputed."
+   "noteEN": "Second wife of Pieter (1776) and mother of Teunis (1815); baptism date disputed.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "teunis-meeldijk",
@@ -3240,14 +4250,19 @@ window.FAMILY_DATA = {
    "death": "1819-08-31",
    "birthPlace": "Klaaswaal",
    "deathPlace": "Nieuw-Beijerland",
-   "occ": null,
+   "occ": "boer te Nieuw-Beijerland / farmer at Nieuw-Beijerland",
    "father": "arie-meeldijk",
    "mother": "macheltje-troost",
    "spouse": "elisabeth-hoogwerf",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Magcheltje Meeldijk.",
-   "noteEN": "Father of Magcheltje Meeldijk."
+   "noteEN": "Father of Magcheltje Meeldijk.",
+   "occNL": "boer te Nieuw-Beijerland",
+   "occEN": "farmer at Nieuw-Beijerland",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "GenealogieOnline Genealogie Rijerkerk-Bronner, Teunis Ariesz Meeldijk (1739-1819): 'Beroep: boer te Nieuw-Beijerland' (compiled tree; DTB sources cited for marriage only) https://www.genealogieonline.nl/genealogie-rijerkerk-bronner/I70996.php"
   },
   {
    "id": "elisabeth-hoogwerf",
@@ -3263,7 +4278,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Magcheltje Meeldijk.",
-   "noteEN": "Mother of Magcheltje Meeldijk."
+   "noteEN": "Mother of Magcheltje Meeldijk.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arie-meeldijk",
@@ -3272,14 +4292,19 @@ window.FAMILY_DATA = {
    "death": "1766-10-06",
    "birthPlace": "Piershil",
    "deathPlace": "Nieuw-Beijerland",
-   "occ": null,
+   "occ": "boer in Oud-Cromstrijen (1742); kerkraadslid (diakonie) in 1757 / farmer at Oud-Cromstrijen (1742); church council member (deaconry) in 1757",
    "father": null,
    "mother": null,
    "spouse": "macheltje-troost",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootvader van Magcheltje Meeldijk.",
-   "noteEN": "Grandfather of Magcheltje Meeldijk."
+   "noteEN": "Grandfather of Magcheltje Meeldijk.",
+   "occNL": "boer in Oud-Cromstrijen (1742); kerkraadslid (diakonie) in 1757",
+   "occEN": "farmer at Oud-Cromstrijen (1742); church council member (deaconry) in 1757",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "GenealogieOnline Genealogie Meeldijk, Arij Teunisz Meeldijk (c.1713-1766): 'Beroep: Boer in Oud-Cromstrijen in 1742. Kerkraadslid (diakonie) in 1757'; notes cite 1742 land use 1 morgen 195 roeden in Oud-Cromstrijen (Particulier Archief nr.3 inv.1141), corroborated Rijerkerk-Bronner 'boer te Klaaswaal, sinds 1743 te Nieuw-Beijerland' https://www.genealogieonline.nl/genealogie-meeldijk/I31741.php?thumba=340166624 ; https://www.genealogieonline.nl/genealogie-rijerkerk-bronner/I56878.php"
   },
   {
    "id": "macheltje-troost",
@@ -3295,7 +4320,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootmoeder en naamgeefster van Magcheltje Meeldijk.",
-   "noteEN": "Grandmother and namesake of Magcheltje Meeldijk."
+   "noteEN": "Grandmother and namesake of Magcheltje Meeldijk.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "cornelis-krelis-dijkgraaf-1741",
@@ -3304,14 +4334,19 @@ window.FAMILY_DATA = {
    "death": "1828-11-07",
    "birthPlace": "Heenvliet",
    "deathPlace": "Heenvliet",
-   "occ": null,
+   "occ": "arbeider / labourer",
    "father": "andries-dijkgraaf-1712",
    "mother": "leentje-van-der-meijden",
    "spouse": "elisabeth-groen",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Vader van Pieter (1776); trouwde in 1764 te Spijkenisse met Elisabeth Groen.",
-   "noteEN": "Father of Pieter (1776); married Elisabeth Groen at Spijkenisse in 1764."
+   "noteEN": "Father of Pieter (1776); married Elisabeth Groen at Spijkenisse in 1764.",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "GenealogieOnline Genealogie inwoners Ter Aar, Cornelis 'Krelis' Dijkgraaf (1741-1828 Heenvliet): 'Beroep: arbeider' (compiled; death BS Heenvliet akte 035 cited, occupation not in indexed extract) https://www.genealogieonline.nl/genealogie-ter-aar/I28954.php"
   },
   {
    "id": "elisabeth-groen",
@@ -3327,7 +4362,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vrouw van Cornelis 'Krelis' Dijkgraaf en moeder van Pieter (1776).",
-   "noteEN": "Wife of Cornelis 'Krelis' Dijkgraaf and mother of Pieter (1776)."
+   "noteEN": "Wife of Cornelis 'Krelis' Dijkgraaf and mother of Pieter (1776).",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arij-groen",
@@ -3343,7 +4383,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Elisabeth Groen.",
-   "noteEN": "Father of Elisabeth Groen."
+   "noteEN": "Father of Elisabeth Groen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "neeltje-visser",
@@ -3359,7 +4404,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Elisabeth Groen.",
-   "noteEN": "Mother of Elisabeth Groen."
+   "noteEN": "Mother of Elisabeth Groen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jacob-groen",
@@ -3375,7 +4425,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Grootvader van Elisabeth Groen; in 1741 pro deo begraven.",
-   "noteEN": "Grandfather of Elisabeth Groen; buried pro deo in 1741."
+   "noteEN": "Grandfather of Elisabeth Groen; buried pro deo in 1741.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "leentje-dijkgraaf-1765",
@@ -3391,7 +4446,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Cornelis 'Krelis' en Elisabeth Groen.",
-   "noteEN": "Daughter of Cornelis 'Krelis' and Elisabeth Groen."
+   "noteEN": "Daughter of Cornelis 'Krelis' and Elisabeth Groen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arij-dijkgraaf-1767",
@@ -3407,7 +4467,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Cornelis 'Krelis' en Elisabeth Groen.",
-   "noteEN": "Son of Cornelis 'Krelis' and Elisabeth Groen."
+   "noteEN": "Son of Cornelis 'Krelis' and Elisabeth Groen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "neeltje-dijkgraaf-1769",
@@ -3423,7 +4488,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Cornelis en Elisabeth; moeder van negen kinderen Rietdijk.",
-   "noteEN": "Daughter of Cornelis and Elisabeth; mother of nine Rietdijk children."
+   "noteEN": "Daughter of Cornelis and Elisabeth; mother of nine Rietdijk children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "andries-dijkgraaf-1772",
@@ -3439,7 +4509,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Zoon van Cornelis en Elisabeth, vermoedelijk ongehuwd.",
-   "noteEN": "Son of Cornelis and Elisabeth, apparently unmarried."
+   "noteEN": "Son of Cornelis and Elisabeth, apparently unmarried.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "jacob-dijkgraaf-1779",
@@ -3448,14 +4523,19 @@ window.FAMILY_DATA = {
    "death": "1855-01-21",
    "birthPlace": "Heenvliet",
    "deathPlace": "Heenvliet",
-   "occ": "labourer",
+   "occ": "arbeider / labourer",
    "father": "cornelis-krelis-dijkgraaf-1741",
    "mother": "elisabeth-groen",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Cornelis 'Krelis' en Elisabeth Groen.",
-   "noteEN": "Son of Cornelis 'Krelis' and Elisabeth Groen."
+   "noteEN": "Son of Cornelis 'Krelis' and Elisabeth Groen.",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "geertruij-dijkgraaf-1782",
@@ -3471,7 +4551,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Cornelis en Elisabeth die op 63-jarige leeftijd trouwde.",
-   "noteEN": "Daughter of Cornelis and Elisabeth who married aged 63."
+   "noteEN": "Daughter of Cornelis and Elisabeth who married aged 63.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "andries-dijkgraaf-1712",
@@ -3480,14 +4565,19 @@ window.FAMILY_DATA = {
    "death": "1798-10-16",
    "birthPlace": "Oudenhoorn",
    "deathPlace": "Heenvliet",
-   "occ": null,
+   "occ": "arbeider / labourer",
    "father": "volbrecht-dijkgraaf-1685",
    "mother": "trijntje-snijder",
    "spouse": "leentje-van-der-meijden",
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Vader van Cornelis 'Krelis'; gedoopt te Oudenhoorn op 27 november 1712.",
-   "noteEN": "Father of Cornelis 'Krelis'; baptised Oudenhoorn 27 November 1712."
+   "noteEN": "Father of Cornelis 'Krelis'; baptised Oudenhoorn 27 November 1712.",
+   "occNL": "arbeider",
+   "occEN": "labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "DTB Heenvliet boek 1 fol.115, baptism son Cornelis 6 Aug 1741, beroep arbeider (research-voorneputten.md; compiled trees agree)"
   },
   {
    "id": "leentje-van-der-meijden",
@@ -3503,7 +4593,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vrouw van Andries (1712) en moeder van Cornelis 'Krelis'.",
-   "noteEN": "Wife of Andries (1712) and mother of Cornelis 'Krelis'."
+   "noteEN": "Wife of Andries (1712) and mother of Cornelis 'Krelis'.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "joost-van-der-meijden",
@@ -3519,7 +4614,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Leentje van der Meijden.",
-   "noteEN": "Father of Leentje van der Meijden."
+   "noteEN": "Father of Leentje van der Meijden.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "aertje-van-der-spek",
@@ -3535,7 +4635,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Leentje van der Meijden.",
-   "noteEN": "Mother of Leentje van der Meijden."
+   "noteEN": "Mother of Leentje van der Meijden.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "trijntje-dijkgraaf-1740",
@@ -3551,7 +4656,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Oudste kind van Andries (1712) en Leentje.",
-   "noteEN": "Eldest child of Andries (1712) and Leentje."
+   "noteEN": "Eldest child of Andries (1712) and Leentje.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "volbrecht-dijkgraaf-1743",
@@ -3560,14 +4670,19 @@ window.FAMILY_DATA = {
    "death": "1783",
    "birthPlace": "Heenvliet",
    "deathPlace": null,
-   "occ": "farmer",
+   "occ": "boer / farmer",
    "father": "andries-dijkgraaf-1712",
    "mother": "leentje-van-der-meijden",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Andries (1712) en Leentje van der Meijden.",
-   "noteEN": "Son of Andries (1712) and Leentje van der Meijden."
+   "noteEN": "Son of Andries (1712) and Leentje van der Meijden.",
+   "occNL": "boer",
+   "occEN": "farmer",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "gerrit-dijkgraaf-1746",
@@ -3576,14 +4691,19 @@ window.FAMILY_DATA = {
    "death": "1835-09-21",
    "birthPlace": "Heenvliet",
    "deathPlace": "Bleiswijk",
-   "occ": "carpenter",
+   "occ": "timmerman / carpenter",
    "father": "andries-dijkgraaf-1712",
    "mother": "leentje-van-der-meijden",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Andries en Leentje die naar Rotterdam en Bleiswijk trok.",
-   "noteEN": "Son of Andries and Leentje who moved toward Rotterdam and Bleiswijk."
+   "noteEN": "Son of Andries and Leentje who moved toward Rotterdam and Bleiswijk.",
+   "occNL": "timmerman",
+   "occEN": "carpenter",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "joost-dijkgraaf-1751",
@@ -3592,14 +4712,19 @@ window.FAMILY_DATA = {
    "death": "1811-12-31",
    "birthPlace": "Heenvliet",
    "deathPlace": "Hillegersberg",
-   "occ": "carpenter",
+   "occ": "timmerman / carpenter",
    "father": "andries-dijkgraaf-1712",
    "mother": "leentje-van-der-meijden",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Andries (1712) en Leentje van der Meijden.",
-   "noteEN": "Son of Andries (1712) and Leentje van der Meijden."
+   "noteEN": "Son of Andries (1712) and Leentje van der Meijden.",
+   "occNL": "timmerman",
+   "occEN": "carpenter",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "pieter-dijkgraaf-1754",
@@ -3615,7 +4740,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Jongste kind van Andries (1712) en Leentje.",
-   "noteEN": "Youngest child of Andries (1712) and Leentje."
+   "noteEN": "Youngest child of Andries (1712) and Leentje.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "volbrecht-dijkgraaf-1685",
@@ -3631,7 +4761,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Andries (1712); twaalf kinderen uit drie huwelijken.",
-   "noteEN": "Father of Andries (1712); twelve children by three marriages."
+   "noteEN": "Father of Andries (1712); twelve children by three marriages.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "trijntje-snijder",
@@ -3647,7 +4782,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Volbrecht (1685) en moeder van Andries (1712).",
-   "noteEN": "First wife of Volbrecht (1685) and mother of Andries (1712)."
+   "noteEN": "First wife of Volbrecht (1685) and mother of Andries (1712).",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "andries-snijder",
@@ -3656,14 +4796,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Heinenoord",
    "deathPlace": null,
-   "occ": "church elder at Oudenhoorn",
+   "occ": "ouderling te Oudenhoorn / church elder at Oudenhoorn",
    "father": null,
    "mother": null,
    "spouse": "geertien-pieters",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Trijntje Snijder; ouderling te Oudenhoorn in 1711.",
-   "noteEN": "Father of Trijntje Snijder; elder at Oudenhoorn in 1711."
+   "noteEN": "Father of Trijntje Snijder; elder at Oudenhoorn in 1711.",
+   "occNL": "ouderling te Oudenhoorn",
+   "occEN": "church elder at Oudenhoorn",
+   "occCategory": "religion",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "geertien-pieters",
@@ -3679,7 +4824,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Trijntje Snijder.",
-   "noteEN": "Mother of Trijntje Snijder."
+   "noteEN": "Mother of Trijntje Snijder.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "pietertje-looij",
@@ -3695,7 +4845,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Tweede vrouw van Volbrecht (1685), getrouwd te Oudenhoorn in 1720.",
-   "noteEN": "Second wife of Volbrecht (1685), married Oudenhoorn 1720."
+   "noteEN": "Second wife of Volbrecht (1685), married Oudenhoorn 1720.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "aagje-ruijgaart",
@@ -3711,7 +4866,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Derde vrouw van Volbrecht (1685), getrouwd te Oudenhoorn in 1726.",
-   "noteEN": "Third wife of Volbrecht (1685), married Oudenhoorn 1726."
+   "noteEN": "Third wife of Volbrecht (1685), married Oudenhoorn 1726.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "pieter-wollebregts-dijkgraaf-1710",
@@ -3727,7 +4887,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Volbrecht en Trijntje; stichtte de tak te Rockanje.",
-   "noteEN": "Son of Volbrecht and Trijntje; founded the Rockanje branch."
+   "noteEN": "Son of Volbrecht and Trijntje; founded the Rockanje branch.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "neeltje-dijkgraaf-1715",
@@ -3743,7 +4908,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Volbrecht en Trijntje die in 1748 in het kraambed overleed.",
-   "noteEN": "Daughter of Volbrecht and Trijntje who died in childbirth in 1748."
+   "noteEN": "Daughter of Volbrecht and Trijntje who died in childbirth in 1748.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "ningetje-dijkgraaf-1738",
@@ -3759,7 +4929,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Volbrecht (1685) bij zijn derde vrouw Aagje Ruijgaart.",
-   "noteEN": "Daughter of Volbrecht (1685) by his third wife Aagje Ruijgaart."
+   "noteEN": "Daughter of Volbrecht (1685) by his third wife Aagje Ruijgaart.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "pieter-krijnen-dijkgraaf",
@@ -3775,7 +4950,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Volbrecht (1685); trouwde eerst in 1679 met Hadewie Arens Koms.",
-   "noteEN": "Father of Volbrecht (1685); first married Hadewie Arens Koms in 1679."
+   "noteEN": "Father of Volbrecht (1685); first married Hadewie Arens Koms in 1679.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "neeltje-van-der-schilt",
@@ -3791,7 +4971,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Volbrecht (1685), bron van de naam Volbrecht in deze lijn.",
-   "noteEN": "Mother of Volbrecht (1685), source of the name Volbrecht in this line."
+   "noteEN": "Mother of Volbrecht (1685), source of the name Volbrecht in this line.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "volbrecht-van-der-schilt",
@@ -3800,14 +4985,19 @@ window.FAMILY_DATA = {
    "death": "1680-02-02",
    "birthPlace": "Berkel",
    "deathPlace": "Abbenbroek",
-   "occ": "farmer",
+   "occ": "boer / farmer",
    "father": null,
    "mother": null,
    "spouse": "cornelia-sliedrecht",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Neeltje van der Schilt.",
-   "noteEN": "Father of Neeltje van der Schilt."
+   "noteEN": "Father of Neeltje van der Schilt.",
+   "occNL": "boer",
+   "occEN": "farmer",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "cornelia-sliedrecht",
@@ -3823,7 +5013,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Possible",
    "noteNL": "Moeder van Neeltje van der Schilt; afstamming is een kandidaat-reconstructie.",
-   "noteEN": "Mother of Neeltje van der Schilt; parentage is a candidate reconstruction."
+   "noteEN": "Mother of Neeltje van der Schilt; parentage is a candidate reconstruction.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "krijntje-dijkgraaf-1684",
@@ -3839,7 +5034,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Dochter van Pieter Krijnen en Neeltje van der Schilt.",
-   "noteEN": "Daughter of Pieter Krijnen and Neeltje van der Schilt."
+   "noteEN": "Daughter of Pieter Krijnen and Neeltje van der Schilt.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "arent-dijkgraaf-1687",
@@ -3855,7 +5055,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Zoon van Pieter Krijnen; zijn nakomelingen te Nieuwenhoorn vormen een zijtak.",
-   "noteEN": "Son of Pieter Krijnen; his Nieuwenhoorn descendants form a collateral branch."
+   "noteEN": "Son of Pieter Krijnen; his Nieuwenhoorn descendants form a collateral branch.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "krijn-dijkgraaf-1690",
@@ -3871,7 +5076,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Jongste bekende kind van Pieter Krijnen; geen verdere sporen gevonden.",
-   "noteEN": "Youngest known child of Pieter Krijnen; no further trace found."
+   "noteEN": "Youngest known child of Pieter Krijnen; no further trace found.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "krijn-ariens-dijkgraeff",
@@ -3880,14 +5090,19 @@ window.FAMILY_DATA = {
    "death": "1685",
    "birthPlace": "Oudenhoorn",
    "deathPlace": "Oudenhoorn",
-   "occ": "farmer; holder of three memorielanden at Abbenbroek",
+   "occ": "boer; houder van drie memorielanden te Abbenbroek / farmer; holder of three memorielanden at Abbenbroek",
    "father": "arent-nn",
    "mother": "aryaentge-crijns",
    "spouse": "sandrijntje-pieters",
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Pieter Krijnen; bezat dezelfde drie memorielanden te Abbenbroek als zijn grootmoeder.",
-   "noteEN": "Father of Pieter Krijnen; held the same three Abbenbroek memorielanden as his grandmother."
+   "noteEN": "Father of Pieter Krijnen; held the same three Abbenbroek memorielanden as his grandmother.",
+   "occNL": "boer; houder van drie memorielanden te Abbenbroek",
+   "occEN": "farmer; holder of three memorielanden at Abbenbroek",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "sandrijntje-pieters",
@@ -3903,7 +5118,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Pieter Krijnen Dijkgraaf.",
-   "noteEN": "Mother of Pieter Krijnen Dijkgraaf."
+   "noteEN": "Mother of Pieter Krijnen Dijkgraaf.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "leendert-krijne-dijkgraaf",
@@ -3912,14 +5132,19 @@ window.FAMILY_DATA = {
    "death": "1750",
    "birthPlace": "Oudenhoorn",
    "deathPlace": "Heenvliet",
-   "occ": "court messenger (bode) of Heenvliet",
+   "occ": "gerechtsbode van Heenvliet / court messenger (bode) of Heenvliet",
    "father": "krijn-ariens-dijkgraeff",
    "mother": "sandrijntje-pieters",
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Broer van Pieter Krijnen; bode van Heenvliet, stichter van een zijlijn.",
-   "noteEN": "Brother of Pieter Krijnen; bode of Heenvliet, founder of a collateral line."
+   "noteEN": "Brother of Pieter Krijnen; bode of Heenvliet, founder of a collateral line.",
+   "occNL": "gerechtsbode van Heenvliet",
+   "occEN": "court messenger (bode) of Heenvliet",
+   "occCategory": "government",
+   "occConfidence": "Probable",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "arent-leendertsz-dijkgraaf-1698",
@@ -3928,14 +5153,19 @@ window.FAMILY_DATA = {
    "death": "1784-11-17",
    "birthPlace": "Heenvliet",
    "deathPlace": "Heenvliet",
-   "occ": "court messenger and innkeeper",
+   "occ": "gerechtsbode en herbergier / court messenger and innkeeper",
    "father": "leendert-krijne-dijkgraaf",
    "mother": null,
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Confirmed",
    "noteNL": "Zoon van Leendert de bode; overleed arm te Heenvliet in 1784.",
-   "noteEN": "Son of Leendert the bode; died poor in Heenvliet in 1784."
+   "noteEN": "Son of Leendert the bode; died poor in Heenvliet in 1784.",
+   "occNL": "gerechtsbode en herbergier",
+   "occEN": "court messenger and innkeeper",
+   "occCategory": "government",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "arent-nn",
@@ -3951,7 +5181,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Vader van Krijn Ariens; de achternaam Dijkgraaf kwam via zijn vrouw, niet via hem.",
-   "noteEN": "Father of Krijn Ariens; the Dijkgraaf surname came through his wife, not him."
+   "noteEN": "Father of Krijn Ariens; the Dijkgraaf surname came through his wife, not him.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "aryaentge-crijns",
@@ -3967,7 +5202,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Probable",
    "noteNL": "Moeder van Krijn Ariens, via wie de naam Dijkgraaf werd doorgegeven.",
-   "noteEN": "Mother of Krijn Ariens, through whom the Dijkgraaf name passed."
+   "noteEN": "Mother of Krijn Ariens, through whom the Dijkgraaf name passed.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "crijn-leenderts-dijckgraaf",
@@ -3983,7 +5223,12 @@ window.FAMILY_DATA = {
    "branch": "dijkgraaf",
    "confidence": "Possible",
    "noteNL": "Vroegste genoemde voorouder Dijkgraaf, rond 1560 te Oudenhoorn.",
-   "noteEN": "Earliest named Dijkgraaf ancestor, around 1560 at Oudenhoorn."
+   "noteEN": "Earliest named Dijkgraaf ancestor, around 1560 at Oudenhoorn.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": null
   },
   {
    "id": "lijsbeth-gijsbrechts",
@@ -3992,14 +5237,19 @@ window.FAMILY_DATA = {
    "death": "1629",
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "holder of three memorielanden at Abbenbroek",
+   "occ": "houder van drie memorielanden te Abbenbroek / holder of three memorielanden at Abbenbroek",
    "father": null,
    "mother": null,
    "spouse": "crijn-leenderts-dijckgraaf",
    "branch": "dijkgraaf",
    "confidence": "Possible",
    "noteNL": "Vrouw van Crijn Leenderts; bezat drie memorielanden te Abbenbroek.",
-   "noteEN": "Wife of Crijn Leenderts; held three memorielanden at Abbenbroek."
+   "noteEN": "Wife of Crijn Leenderts; held three memorielanden at Abbenbroek.",
+   "occNL": "houder van drie memorielanden te Abbenbroek",
+   "occEN": "holder of three memorielanden at Abbenbroek",
+   "occCategory": "other",
+   "occConfidence": "Possible",
+   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
   },
   {
    "id": "jan-florijn-1692",
@@ -4015,7 +5265,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Waarschijnlijke vader van Pieter; Stoppeldijkpolder, weeskamer Axel 1747. Ouderschap van Joannes 1661 slechts mogelijk.",
-   "noteEN": "Probable father of Pieter; Stoppeldijkpolder, Axel orphan chamber 1747. Parentage from Joannes 1661 only possible."
+   "noteEN": "Probable father of Pieter; Stoppeldijkpolder, Axel orphan chamber 1747. Parentage from Joannes 1661 only possible.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "elisabeth-van-doesselaar",
@@ -4031,7 +5286,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Overleden vóór 22 okt 1747; getr. 1718. Waarschijnlijke moeder van Pieter.",
-   "noteEN": "Died before 22 Oct 1747; m.1718. Probable mother of Pieter."
+   "noteEN": "Died before 22 Oct 1747; m.1718. Probable mother of Pieter.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-jacoba-florijn-1719",
@@ -4047,7 +5307,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde juli 1749 Hontenisse.",
-   "noteEN": "Married July 1749 at Hontenisse."
+   "noteEN": "Married July 1749 at Hontenisse.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "jan-florijn-1721",
@@ -4063,7 +5328,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Weeskamer: vier jonge kinderen bij overlijden.",
-   "noteEN": "Orphan chamber: four young children at his death."
+   "noteEN": "Orphan chamber: four young children at his death.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "elisabeth-florijn-1725",
@@ -4079,7 +5349,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Weeskamer 1747: 20 jaar.",
-   "noteEN": "Orphan chamber 1747: aged 20."
+   "noteEN": "Orphan chamber 1747: aged 20.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "andrisina-florijn-1729",
@@ -4095,7 +5370,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "cornelis-florijn-1734",
@@ -4111,7 +5391,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Waarschijnlijk broer van Pieter.",
-   "noteEN": "Probably Pieter's brother."
+   "noteEN": "Probably Pieter's brother.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "cornelia-erwee",
@@ -4127,7 +5412,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "appolonia-florijn-1765",
@@ -4143,7 +5433,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Huwelijk 1799 met Brictus d'Hont betwist tussen twee Appolonia's.",
-   "noteEN": "1799 marriage to Brictus d'Hont contested between two Appolonias."
+   "noteEN": "1799 marriage to Brictus d'Hont contested between two Appolonias.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "cornelis-andreas-florijn",
@@ -4159,7 +5454,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "M1 1807 Catharina van Damme (1766-1808), m2 1811 Anna Catharina Hendriks.",
-   "noteEN": "M1 1807 Catharina van Damme (1766-1808), m2 1811 Anna Catharina Hendriks."
+   "noteEN": "M1 1807 Catharina van Damme (1766-1808), m2 1811 Anna Catharina Hendriks.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "pieter-florijn",
@@ -4175,7 +5475,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "11 jaar in weeskamer 1747; identificatie met Pieter × de Bruijn waarschijnlijk, niet bevestigd. Kinderen 1768-ca.1785 Ossenisse.",
-   "noteEN": "Aged 11 in 1747 orphan chamber; identification with Pieter × de Bruijn probable, not confirmed. Children 1768-c.1785 at Ossenisse."
+   "noteEN": "Aged 11 in 1747 orphan chamber; identification with Pieter × de Bruijn probable, not confirmed. Children 1768-c.1785 at Ossenisse.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "anna-apolonia-de-bruijn",
@@ -4191,7 +5496,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Familie onbekend; getrouwd uiterlijk ca.1767.",
-   "noteEN": "Family unknown; married by c.1767."
+   "noteEN": "Family unknown; married by c.1767.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "josina-florijn-1768",
@@ -4207,7 +5517,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 5 juni 1791 Hontenisse; dubbele Florijn×Fruijtier-alliantie met zus Anna Catharina.",
-   "noteEN": "M. 5 June 1791 Hontenisse; double Florijn×Fruijtier alliance with sister Anna Catharina."
+   "noteEN": "M. 5 June 1791 Hontenisse; double Florijn×Fruijtier alliance with sister Anna Catharina.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "petrus-fruijtier",
@@ -4223,7 +5538,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hertrouwde 1802 Marianna Madeleine Vereecken.",
-   "noteEN": "Remarried Marianna Madeleine Vereecken in 1802."
+   "noteEN": "Remarried Marianna Madeleine Vereecken in 1802.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "appolonia-florijn-1770",
@@ -4239,7 +5559,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Huwelijk betwist/onbekend; niet toewijzen.",
-   "noteEN": "Marriage contested/unknown; do not assign."
+   "noteEN": "Marriage contested/unknown; do not assign.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-anna-florijn-1772",
@@ -4255,7 +5580,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Waarschijnlijk getr. Cornelis Neve; zoon Jan Baptist Neve geb. 1800.",
-   "noteEN": "Probably m. Cornelis Neve; son Jan Baptist Neve b.1800."
+   "noteEN": "Probably m. Cornelis Neve; son Jan Baptist Neve b.1800.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "anna-catharina-florijn-1774",
@@ -4264,14 +5594,19 @@ window.FAMILY_DATA = {
    "death": "1838-09-26/27",
    "birthPlace": "Ossenisse",
    "deathPlace": "Hontenisse",
-   "occ": "werkvrouw/dagloonster",
+   "occ": "werkvrouw / dagloonster / working woman / day labourer",
    "father": "pieter-florijn",
    "mother": "anna-apolonia-de-bruijn",
    "spouse": "gregorius-fruijtier",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 31 mei 1795 Gregorius Fruijtier; sterfdatum 26 of 27 sep 1838 betwist. Zes kinderen.",
-   "noteEN": "M. 31 May 1795 Gregorius Fruijtier; death 26 or 27 Sep 1838 disputed. Six children."
+   "noteEN": "M. 31 May 1795 Gregorius Fruijtier; death 26 or 27 Sep 1838 disputed. Six children.",
+   "occNL": "werkvrouw / dagloonster",
+   "occEN": "working woman / day labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified in research-siblings-florijn.md §5 ('Anna Catharina: werkvrouw/dagloonster', citing Kurvers genealogieonline.nl/stamboom_kurvers/I2360.php and Joop Maas). Compiled-tree level, no primary akte read for occupation."
   },
   {
    "id": "gregorius-fruijtier",
@@ -4287,7 +5622,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Broer van Petrus Fruijtier.",
-   "noteEN": "Brother of Petrus Fruijtier."
+   "noteEN": "Brother of Petrus Fruijtier.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "catherine-florijn-1779",
@@ -4296,14 +5636,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Ossenisse",
    "deathPlace": null,
-   "occ": "journalière (dagloonster)",
+   "occ": "dagloonster (journalière) / day labourer",
    "father": null,
    "mother": null,
    "spouse": "pieter-florijn-jonger",
    "branch": "florijn",
    "confidence": "Possible",
    "noteNL": "Ouders niet vermeld; mogelijk dochter van Pieter × de Bruijn — niet aanhangen.",
-   "noteEN": "Parents not shown; possible daughter of Pieter × de Bruijn — do not attach."
+   "noteEN": "Parents not shown; possible daughter of Pieter × de Bruijn — do not attach.",
+   "occNL": "dagloonster (journalière)",
+   "occEN": "day labourer",
+   "occCategory": "labour",
+   "occConfidence": "Possible",
+   "occSource": "Existing occ verified in research-zeeuws.md: Catherine Florijn b.22 Oct 1779 Ossenisse, journaliere, m.9 Jul 1800 (Kurvers genealogieonline.nl/en/stamboom_kurvers/I6196.php). Person/parentage Possible only — do not attach; occupation is as recorded for that Catherine."
   },
   {
    "id": "pieter-florijn-jonger",
@@ -4319,7 +5664,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Possible",
    "noteNL": "Collateraal, aansluiting onbewezen; m1 1804 Petronilla Hekelaar, m2 1815 Apolonia Piessen. Mogelijk bruidegom van Catherine 1800.",
-   "noteEN": "Collateral, attachment unproven; m1 1804 Petronilla Hekelaar, m2 1815 Apolonia Piessen. Possibly Catherine's 1800 groom."
+   "noteEN": "Collateral, attachment unproven; m1 1804 Petronilla Hekelaar, m2 1815 Apolonia Piessen. Possibly Catherine's 1800 groom.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "apolonia-piessen",
@@ -4335,7 +5685,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "servatius-seij-1640",
@@ -4351,7 +5706,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Samengestelde genealogie met bekende fouten; data waarschijnlijk.",
-   "noteEN": "Compiled genealogy with known errors; dates probable."
+   "noteEN": "Compiled genealogy with known errors; dates probable.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-alleman",
@@ -4367,7 +5727,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 23 juni 1657 Hulst; hertrouwde 1691 Gilles de Block.",
-   "noteEN": "M. 23 June 1657 Hulst; remarried Gilles de Block 1691."
+   "noteEN": "M. 23 June 1657 Hulst; remarried Gilles de Block 1691.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "servatius-seij-1672",
@@ -4383,7 +5748,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 8 nov 1699 Hontenisse; zes kinderen.",
-   "noteEN": "M. 8 Nov 1699 Hontenisse; six children."
+   "noteEN": "M. 8 Nov 1699 Hontenisse; six children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-ceuleneer",
@@ -4399,7 +5769,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "pieter-seij-1700",
@@ -4415,7 +5790,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "M1 1724 Anna Jacobs (overl.1736), m2 1738 Josina van Kerkhoven.",
-   "noteEN": "M1 1724 Anna Jacobs (d.1736), m2 1738 Josina van Kerkhoven."
+   "noteEN": "M1 1724 Anna Jacobs (d.1736), m2 1738 Josina van Kerkhoven.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "josina-van-kerkhoven",
@@ -4431,7 +5811,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Weduwe van Pieter Haan; waarschijnlijke moeder van Servaes (1739), niet Anna Jacobs.",
-   "noteEN": "Widow of Pieter Haan; probable mother of Servaes (1739), not Anna Jacobs."
+   "noteEN": "Widow of Pieter Haan; probable mother of Servaes (1739), not Anna Jacobs.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "servaes-seij",
@@ -4447,7 +5832,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 20 dec 1766 Hontenisse; dertien kinderen opgegeven (waarschijnlijk 11-12).",
-   "noteEN": "M. 20 Dec 1766 Hontenisse; thirteen children listed (probably 11-12)."
+   "noteEN": "M. 20 Dec 1766 Hontenisse; thirteen children listed (probably 11-12).",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "anna-maria-staal",
@@ -4463,7 +5853,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "jeanne-seij",
@@ -4472,14 +5867,19 @@ window.FAMILY_DATA = {
    "death": "1868-04-30?",
    "birthPlace": "Hontenisse",
    "deathPlace": "Hengstdijk",
-   "occ": "journalière (dagloonster)",
+   "occ": "dagloonster (journalière) / day labourer",
    "father": "servaes-seij",
    "mother": "anna-maria-staal",
    "spouse": "jan-francies-florijn-sr",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Jongste kind; 1809 huwelijksakte bevestigt ouders. Overlijden 1868 betwist: onverenigbaar met de Poorter-huwelijk ca.1825.",
-   "noteEN": "Youngest child; 1809 marriage record confirms parents. Reported death 1868 disputed: incompatible with de Poorter union c.1825."
+   "noteEN": "Youngest child; 1809 marriage record confirms parents. Reported death 1868 disputed: incompatible with de Poorter union c.1825.",
+   "occNL": "dagloonster (journalière)",
+   "occEN": "day labourer",
+   "occCategory": "labour",
+   "occConfidence": "Confirmed",
+   "occSource": "1809 Ossenisse marriage record read: Jeanne Seij, age 24, journaliere (OpenArchieven OSS-H-1809 akte 10, via research-zeeuws.md and research-siblings-florijn.md §5). Death-1868 conflict does not affect occupation."
   },
   {
    "id": "jan-francies-florijn-sr",
@@ -4488,14 +5888,19 @@ window.FAMILY_DATA = {
    "death": "1858-11-18",
    "birthPlace": "Ossenisse",
    "deathPlace": "Ossenisse",
-   "occ": "journalier (dagloner)",
+   "occ": "dagloner (journalier) / day labourer",
    "father": "pieter-florijn",
    "mother": "anna-apolonia-de-bruijn",
    "spouse": "andrisina-judoca-de-poorter",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "M1 11 aug 1809 Ossenisse Jeanne Seij (akte gelezen), waarschijnlijk m2 Andrisina Judoca de Poorter vóór ca.1825-27.",
-   "noteEN": "M1 11 Aug 1809 Ossenisse Jeanne Seij (record read), probable m2 Andrisina Judoca de Poorter before c.1825-27."
+   "noteEN": "M1 11 Aug 1809 Ossenisse Jeanne Seij (record read), probable m2 Andrisina Judoca de Poorter before c.1825-27.",
+   "occNL": "dagloner (journalier)",
+   "occEN": "day labourer",
+   "occCategory": "labour",
+   "occConfidence": "Confirmed",
+   "occSource": "1809 Ossenisse marriage record read: Jean Francois Florijn, age 24, journalier (OpenArchieven OSS-H-1809 akte 10, via research-zeeuws.md; research-florijn.md)."
   },
   {
    "id": "andrisina-judoca-de-poorter",
@@ -4511,7 +5916,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Ouders/huwelijk/overlijden onbekend; waarschijnlijke moeder van Jan Francies Jr.",
-   "noteEN": "Parents/marriage/death unknown; probable mother of Jan Francies Jr."
+   "noteEN": "Parents/marriage/death unknown; probable mother of Jan Francies Jr.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-anna-florijn-1818",
@@ -4527,7 +5937,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 6 sep 1839 Hontenisse.",
-   "noteEN": "M. 6 Sep 1839 Hontenisse."
+   "noteEN": "M. 6 Sep 1839 Hontenisse.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "anna-catharina-florijn-1827",
@@ -4543,7 +5958,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Overleden als zuigeling.",
-   "noteEN": "Died in infancy."
+   "noteEN": "Died in infancy.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Died in infancy/early childhood per main-current/data-florijn.json; no occupation."
   },
   {
    "id": "jan-francies-florijn-jr",
@@ -4552,14 +5972,19 @@ window.FAMILY_DATA = {
    "death": "1891-04-03",
    "birthPlace": "Ossenisse",
    "deathPlace": "Hengstdijk",
-   "occ": null,
+   "occ": "dagloner (journalier) / day labourer",
    "father": "jan-francies-florijn-sr",
    "mother": "andrisina-judoca-de-poorter",
    "spouse": "elisabeth-talboom",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "M1 1851 Elisabeth Talboom (tien kinderen), m2 1866 Maria Anna Veekman, m3 1879 Christina de Weert.",
-   "noteEN": "M1 1851 Elisabeth Talboom (ten children), m2 1866 Maria Anna Veekman, m3 1879 Christina de Weert."
+   "noteEN": "M1 1851 Elisabeth Talboom (ten children), m2 1866 Maria Anna Veekman, m3 1879 Christina de Weert.",
+   "occNL": "dagloner (journalier)",
+   "occEN": "day labourer",
+   "occCategory": "agriculture",
+   "occConfidence": "Possible",
+   "occSource": "research-deep-florijn-part4-context.md: Jan Francies Sr/Jr generations 'recorded as journalier' (inference, no primary akte read); web search 25 Dec 2026 found no indexed beroep. Verify Hengstdijk death akte 3 Apr 1891 / population register."
   },
   {
    "id": "bonifacius-talboom",
@@ -4575,7 +6000,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 17 juli 1785 Hulst.",
-   "noteEN": "M. 17 July 1785 Hulst."
+   "noteEN": "M. 17 July 1785 Hulst.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "judoca-schelfhout",
@@ -4591,7 +6021,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "anthonij-talboom",
@@ -4607,7 +6042,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 27 apr 1822 Hontenisse.",
-   "noteEN": "M. 27 Apr 1822 Hontenisse."
+   "noteEN": "M. 27 Apr 1822 Hontenisse.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "anne-marie-de-vijlder",
@@ -4623,7 +6063,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hertrouwde Jacobus de Bakker.",
-   "noteEN": "Remarried Jacobus de Bakker."
+   "noteEN": "Remarried Jacobus de Bakker.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "elisabeth-talboom",
@@ -4639,7 +6084,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Trouwde 3 mei 1851 Hontenisse; tien kinderen.",
-   "noteEN": "M. 3 May 1851 Hontenisse; ten children."
+   "noteEN": "M. 3 May 1851 Hontenisse; ten children.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-anna-veekman",
@@ -4655,7 +6105,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Tweede vrouw, getr. 4 aug 1866 Ossenisse; ouders onbekend, geen kinderen bekend.",
-   "noteEN": "Second wife, m. 4 Aug 1866 Ossenisse; parents unknown, no children known."
+   "noteEN": "Second wife, m. 4 Aug 1866 Ossenisse; parents unknown, no children known.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "christina-de-weert",
@@ -4671,7 +6126,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "M1 1851 Andries de Bakker (1823-1878), m2 24 okt 1879 Jan Francies Jr.",
-   "noteEN": "M1 1851 Andries de Bakker (1823-1878), m2 24 Oct 1879 Jan Francies Jr."
+   "noteEN": "M1 1851 Andries de Bakker (1823-1878), m2 24 Oct 1879 Jan Francies Jr.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "cecillia-florijn",
@@ -4687,7 +6147,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "jan-francies-florijn-1854",
@@ -4703,7 +6168,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Tweeling met Maria; lot onbekend, dubbele-naamvlag met broer 1857.",
-   "noteEN": "Twin of Maria; fate unknown, duplicate-name flag with 1857 brother."
+   "noteEN": "Twin of Maria; fate unknown, duplicate-name flag with 1857 brother.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "maria-florijn-1854",
@@ -4712,14 +6182,19 @@ window.FAMILY_DATA = {
    "death": "1882-12-21",
    "birthPlace": "Ossenisse",
    "deathPlace": "Hengstdijk",
-   "occ": "dagloonster",
+   "occ": "dagloonster / day labourer",
    "father": "jan-francies-florijn-jr",
    "mother": "elisabeth-talboom",
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Tweeling; dagloonster.",
-   "noteEN": "Twin; day labourer."
+   "noteEN": "Twin; day labourer.",
+   "occNL": "dagloonster",
+   "occEN": "day labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified: research-siblings-florijn.md §4 (Maria twin 1854, dagloonster, m. de Maagt, d.1882) and research-deep-florijn-part3-spouses.md, GeneaNet dewaalj. Compiled-tree level."
   },
   {
    "id": "petrus-augustinus-florijn",
@@ -4728,14 +6203,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Ossenisse",
    "deathPlace": null,
-   "occ": "polderwerker / pakhuisknecht",
+   "occ": "polderwerker, later pakhuisknecht (Hoorn) / polder labourer, later warehouse servant/hand (Hoorn)",
    "father": "jan-francies-florijn-jr",
    "mother": "elisabeth-talboom",
    "spouse": "jacoba-johanna-koppies",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Polderwerker, later pakhuisknecht Hoorn; migreerde naar Noord-Holland, getr. 19 sep 1884 Hoorn.",
-   "noteEN": "Polder worker, later warehouse servant at Hoorn; migrated to Noord-Holland, m. 19 Sep 1884 Hoorn."
+   "noteEN": "Polder worker, later warehouse servant at Hoorn; migrated to Noord-Holland, m. 19 Sep 1884 Hoorn.",
+   "occNL": "polderwerker, later pakhuisknecht (Hoorn)",
+   "occEN": "polder labourer, later warehouse servant/hand (Hoorn)",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified in research-florijn.md (polderwerker, later pakhuisknecht at Hoorn; genea.pedete.net/niedorp/5477.htm, Stolk tree); pakhuisknecht corroborated as groom's father's occupation on Bernardus's 1918 Hoorn marriage (akte 39, via research-westfriesland.md)."
   },
   {
    "id": "josina-judoca-florijn",
@@ -4744,14 +6224,19 @@ window.FAMILY_DATA = {
    "death": "1940-12-21",
    "birthPlace": "Hengstdijk",
    "deathPlace": "Nijmegen",
-   "occ": "dagloonster",
+   "occ": "dagloonster / day labourer",
    "father": "jan-francies-florijn-jr",
    "mother": "elisabeth-talboom",
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Dagloonster; getr. 21 jan 1881 Hengstdijk, acht kinderen.",
-   "noteEN": "Day labourer; m. 21 Jan 1881 Hengstdijk, eight children."
+   "noteEN": "Day labourer; m. 21 Jan 1881 Hengstdijk, eight children.",
+   "occNL": "dagloonster",
+   "occEN": "day labourer",
+   "occCategory": "labour",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified: research-siblings-florijn.md §4 (Josina Judoca, dagloonster, m.21 Jan 1881 Petrus de Waal, d.1940 Nijmegen). Compiled-tree level."
   },
   {
    "id": "jan-francies-florijn-1857",
@@ -4767,7 +6252,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Dubbele-naamvlag: tweede levende zoon met zelfde naam als tweeling 1854.",
-   "noteEN": "Duplicate-name flag: second living son with same name as 1854 twin."
+   "noteEN": "Duplicate-name flag: second living son with same name as 1854 twin.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "sophia-florijn",
@@ -4783,7 +6273,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Died in infancy/early childhood per main-current/data-florijn.json; no occupation."
   },
   {
    "id": "johannes-florijn-1860",
@@ -4799,7 +6294,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched research-florijn.md, research-deep-florijn*.md, research-zeeuws.md, github-research/new-gaps-florijn*.md and web (exact-name beroep queries for adult men incl. Petrus/Gregorius Fruijtier, Cornelis Andreas Florijn, Anthonij Talboom, Johannes Florijn) 25 Dec 2026: no beroep found in indexed sources. Next: Zeeuws Archief civil marriage/death akten + Hontenisse/Hengstdijk bevolkingsregisters (form databases, not text-indexed)."
   },
   {
    "id": "apolonia-florijn-1861",
@@ -4815,7 +6315,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Died in infancy/early childhood per main-current/data-florijn.json; no occupation."
   },
   {
    "id": "rosalia-florijn",
@@ -4831,7 +6336,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Died in infancy/early childhood per main-current/data-florijn.json; no occupation."
   },
   {
    "id": "pieter-koppies",
@@ -4840,14 +6350,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "zeilenmaker (sailmaker)",
+   "occ": "zeilenmaker / sailmaker",
    "father": null,
    "mother": null,
    "spouse": "elisabeth-theodoor",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hoorn; waarschijnlijke uitbreiding, ongesourcede stambomen.",
-   "noteEN": "Hoorn; probable extension, unsourced trees."
+   "noteEN": "Hoorn; probable extension, unsourced trees.",
+   "occNL": "zeilenmaker",
+   "occEN": "sailmaker",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified: Pieter Koppies aged 68, zeilenmaker, Hoorn birth witness 11 Feb 1842 (Rijerkerk-Bronner tree, via research-deep-florijn-part2-koppies-veronica.md §1). Caveat: identification as Johannes's father is probable/unproven (unsourced compiled trees); occupation belongs to the 1842 Hoorn witness."
   },
   {
    "id": "elisabeth-theodoor",
@@ -4863,7 +6378,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: only unsourced compiled trees as wife of Pieter Koppies/mother of Alida (GenealogieOnline Doevendans/Rijerkerk-Bronner, 'geen bronnen'); research-deep-florijn-part2 §1, new-gaps-westfriesland §1. Breaker: Hoorn DTB/BS death or children's marriage akten naming mother's beroep."
   },
   {
    "id": "alida-koppies",
@@ -4879,7 +6399,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: Hoorn 1812-1880 only in unsourced compiled trees, no occupation field; exact-name web search 2026-12-25. Breaker: Hoorn BS overlijden 20 May 1880 akte / bevolkingsregister scan (beroep column not indexed)."
   },
   {
    "id": "pieternella-koppies-1820",
@@ -4895,7 +6420,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in indexed records: Amsterdam bevolkingsregister 1874-1893 (SAA 5000 inv.2397, Polanenstraat 23) and Hoorn register 1850-1861 index entries give name/birth/residence only (OpenArchieven saa:d1c687e2-a49b-4b5c-ba07-8d7d336d6f3a). Breaker: register scans."
   },
   {
    "id": "johannes-koppies",
@@ -4904,14 +6434,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "inlandse kramer (pedlar)",
+   "occ": "inlandse kramer / domestic pedlar / hawker",
    "father": "pieter-koppies",
    "mother": "elisabeth-theodoor",
    "spouse": "geertruida-rijkenberg",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hoorn bevolkingsregister; identificatie als Jacoba's vader waarschijnlijk, niet bewezen.",
-   "noteEN": "Hoorn population register; identification as Jacoba's father probable, not proven."
+   "noteEN": "Hoorn population register; identification as Jacoba's father probable, not proven.",
+   "occNL": "inlandse kramer",
+   "occEN": "domestic pedlar / hawker",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified: Johannes Koppies aged 31, inlandse kramer of Hoorn, birth witness 5 May 1853 (Dijst tree transcription, via research-deep-florijn-part2-koppies-veronica.md §1.2); age fits Hoorn register b.23 Oct 1822. Identification as Jacoba's father probable, not proven."
   },
   {
    "id": "geertruida-rijkenberg",
@@ -4927,7 +6462,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Niet geplaatst; Hoornse Rijkenberg-cluster slechts mogelijke verwantschap.",
-   "noteEN": "Unplaced; Hoorn Rijkenberg cluster only possible kin."
+   "noteEN": "Unplaced; Hoorn Rijkenberg cluster only possible kin.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Unplaced; no Hoorn Geertruida Rijkenberg or Koppies x Rijkenberg marriage found (research-deep-florijn-part2 §1.3; namesakes Vlissingen 1843 and Amsterdam 1899 excluded). No beroep evidence."
   },
   {
    "id": "jacoba-johanna-koppies",
@@ -4943,7 +6483,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Naamvolgorde wisselt (Johanna Jacoba); exacte data onbekend. Koppies ≠ Koppes.",
-   "noteEN": "Name order varies (Johanna Jacoba); exact dates unknown. Koppies ≠ Koppes."
+   "noteEN": "Name order varies (Johanna Jacoba); exact dates unknown. Koppies ≠ Koppes.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: named without occupation as groom's mother, Hoorn marriage 27 Jun 1918 akte 39 transcription (Van Rijn I164952); own Hoorn marriage 19 Sep 1884 akte not yet read - breaker for beroep bruid."
   },
   {
    "id": "antonius-florijn-broer",
@@ -4959,7 +6504,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Possible",
    "noteNL": "Alleen familieblad; geen data gevonden.",
-   "noteEN": "Family sheet only; no dates found."
+   "noteEN": "Family sheet only; no dates found.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Family sheet only, no dates/records found (data-florijn note; research files). No beroep evidence; do not merge with other Antonius Florijns."
   },
   {
    "id": "petrus-florijn-broer",
@@ -4975,7 +6525,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Possible",
    "noteNL": "Alleen familieblad; niet verwarren met vader Petrus Augustinus.",
-   "noteEN": "Family sheet only; do not confuse with father Petrus Augustinus."
+   "noteEN": "Family sheet only; do not confuse with father Petrus Augustinus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Family sheet only, no dates/records found; not father Petrus Augustinus (pakhuisknecht). No beroep evidence."
   },
   {
    "id": "bernardus-florijn",
@@ -4984,14 +6539,19 @@ window.FAMILY_DATA = {
    "death": "1953-06-07",
    "birthPlace": "Oude Niedorp",
    "deathPlace": "Amsterdam",
-   "occ": "beambte Hollandsche Spoor, later onderladingmeester NS",
+   "occ": "beambte aan de Hollandsche Spoor, later onderladingmeester NS / Hollandsche Spoor railway official, later NS assistant loading master",
    "father": "petrus-augustinus-florijn",
    "mother": "jacoba-johanna-koppies",
    "spouse": "veronica-rusting",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 27 juni 1918 Hoorn Veronica Catharina Rusting; tien kinderen, drie doodgeboren.",
-   "noteEN": "M. 27 June 1918 Hoorn Veronica Catharina Rusting; ten children, three stillborn."
+   "noteEN": "M. 27 June 1918 Hoorn Veronica Catharina Rusting; ten children, three stillborn.",
+   "occNL": "beambte aan de Hollandsche Spoor, later onderladingmeester NS",
+   "occEN": "Hollandsche Spoor railway official, later NS assistant loading master",
+   "occCategory": "transport",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified: beambte at 1918 Hoorn marriage akte 39, later onderladingmeester NS (Van Rijn list re-verified in research-westfriesland.md; research-florijn.md). Later title compiled-tree level; no NS personnel record found."
   },
   {
    "id": "elisabeth-jacoba-florijn",
@@ -5007,7 +6567,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 1921 Barteld Stolk, gescheiden 1927; vier kinderen overleden jong.",
-   "noteEN": "M.1921 Barteld Stolk, divorced 1927; four children died young."
+   "noteEN": "M.1921 Barteld Stolk, divorced 1927; four children died young.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: Hoorn gezinskaart WFA 1701-14 reg.45 and marriage 2 Jun 1921 Hoorn / divorce 1927 transcriptions (Stolk I14752) give no occupation. Breaker: 1921 marriage akte full text / gezinskaart scan / persoonskaart."
   },
   {
    "id": "frans-rusting",
@@ -5023,7 +6588,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep in indexed record: Medemblik bevolkingsregister 1850-1860 (WFA 1701-15 inv.4, OpenArchieven wfa:706e928e-e0f9-dad0-fc77-033f4b71d178) index omits beroep ('zie de scan'); death one of two Medemblik 1859 akten (11 Jan/7 Mar) unread. Breakers: register scan + 1859 death akten."
   },
   {
    "id": "annetje-kalff",
@@ -5039,7 +6609,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: m.15 Jun 1805 Medemblik DTB, alive in Medemblik register 1850-1860 (WFA 1701-15 inv.4) index without beroep; parents/death unfound (new-gaps-westfriesland §7). Breaker: register scan."
   },
   {
    "id": "rijk-rusting",
@@ -5048,14 +6623,19 @@ window.FAMILY_DATA = {
    "death": "1858-01-14",
    "birthPlace": "Medemblik",
    "deathPlace": "Spanbroek",
-   "occ": null,
+   "occ": "schippersknecht (1854) / skipper's hand / boatman's mate (1854)",
    "father": "frans-rusting",
    "mother": "annetje-kalff",
    "spouse": "adriana-tool",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 29 jan 1854 Medemblik; overleed toen Teunis ca.1 was.",
-   "noteEN": "M. 29 Jan 1854 Medemblik; died when Teunis was about one."
+   "noteEN": "M. 29 Jan 1854 Medemblik; died when Teunis was about one.",
+   "occNL": "schippersknecht (1854)",
+   "occEN": "skipper's hand / boatman's mate (1854)",
+   "occCategory": "maritime",
+   "occConfidence": "Probable",
+   "occSource": "Beroep 1854 schippersknecht, marriage 29 Jan 1854 Medemblik to Adriana Tool: GenealogieOnline De Goeij/Hendriks I526982 (compiled, presumably from BS huwelijk Medemblik 1854; akte not re-read)."
   },
   {
    "id": "teunis-tool",
@@ -5064,14 +6644,19 @@ window.FAMILY_DATA = {
    "death": "1881-04-28",
    "birthPlace": "Zwaag",
    "deathPlace": "Medemblik",
-   "occ": null,
+   "occ": "tapper (1863) / tavern keeper / innkeeper (1863)",
    "father": null,
    "mother": null,
    "spouse": "vrouwtje-hogendijk",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 16 juli 1826 Medemblik; zeven kinderen.",
-   "noteEN": "M. 16 July 1826 Medemblik; seven children."
+   "noteEN": "M. 16 July 1826 Medemblik; seven children.",
+   "occNL": "tapper (1863)",
+   "occEN": "tavern keeper / innkeeper (1863)",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "'Vader van de bruid Teunis Tool, tapper' at daughter Antje Tool's marriage 23 May 1863 Medemblik, transcription GenealogieOnline Van Rijn I25264. Note daughter Antje was winkelierster - not wife Vrouwtje."
   },
   {
    "id": "vrouwtje-hogendijk",
@@ -5087,7 +6672,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: named without occupation as bride's mother 1863/1869 Medemblik marriages (Van Rijn I25264); m.1826 Medemblik, d.1871 Medemblik. Breaker: Medemblik bevolkingsregister/death akte scans."
   },
   {
    "id": "adriana-tool",
@@ -5103,7 +6693,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hertrouwde Gerrit van den Berg; dochter Veronica Elisabeth geb.1864 Medemblik.",
-   "noteEN": "Remarried Gerrit van den Berg; daughter Veronica Elisabeth b.1864 Medemblik."
+   "noteEN": "Remarried Gerrit van den Berg; daughter Veronica Elisabeth b.1864 Medemblik.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: marriages 1854 Medemblik (Rijk Rusting) and remarriage Gerrit van den Berg, named without occupation as groom's mother Spanbroek 4 Apr 1883 (Van Rijn I36274). Breaker: marriage akten full text (beroep bruid)."
   },
   {
    "id": "teunis-rusting",
@@ -5112,14 +6707,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "broodbakker, later besteller Hollandsche Spoor",
+   "occ": "broodbakker, later besteller aan de Hollandsche Spoor / bread baker, later Hollandsche Spoor railway deliveryman/messenger",
    "father": "rijk-rusting",
    "mother": "adriana-tool",
    "spouse": "aafje-koppes",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 4 apr 1883 Spanbroek Aafje Koppes.",
-   "noteEN": "M. 4 Apr 1883 Spanbroek Aafje Koppes."
+   "noteEN": "M. 4 Apr 1883 Spanbroek Aafje Koppes.",
+   "occNL": "broodbakker, later besteller aan de Hollandsche Spoor",
+   "occEN": "bread baker, later Hollandsche Spoor railway deliveryman/messenger",
+   "occCategory": "trade",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified in research-florijn.md (broodbakker at marriage, later besteller; De Goeij-Hendriks tree) and research-westfriesland.md (besteller on daughter Veronica's 1918 marriage entry)."
   },
   {
    "id": "klaas-jacobsz-koppes",
@@ -5128,14 +6728,19 @@ window.FAMILY_DATA = {
    "death": "1836",
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "landman / farmer / countryman",
    "father": null,
    "mother": null,
    "spouse": "antje-pieters-knijn",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": "landman",
+   "occEN": "farmer / countryman",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Beroep landman in compiled trees (Brabander-van Heiningen I6793; Doevendans I97122) corroborated by death-declarant transcription 1829 Avenhorn: 'Klaas Koppes, man, 70 jr. landman' at wife Neeltje Vlaar's death 24 Apr 1829 (Vermeij I8529); also new-gaps-westfriesland §10."
   },
   {
    "id": "antje-pieters-knijn",
@@ -5151,7 +6756,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Pre-civil (c.1760-1789), DTB only; no beroep evidence in research files or exact-name search (new-gaps-westfriesland §2 still blocked)."
   },
   {
    "id": "pieter-koppes-1788",
@@ -5160,14 +6770,19 @@ window.FAMILY_DATA = {
    "death": "1839-03-30",
    "birthPlace": "Ursem",
    "deathPlace": "Avenhorn",
-   "occ": null,
+   "occ": "landman (1822) / farmer / countryman (1822)",
    "father": "klaas-jacobsz-koppes",
    "mother": "antje-pieters-knijn",
    "spouse": "aafje-pronk",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Gedoopt 7 mei 1788 Ursem; getr. 2 mei 1813 Avenhorn; twaalf kinderen.",
-   "noteEN": "Bapt. 7 May 1788 Ursem; m. 2 May 1813 Avenhorn; twelve children."
+   "noteEN": "Bapt. 7 May 1788 Ursem; m. 2 May 1813 Avenhorn; twelve children.",
+   "occNL": "landman (1822)",
+   "occEN": "farmer / countryman (1822)",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "OpenArchieven nha:AA85B532-D0D3-471F-BFD8-A253D7F287E0: 'Pieter Koppes, wonende te Avenhorn, landman van beroep', Vredegerecht Hoorn 1822, NHA archief 39 inv.188 akte 199. Identity probable: adult Pieter Koppes of Avenhorn (1788-1839, m.1813 Avenhorn); record gives no age."
   },
   {
    "id": "aafje-pronk",
@@ -5176,14 +6791,19 @@ window.FAMILY_DATA = {
    "death": "1874-01-26",
    "birthPlace": "Berkhout",
    "deathPlace": "Spanbroek",
-   "occ": null,
+   "occ": "landvrouw / female farmer / farm woman",
    "father": null,
    "mother": null,
    "spouse": "pieter-koppes-1788",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": "landvrouw",
+   "occEN": "female farmer / farm woman",
+   "occCategory": "agriculture",
+   "occConfidence": "Possible",
+   "occSource": "Profession landvrouw stated only in unsourced compiled tree (Brabander-van Heiningen I9117, 'data shown has no sources'); sourced Van Rijn I11356 gives no beroep. Weak evidence - verify in Spanbroek death akte 27 Jan 1874 akte 1 / Avenhorn marriage 1813 akte 6 before asserting."
   },
   {
    "id": "dirk-koppes",
@@ -5192,14 +6812,19 @@ window.FAMILY_DATA = {
    "death": "1860-05-07",
    "birthPlace": "Avenhorn",
    "deathPlace": "Avenhorn",
-   "occ": "landman",
+   "occ": "landman / farmer",
    "father": "pieter-koppes-1788",
    "mother": "aafje-pronk",
    "spouse": "aafje-van-der-veer",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 24 apr 1853 Avenhorn.",
-   "noteEN": "M. 24 Apr 1853 Avenhorn."
+   "noteEN": "M. 24 Apr 1853 Avenhorn.",
+   "occNL": "landman",
+   "occEN": "farmer",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ verified in research-florijn.md (Dirk Koppes 1822-1860 Avenhorn, landman; Van Rijn trees I19067/I20955). Landman = farmer/agriculturalist; land ownership not stated. Note Koppes ≠ Koppies."
   },
   {
    "id": "arie-jansze-van-der-veer",
@@ -5208,14 +6833,19 @@ window.FAMILY_DATA = {
    "death": "1830",
    "birthPlace": "Alkmaar",
    "deathPlace": null,
-   "occ": null,
+   "occ": "landbouwer, rietdekker (1829) / farmer and thatcher (1829)",
    "father": null,
    "mother": null,
    "spouse": "trijntje-pannekeet",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Getr. 10 jan 1808 Alkmaar; negen kinderen.",
-   "noteEN": "M. 10 Jan 1808 Alkmaar; nine children."
+   "noteEN": "M. 10 Jan 1808 Alkmaar; nine children.",
+   "occNL": "landbouwer, rietdekker (1829)",
+   "occEN": "farmer and thatcher (1829)",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Beroep landbouwer, rietdekker (1829): GenealogieOnline Van Rijn I9436 (Bron 1) and Tol-Tuyp/Schilder-Smit I159; also new-gaps-westfriesland §9. Son Arie (1811) was separately rietdekker 1843 - not conflated."
   },
   {
    "id": "trijntje-pannekeet",
@@ -5224,14 +6854,19 @@ window.FAMILY_DATA = {
    "death": "1853-01-06",
    "birthPlace": "Alkmaar",
    "deathPlace": "Koedijk",
-   "occ": null,
+   "occ": "boerin (1843) / female farmer (1843)",
    "father": null,
    "mother": null,
    "spouse": "arie-jansze-van-der-veer",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Gedoopt RK Alkmaar; sterfakte geeft Egmond-Binnen/moeder Aafje Witlok — conflict.",
-   "noteEN": "Bapt. RC Alkmaar; death record gives Egmond-Binnen/mother Aafje Witlok — conflict."
+   "noteEN": "Bapt. RC Alkmaar; death record gives Egmond-Binnen/mother Aafje Witlok — conflict.",
+   "occNL": "boerin (1843)",
+   "occEN": "female farmer (1843)",
+   "occCategory": "agriculture",
+   "occConfidence": "Probable",
+   "occSource": "Beroep 1843 boerin: Van Rijn I10233, from son Arie van der Veer's marriage transcription 'beroep moeder bg.: boerin' (Van Rijn I15365)."
   },
   {
    "id": "aafje-van-der-veer",
@@ -5247,7 +6882,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "",
-   "noteEN": ""
+   "noteEN": "",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: marriages Avenhorn 24 Apr 1853 akte 4 and Akersloot 23 Feb 1862 akte 1 transcriptions give groom's beroep only (landman / arbeider), bride named widow of Dirk Koppes (Van Rijn I20955). Breaker: akten full text / Akersloot death 1898 akte 28."
   },
   {
    "id": "aafje-koppes",
@@ -5263,7 +6903,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Overleed toen Veronica ca.5 was. Koppes ≠ Koppies.",
-   "noteEN": "Died when Veronica was about five. Koppes ≠ Koppies."
+   "noteEN": "Died when Veronica was about five. Koppes ≠ Koppies.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: marriage Spanbroek 4 Apr 1883 akte 1 transcription gives groom Teunis Rusting broodbakker only; named without occupation as bride's mother Hoorn 1918 akte 39 (Van Rijn I36274, I164952). Breaker: 1883 akte full text / Medemblik death 1899 akte 20."
   },
   {
    "id": "richardus-rusting",
@@ -5279,7 +6924,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Lot onbekend.",
-   "noteEN": "Fate unknown."
+   "noteEN": "Fate unknown.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "b.1887 year only, fate unknown; no marriage/death/population/obituary record found in exact-name search (research-deep-florijn-part2 §2; Van Rijn I36274 sibling list only)."
   },
   {
    "id": "catharina-rusting",
@@ -5295,7 +6945,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Lot onbekend.",
-   "noteEN": "Fate unknown."
+   "noteEN": "Fate unknown.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "b.1889 year only, fate unknown; no marriage/death/population/obituary record found in exact-name search (research-deep-florijn-part2 §2; Van Rijn I36274 sibling list only)."
   },
   {
    "id": "gerardus-antonius-rusting",
@@ -5311,7 +6966,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Tweeling met Veronica onbewezen en verzwakt.",
-   "noteEN": "Twinship with Veronica unproven and weakened."
+   "noteEN": "Twinship with Veronica unproven and weakened.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Died in infancy: b.17 Feb 1893 Medemblik (NHA akte 9), d.27 May 1893 Medemblik (akte 42), aged ~3 months - no occupation possible (Van Rijn I164950)."
   },
   {
    "id": "veronica-rusting",
@@ -5327,7 +6987,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Exacte geboorte/overlijden onbekend; niet als tweeling of Medemblik-geboren vermelden. Familieblad 'Anton Rustig × Afra Koppies' is waarschijnlijk een vervorming.",
-   "noteEN": "Exact birth/death unknown; do not state twin or Medemblik birthplace. Family-sheet 'Anton Rustig × Afra Koppies' is likely a garbling."
+   "noteEN": "Exact birth/death unknown; do not state twin or Medemblik birthplace. Family-sheet 'Anton Rustig × Afra Koppies' is likely a garbling.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No beroep found: marriage Hoorn 27 Jun 1918 akte 39 transcription gives groom's and fathers' beroepen, none for bride (Van Rijn I164952); exact birth/death still unknown. Breaker: 1918 akte full text (beroep bruid) / Hoorn-Amsterdam gezinskaart."
   },
   {
    "id": "jacoba-florijn-rita",
@@ -5336,14 +7001,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Hoorn",
    "deathPlace": null,
-   "occ": "non (zuster), verpleging Suriname",
+   "occ": "non (zuster Rita), verpleging in Suriname / nun (Sister Rita), nursing in Suriname",
    "father": "bernardus-florijn",
    "mother": "veronica-rusting",
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Oudste; kloosternaam Rita, vele jaren Suriname (familie). Waarschijnlijk Zusters van Liefde van Tilburg, Paramaribo — niet persoonsbewezen.",
-   "noteEN": "Eldest; religious name Rita, many years in Suriname (family). Probably Sisters of Charity of Tilburg, Paramaribo — not person-proven."
+   "noteEN": "Eldest; religious name Rita, many years in Suriname (family). Probably Sisters of Charity of Tilburg, Paramaribo — not person-proven.",
+   "occNL": "non (zuster Rita), verpleging in Suriname",
+   "occEN": "nun (Sister Rita), nursing in Suriname",
+   "occCategory": "religion",
+   "occConfidence": "Probable",
+   "occSource": "Family-stated: oldest sibling, nun name Rita, many years in Suriname (family-answers-2026-12-25.md); nurse in Suriname family-stated in github-research/new-gaps-florijn-diaspora.md §5. Congregation (probably Zusters van Liefde van Tilburg, Paramaribo) is probable-high, not person-proven — do not state as fact (research-family-answers.md §2)."
   },
   {
    "id": "afra-florijn",
@@ -5352,14 +7022,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Hoorn",
    "deathPlace": null,
-   "occ": "onderwijzeres",
+   "occ": "onderwijzeres / teacher",
    "father": "bernardus-florijn",
    "mother": "veronica-rusting",
    "spouse": "cornelis-hermanus-kruip",
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Geen non (familie); Tilburg inschrijving in kloosters/gestichten-register, instelling onbekend. Getr. Cor Kruip. Kinderen (familieblad): Chris, George, Bruno, Veronique Kruip.",
-   "noteEN": "Not a nun (family); Tilburg registration in convents/institutions register, institution unknown. M. Cor Kruip. Children (family sheet): Chris, George, Bruno, Veronique Kruip."
+   "noteEN": "Not a nun (family); Tilburg registration in convents/institutions register, institution unknown. M. Cor Kruip. Children (family sheet): Chris, George, Bruno, Veronique Kruip.",
+   "occNL": "onderwijzeres",
+   "occEN": "teacher",
+   "occCategory": "education",
+   "occConfidence": "Family-stated",
+   "occSource": "Family-stated: 'Afra teacher, not nun' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.2). Tilburg kloosters/gestichten registration is institution-unknown and must not override this to 'nun'."
   },
   {
    "id": "cornelis-hermanus-kruip",
@@ -5375,7 +7050,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Identificatie als Afra's echtgenoot waarschijnlijk-hoog, niet bewezen.",
-   "noteEN": "Identification as Afra's husband probable-high, not proven."
+   "noteEN": "Identification as Afra's husband probable-high, not proven.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No occupation in files checked: family-answers-2026-12-25.md names only 'Cor Kruip' as Afra's husband; research-siblings-florijn.md §1.2 identifies him probably-high (not proven) as Cornelis Hermanus Kruip 1924-2005 (Familie Kruip, genealogieonline.nl/familie-kruip/I500573.php) with no occupation stated. Not inferred."
   },
   {
    "id": "anna-florijn-floor",
@@ -5384,14 +7064,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Hoorn",
    "deathPlace": null,
-   "occ": "verpleegkundige",
+   "occ": "verpleegkundige / nurse",
    "father": "bernardus-florijn",
    "mother": "veronica-rusting",
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Later 'Floor' (familie); echtgenoot/lot onbekend.",
-   "noteEN": "Later 'Floor' (family); spouse/fate unknown."
+   "noteEN": "Later 'Floor' (family); spouse/fate unknown.",
+   "occNL": "verpleegkundige",
+   "occEN": "nurse",
+   "occCategory": "services",
+   "occConfidence": "Family-stated",
+   "occSource": "Family-stated: 'Anna, later Floor, nurse' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.3). Spouse/fate unknown; no further detail published."
   },
   {
    "id": "antonia-florijn-tonnie",
@@ -5407,7 +7092,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Geslachts-/naam discrepantie: Van Rijn Antonia Maria, familie Antoine/Tonnie geb. 14 mei, jaar onbekend — geen jaar toewijzen.",
-   "noteEN": "Name discrepancy: Van Rijn Antonia Maria, family Antoine/Tonnie b.14 May, year unknown — do not assign a year."
+   "noteEN": "Name discrepancy: Van Rijn Antonia Maria, family Antoine/Tonnie b.14 May, year unknown — do not assign a year.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No occupation in files checked: family-answers-2026-12-25.md gives only 'Tonnie (Antoine) b. 14 May'; research-siblings-florijn.md §1.4: no spouse/children/death found, name/year discrepancy flagged. Recent/living privacy: nothing beyond family-stated, so left unknown."
   },
   {
    "id": "maria-veronica-florijn-rietje",
@@ -5416,14 +7106,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "werkzaam in 'hervorm winkel' (lezing onzeker)",
+   "occ": "werkzaam in 'hervorm winkel' (lezing onzeker) / worked in a 'hervorm winkel' (reading uncertain)",
    "father": "bernardus-florijn",
    "mother": "veronica-rusting",
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Gehuwd, echtgenoot naamloos; kinderen op blad onzeker gelezen: Ineke, Ronny, Tonny, Liesbeth, Ingrid.",
-   "noteEN": "Married, spouse unnamed; sheet children uncertainly read: Ineke, Ronny, Tonny, Liesbeth, Ingrid."
+   "noteEN": "Married, spouse unnamed; sheet children uncertainly read: Ineke, Ronny, Tonny, Liesbeth, Ingrid.",
+   "occNL": "werkzaam in 'hervorm winkel' (lezing onzeker)",
+   "occEN": "worked in a 'hervorm winkel' (reading uncertain)",
+   "occCategory": "trade",
+   "occConfidence": "Possible",
+   "occSource": "Family-stated with uncertain reading: worked at 'hervorm winkel' (?) (family-answers-2026-12-25.md; research-siblings-florijn.md §1.5). Wording not interpreted or corrected — exact employer/role unknown."
   },
   {
    "id": "bernardina-florijn-diny",
@@ -5439,7 +7134,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Ging naar Australië (familie); geen Australisch record gevonden, niet als overleden vermelden. Kinderen (familieblad): Bernardine, Lidwina, Maria, John, Frank Potvliet.",
-   "noteEN": "Went to Australia (family); no Australian record found, do not list as deceased. Children (family sheet): Bernardine, Lidwina, Maria, John, Frank Potvliet."
+   "noteEN": "Went to Australia (family); no Australian record found, do not list as deceased. Children (family sheet): Bernardine, Lidwina, Maria, John, Frank Potvliet.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No occupation in files checked: family-stated emigration to Australia only (family-answers-2026-12-25.md; research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4, still blocked, no Australian record found). Do not infer homemaker or list as deceased."
   },
   {
    "id": "johannes-potvliet",
@@ -5455,7 +7155,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "'14 maart 1922 Amsterdam' is waarschijnlijk zijn geboorte, geen huwelijksdatum.",
-   "noteEN": "'14 March 1922 Amsterdam' is probably his birth, not a marriage date."
+   "noteEN": "'14 March 1922 Amsterdam' is probably his birth, not a marriage date.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No occupation in files checked: spouse-name only in compiled Van Rijn list (research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4); '14 maart 1922 Amsterdam' probably his birth, not marriage. No Australian/Dutch record found; other Johannes Potvliets are 18th-19th-c. namesakes, not merged."
   },
   {
    "id": "doodgeboren-florijn-1929",
@@ -5471,7 +7176,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hoorn akte 12.",
-   "noteEN": "Hoorn record 12."
+   "noteEN": "Hoorn record 12.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Stillborn daughter, Hoorn 19 Jan 1929 akte 12 (data-florijn.json; research-siblings-florijn.md §1.7, Van Rijn only) — no occupation by definition."
   },
   {
    "id": "doodgeboren-florijn-1932",
@@ -5487,7 +7197,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hoorn akte 102.",
-   "noteEN": "Hoorn record 102."
+   "noteEN": "Hoorn record 102.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Stillborn daughter, Hoorn 13 Aug 1932 akte 102 (data-florijn.json; research-siblings-florijn.md §1.7, Van Rijn only) — no occupation by definition."
   },
   {
    "id": "doodgeboren-florijn-1935",
@@ -5503,7 +7218,12 @@ window.FAMILY_DATA = {
    "branch": "florijn",
    "confidence": "Probable",
    "noteNL": "Hoorn akte 21.",
-   "noteEN": "Hoorn record 21."
+   "noteEN": "Hoorn record 21.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "none",
+   "occConfidence": "Unknown",
+   "occSource": "Stillborn son, Hoorn 27 Feb 1935 akte 21 (data-florijn.json; research-siblings-florijn.md §1.7, Van Rijn only) — no occupation by definition."
   },
   {
    "id": "regina-cornelia-maria-jansen",
@@ -5512,14 +7232,19 @@ window.FAMILY_DATA = {
    "death": "2020-10-20",
    "birthPlace": "Culemborg",
    "deathPlace": "Ridderkerk",
-   "occ": "grafisch vormgever (Scheffer's Reclame, Ridderkerk); schilderes",
+   "occ": "grafisch vormgever (Scheffer's Reclame, Ridderkerk); schilderes / graphic designer (Scheffer's Reclame, Ridderkerk); painter",
    "father": "henricus-johannes-jansen",
    "mother": "elizabeth-antonia-heijster",
    "spouse": "jacob-jaap-dijkgraaf-1930",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Moeder van robbert-dijkgraaf; echtgenote van jaap-dijkgraaf. Aanwezig Leiden 8 feb 2019. Schilderijen bij Robbert/Pia.",
-   "noteEN": "Mother of robbert-dijkgraaf; wife of jaap-dijkgraaf. Present in Leiden 8 Feb 2019. Paintings with Robbert/Pia."
+   "noteEN": "Mother of robbert-dijkgraaf; wife of jaap-dijkgraaf. Present in Leiden 8 Feb 2019. Paintings with Robbert/Pia.",
+   "occNL": "grafisch vormgever (Scheffer's Reclame, Ridderkerk); schilderes",
+   "occEN": "graphic designer (Scheffer's Reclame, Ridderkerk); painter",
+   "occCategory": "arts",
+   "occConfidence": "Family-stated",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "jan-jansen",
@@ -5535,7 +7260,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Broer van Reggie; overleed als eerste van de drie kinderen, vóór 2020. Volledige naam/geboortejaar onbekend.",
-   "noteEN": "Reggie's brother; died first of the three siblings, before 2020. Full name/birth year unknown."
+   "noteEN": "Reggie's brother; died first of the three siblings, before 2020. Full name/birth year unknown.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "rita-jansen",
@@ -5551,7 +7281,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Zus van Reggie, bevestigd door Matthijs 25 dec 2026.",
-   "noteEN": "Reggie's sister, confirmed by Matthijs 25 Dec 2026."
+   "noteEN": "Reggie's sister, confirmed by Matthijs 25 Dec 2026.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "henricus-johannes-jansen",
@@ -5560,14 +7295,19 @@ window.FAMILY_DATA = {
    "death": "1972-05-18",
    "birthPlace": "Culemborg",
    "deathPlace": "Utrecht",
-   "occ": null,
+   "occ": "manufacturier / textile/clothing dealer-manufacturer",
    "father": "johannes-cornelis-jansen",
    "mother": "cornelia-johanna-corn",
    "spouse": "elizabeth-antonia-heijster",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Graf Utrecht St. Barbara bevestigd (inscriptie). Enig bekend kind van zijn ouders.",
-   "noteEN": "Grave Utrecht St Barbara confirmed by inscription. Only known child of his parents."
+   "noteEN": "Grave Utrecht St Barbara confirmed by inscription. Only known child of his parents.",
+   "occNL": "manufacturier",
+   "occEN": "textile/clothing dealer-manufacturer",
+   "occCategory": "trade",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 13 Nov 1929 Tiel, Gelders Archief 0207A, Tiel Huwelijksregister 12535.02 akte 90 https://www.openarchieven.nl/gld:CA72FC52-D2FE-43EF-B030-5F71C97B608F"
   },
   {
    "id": "elizabeth-antonia-heijster",
@@ -5576,14 +7316,19 @@ window.FAMILY_DATA = {
    "death": "1982-09-11",
    "birthPlace": "Tiel",
    "deathPlace": "Utrecht",
-   "occ": null,
+   "occ": "onderwijzeres / schoolteacher",
    "father": "johannes-jacobus-heijster",
    "mother": "regina-ruijs",
    "spouse": "henricus-johannes-jansen",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Moeder van Reggie, Jan en Rita; zus van Sis Heyster.",
-   "noteEN": "Mother of Reggie, Jan and Rita; sister of Sis Heyster."
+   "noteEN": "Mother of Reggie, Jan and Rita; sister of Sis Heyster.",
+   "occNL": "onderwijzeres",
+   "occEN": "schoolteacher",
+   "occCategory": "education",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 13 Nov 1929 Tiel https://www.openarchieven.nl/gld:CA72FC52-D2FE-43EF-B030-5F71C97B608F"
   },
   {
    "id": "johannes-cornelis-jansen",
@@ -5592,14 +7337,19 @@ window.FAMILY_DATA = {
    "death": "1938-10-31",
    "birthPlace": "Culemborg",
    "deathPlace": "Culemborg",
-   "occ": "koopman",
+   "occ": "manufacturier; koopman / textile/clothing dealer-manufacturer; merchant",
    "father": "johannes-jansen-kleermaker",
    "mother": "maria-van-suijlekom",
    "spouse": "cornelia-johanna-corn",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Vader van Henricus; geen akte geïndexeerd gevonden.",
-   "noteEN": "Father of Henricus; no indexed record found."
+   "noteEN": "Father of Henricus; no indexed record found.",
+   "occNL": "manufacturier; koopman",
+   "occEN": "textile/clothing dealer-manufacturer; merchant",
+   "occCategory": "trade",
+   "occConfidence": "Confirmed",
+   "occSource": "Manufacturier in son Henricus's 1929 Tiel marriage https://www.openarchieven.nl/gld:CA72FC52-D2FE-43EF-B030-5F71C97B608F ; koopman family-stated in data-jansen.json."
   },
   {
    "id": "cornelia-johanna-corn",
@@ -5608,14 +7358,19 @@ window.FAMILY_DATA = {
    "death": "1924-06-24",
    "birthPlace": "Everdingen",
    "deathPlace": "Culemborg",
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": "henricus-corn-jong",
    "mother": "francina-maria-valkonet",
    "spouse": "johannes-cornelis-jansen",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Moeder van Henricus; naam Cornelia keert terug bij Reggie. Vader-identiteit onzeker, zie Henricus Corn (jong).",
-   "noteEN": "Mother of Henricus; Cornelia recurs in Reggie's name. Father's identity uncertain, see younger Henricus Corn."
+   "noteEN": "Mother of Henricus; Cornelia recurs in Reggie's name. Father's identity uncertain, see younger Henricus Corn.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "Death 24 Jun 1924 Culemborg, Gelders Archief 0207A 8172.08 akte 62 https://www.openarchieven.nl/gld:8831EAD5-1EF5-46B5-B875-DA5B0FDA5B82"
   },
   {
    "id": "johannes-jansen-kleermaker",
@@ -5624,14 +7379,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "kleermaker",
+   "occ": "klompenmaker / clog maker",
    "father": null,
    "mother": null,
    "spouse": "maria-van-suijlekom",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Alleen familie-opgave; geen geïndexeerde akte.",
-   "noteEN": "Family-stated only; no indexed record."
+   "noteEN": "Family-stated only; no indexed record.",
+   "occNL": "klompenmaker",
+   "occEN": "clog maker",
+   "occCategory": "crafts",
+   "occConfidence": "Confirmed",
+   "occSource": "Correction: 1861 Culemborg birth akte son Johannes Cornelis (Gelders Archief 0207 5914.06 akte 161) gives klompenmaker, not kleermaker (family-stated in data). https://www.openarchieven.nl/gld:9AC389AC-CF5A-4F77-BAE5-DAF5D497011B"
   },
   {
    "id": "maria-van-suijlekom",
@@ -5640,14 +7400,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "johannes-jansen-kleermaker",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Niet samenvoegen met Maria van Zuilenkom 1822 (× Pin/Salari). Mogelijk verwant aan Culemborgse Van Suijlekom-cluster.",
-   "noteEN": "Do not merge with Maria van Zuilenkom 1822 (m. Pin/Salari). Possibly kin to the Culemborg van Suijlekom cluster."
+   "noteEN": "Do not merge with Maria van Zuilenkom 1822 (m. Pin/Salari). Possibly kin to the Culemborg van Suijlekom cluster.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "Birth son Johannes Cornelis Jansen 22 Sep 1861 Culemborg, Gelders Archief 0207 5914.06 akte 161 https://www.openarchieven.nl/gld:9AC389AC-CF5A-4F77-BAE5-DAF5D497011B"
   },
   {
    "id": "jan-van-suijlekom",
@@ -5656,14 +7421,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "vischverkoper / fish seller/fishmonger",
    "father": null,
    "mother": null,
    "spouse": "antonia-van-hesteren",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Trouwde 24 nov 1821 Culemborg; negen kinderen 1822-1838. Mogelijke verwantschap met Maria c.1830 onbewezen.",
-   "noteEN": "Married 24 Nov 1821 Culemborg; nine children 1822-1838. Possible kinship to Maria c.1830 unproven."
+   "noteEN": "Married 24 Nov 1821 Culemborg; nine children 1822-1838. Possible kinship to Maria c.1830 unproven.",
+   "occNL": "vischverkoper",
+   "occEN": "fish seller/fishmonger",
+   "occCategory": "trade",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 24 Nov 1821 Culemborg, Gelders Archief 0207 5906.11 akte 27 https://www.openarchieven.nl/gld:BF5B4AB8-ED6A-41D7-ACAD-EF7E61132813"
   },
   {
    "id": "antonia-van-hesteren",
@@ -5672,14 +7442,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "arbeidster / female labourer",
    "father": null,
    "mother": null,
    "spouse": "jan-van-suijlekom",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van o.a. Maria van Zuilenkom 1822.",
-   "noteEN": "Mother of Maria van Zuilenkom 1822 among others."
+   "noteEN": "Mother of Maria van Zuilenkom 1822 among others.",
+   "occNL": "arbeidster",
+   "occEN": "female labourer",
+   "occCategory": "labour",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 24 Nov 1821 Culemborg https://www.openarchieven.nl/gld:BF5B4AB8-ED6A-41D7-ACAD-EF7E61132813"
   },
   {
    "id": "maria-van-zuilenkom-1822",
@@ -5688,14 +7463,19 @@ window.FAMILY_DATA = {
    "death": "1898-11-24",
    "birthPlace": "Culemborg",
    "deathPlace": "Culemborg",
-   "occ": "stoelenmaaktster",
+   "occ": "stoelenmaaktster / chair maker (female)",
    "father": "jan-van-suijlekom",
    "mother": "antonia-van-hesteren",
    "spouse": null,
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Trouwde Willem Pin 1848, daarna Paulus Salari 1875. Uitgesloten als vrouw van Johannes Jansen.",
-   "noteEN": "Married Willem Pin 1848, then Paulus Salari 1875. Excluded as Johannes Jansen's wife."
+   "noteEN": "Married Willem Pin 1848, then Paulus Salari 1875. Excluded as Johannes Jansen's wife.",
+   "occNL": "stoelenmaaktster",
+   "occEN": "chair maker (female)",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "henricus-corn-1796",
@@ -5704,14 +7484,19 @@ window.FAMILY_DATA = {
    "death": "1876-09-05",
    "birthPlace": "Arnhem",
    "deathPlace": "Everdingen",
-   "occ": "rijksfortwachter",
+   "occ": "rijksfortwachter; opzigter der wezen / state fort guard; orphan supervisor",
    "father": "joannes-korn",
    "mother": "cornelia-van-brunselaar",
    "spouse": "aldegonda-helena-jansen",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Fort Everdingen-context. Niet zonder akte als vader van Cornelia (1872) publiceren: zou 72-80 zijn geweest.",
-   "noteEN": "Fort Everdingen context. Do not publish as Cornelia's (1872) father without the record: he would have been 72-80."
+   "noteEN": "Fort Everdingen context. Do not publish as Cornelia's (1872) father without the record: he would have been 72-80.",
+   "occNL": "rijksfortwachter; opzigter der wezen",
+   "occEN": "state fort guard; orphan supervisor",
+   "occCategory": "government",
+   "occConfidence": "Probable",
+   "occSource": "Rijksfortwachter existing data (Fort Everdingen context); opzigter der wezen Vlissingen population register 1851-1855, Zeeuws Archief 7434 inv.466 fol.12 https://www.openarchieven.nl/zar:BC2D0D4D-C47A-439D-AFD9-3E9F1EA01AB9 ; remarried Everdingen 1866 age 70, so henricus-corn-jong node is same man."
   },
   {
    "id": "henricus-corn-jong",
@@ -5727,7 +7512,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Hypothese: jongere zoon, in samengestelde stambomen samengevoegd met vader. Everdingen-huwelijk c.1866-67 beslist.",
-   "noteEN": "Hypothesis: younger son merged with his father in compiled trees. Everdingen marriage c.1866-67 decides."
+   "noteEN": "Hypothesis: younger son merged with his father in compiled trees. Everdingen marriage c.1866-67 decides.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Phantom node: 1866 Everdingen groom was Henricus Corn age 70 b.1796, widower of Aldegonda https://www.openarchieven.nl/hua:83A1C88C-2526-46A1-A06F-8BD757FD8BFC — merge/remove node, no separate occupation."
   },
   {
    "id": "aldegonda-helena-jansen",
@@ -5736,14 +7526,19 @@ window.FAMILY_DATA = {
    "death": "1866-01-02",
    "birthPlace": "'s-Hertogenbosch",
    "deathPlace": "Everdingen",
-   "occ": null,
+   "occ": "opzigster / female supervisor",
    "father": "johannes-johannes-jansen",
    "mother": "maria-franciska-tommers",
    "spouse": "henricus-corn-1796",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Eerste vrouw van Henricus Corn 1796, m. 6 aug 1836 's-Hertogenbosch akte 125.",
-   "noteEN": "First wife of Henricus Corn 1796, m. 6 Aug 1836 's-Hertogenbosch record 125."
+   "noteEN": "First wife of Henricus Corn 1796, m. 6 Aug 1836 's-Hertogenbosch record 125.",
+   "occNL": "opzigster",
+   "occEN": "female supervisor",
+   "occCategory": "services",
+   "occConfidence": "Confirmed",
+   "occSource": "Vlissingen population register 1851-1855, Zeeuws Archief 7434 inv.466 fol.12 https://www.openarchieven.nl/zar:39609F8F-C44B-43C4-8AF4-F7DCA4BF1250"
   },
   {
    "id": "johannes-johannes-jansen",
@@ -5759,7 +7554,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Aldegonda Helena Jansen.",
-   "noteEN": "Father of Aldegonda Helena Jansen."
+   "noteEN": "Father of Aldegonda Helena Jansen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "maria-franciska-tommers",
@@ -5775,7 +7575,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Aldegonda Helena Jansen.",
-   "noteEN": "Mother of Aldegonda Helena Jansen."
+   "noteEN": "Mother of Aldegonda Helena Jansen.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "nn-korn-1832",
@@ -5791,7 +7596,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Doodgeboren, vóór het huwelijk geregistreerd (BHIC akte 986); vermoedelijk hun kind.",
-   "noteEN": "Stillborn, registered before the marriage (BHIC record 986); presumably their child."
+   "noteEN": "Stillborn, registered before the marriage (BHIC record 986); presumably their child.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joannes-korn",
@@ -5800,14 +7610,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "tamboer in garnizoen te Nijmegen / drummer in the Nijmegen garrison",
    "father": null,
    "mother": null,
    "spouse": "cornelia-van-brunselaar",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Henricus 1796 en Marcus 1802; huwelijk niet gevonden.",
-   "noteEN": "Father of Henricus 1796 and Marcus 1802; marriage not found."
+   "noteEN": "Father of Henricus 1796 and Marcus 1802; marriage not found.",
+   "occNL": "tamboer in garnizoen te Nijmegen",
+   "occEN": "drummer in the Nijmegen garrison",
+   "occCategory": "military",
+   "occConfidence": "Confirmed",
+   "occSource": "DTB marriage 4 Dec 1785 Nijmegen, Regionaal Archief Nijmegen 510 reg.1182 fol.111 https://www.openarchieven.nl/ran:B85D0C0D-0647-4240-B175-FE2A6386C55A"
   },
   {
    "id": "cornelia-van-brunselaar",
@@ -5823,7 +7638,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Overleed op 98-jarige leeftijd; spelling ook van Brunse/Brunselaer.",
-   "noteEN": "Died aged 98; also spelled van Brunse/Brunselaer."
+   "noteEN": "Died aged 98; also spelled van Brunse/Brunselaer.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "marcus-korn",
@@ -5839,7 +7659,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Broer van Henricus Corn 1796.",
-   "noteEN": "Brother of Henricus Corn 1796."
+   "noteEN": "Brother of Henricus Corn 1796.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johanna-sisoo",
@@ -5855,7 +7680,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Trouwde Marcus Korn 1832 's-Hertogenbosch.",
-   "noteEN": "Married Marcus Korn 1832 's-Hertogenbosch."
+   "noteEN": "Married Marcus Korn 1832 's-Hertogenbosch.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johannes-henricus-corn",
@@ -5864,14 +7694,19 @@ window.FAMILY_DATA = {
    "death": "1945-03-06",
    "birthPlace": "Everdingen",
    "deathPlace": "Maarn",
-   "occ": "bakker; huisknecht",
+   "occ": "bakker; huisknecht / baker; domestic servant",
    "father": "henricus-corn-jong",
    "mother": "francina-maria-valkonet",
    "spouse": "anna-maria-cornelissen",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "RK; m. 25 mei 1900 Nijmegen. Vader-identiteit zie Henricus Corn (jong).",
-   "noteEN": "Catholic; m. 25 May 1900 Nijmegen. Father identity see younger Henricus Corn."
+   "noteEN": "Catholic; m. 25 May 1900 Nijmegen. Father identity see younger Henricus Corn.",
+   "occNL": "bakker; huisknecht",
+   "occEN": "baker; domestic servant",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "anna-maria-cornelissen",
@@ -5880,14 +7715,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Rijswijk",
    "deathPlace": null,
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "johannes-henricus-corn",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vrouw van Johannes Henricus Corn.",
-   "noteEN": "Wife of Johannes Henricus Corn."
+   "noteEN": "Wife of Johannes Henricus Corn.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 25 May 1900 Nijmegen, Gelders Archief 0207 1124.01 akte 129 https://www.openarchieven.nl/gld:467C9AD6-4708-4A8F-8D50-EE1AF9F1C900"
   },
   {
    "id": "hendrikus-korn-1876",
@@ -5903,7 +7743,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Zuigeling; vroedvrouw Eeske van Beem uit Culemborg.",
-   "noteEN": "Infant; midwife Eeske van Beem of Culemborg."
+   "noteEN": "Infant; midwife Eeske van Beem of Culemborg.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Infant b.22 Oct 1876 d.5 Nov 1876 Everdingen; veldwachter in records was witness Jacobus van den Broek."
   },
   {
    "id": "francina-maria-valkonet",
@@ -5912,14 +7757,19 @@ window.FAMILY_DATA = {
    "death": "1904-04-21",
    "birthPlace": "Culemborg",
    "deathPlace": "Culemborg",
-   "occ": "naaister",
+   "occ": "naaister / seamstress",
    "father": "johannes-fredericus-valkonet-1805",
    "mother": "maria-labe",
    "spouse": "henricus-corn-jong",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Cornelia Corn. Geboortedag 21/22 okt onzeker; sterfjaar 1904, niet 1924. Wees op 3-jarige leeftijd.",
-   "noteEN": "Mother of Cornelia Corn. Birth day 21/22 Oct uncertain; died 1904 not 1924. Orphaned aged 3."
+   "noteEN": "Mother of Cornelia Corn. Birth day 21/22 Oct uncertain; died 1904 not 1924. Orphaned aged 3.",
+   "occNL": "naaister",
+   "occEN": "seamstress",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "johannes-fredericus-valkonet-1805",
@@ -5928,14 +7778,19 @@ window.FAMILY_DATA = {
    "death": "1848-05-17",
    "birthPlace": "Culemborg",
    "deathPlace": "Culemborg",
-   "occ": "kleermaker",
+   "occ": "kleermaker / tailor",
    "father": "johannes-albertus-valkonet",
    "mother": "gertrudis-zielhorst",
    "spouse": "maria-labe",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "RK gedoopt; 13 kinderen 1828-1848. Gertrudis was zijn moeder, niet zijn vrouw.",
-   "noteEN": "Catholic baptised; 13 children 1828-1848. Gertrudis was his mother, not his wife."
+   "noteEN": "Catholic baptised; 13 children 1828-1848. Gertrudis was his mother, not his wife.",
+   "occNL": "kleermaker",
+   "occEN": "tailor",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "maria-labe",
@@ -5944,14 +7799,19 @@ window.FAMILY_DATA = {
    "death": "1848-06-30",
    "birthPlace": "Culemborg",
    "deathPlace": "Culemborg",
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": "eustachius-labe",
    "mother": "anna-tonus",
    "spouse": "johannes-fredericus-valkonet-1805",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "M. 9 feb 1828 Culemborg; stierf weken na haar man, kinderen wees.",
-   "noteEN": "M. 9 Feb 1828 Culemborg; died weeks after her husband, children orphaned."
+   "noteEN": "M. 9 Feb 1828 Culemborg; died weeks after her husband, children orphaned.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "Death 30 Jun 1848 Culemborg, Gelders Archief 0207 5840.07 akte 207 https://www.openarchieven.nl/gld:6993CE1E-E248-4741-87A7-9446A87FDE9D"
   },
   {
    "id": "eustachius-labe",
@@ -5967,7 +7827,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Maria L'Abé.",
-   "noteEN": "Father of Maria L'Abé."
+   "noteEN": "Father of Maria L'Abé.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "anna-tonus",
@@ -5976,14 +7841,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "eustachius-labe",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Maria L'Abé.",
-   "noteEN": "Mother of Maria L'Abé."
+   "noteEN": "Mother of Maria L'Abé.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "Daughter Maria's marriage 9 Feb 1828 Culemborg, Gelders Archief 0207 5905.05 akte 7 https://www.openarchieven.nl/gld:E0CD4FAF-323D-4ADB-B469-83B38A9C283C"
   },
   {
    "id": "philippus-jacobus-athanasius-valkonet",
@@ -5992,14 +7862,19 @@ window.FAMILY_DATA = {
    "death": "1917-05-24",
    "birthPlace": "Culemborg",
    "deathPlace": "Amsterdam",
-   "occ": null,
+   "occ": "stoelenmaker / chair maker",
    "father": "johannes-fredericus-valkonet-1805",
    "mother": "maria-labe",
    "spouse": null,
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Broer van Francina Maria.",
-   "noteEN": "Brother of Francina Maria."
+   "noteEN": "Brother of Francina Maria.",
+   "occNL": "stoelenmaker",
+   "occEN": "chair maker",
+   "occCategory": "crafts",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 18 Nov 1867 Culemborg, Gelders Archief 0207 5900.03 akte 47 https://www.openarchieven.nl/gld:2DD6890B-0535-4F09-B10F-5D185BB8B6AF"
   },
   {
    "id": "francina-maria-valkonet-1843",
@@ -6015,7 +7890,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Zuigeling; naam hergebruikt voor zus geboren 1844.",
-   "noteEN": "Infant; name reused for sister born 1844."
+   "noteEN": "Infant; name reused for sister born 1844.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "theodorus-franciscus-valkonet",
@@ -6024,14 +7904,19 @@ window.FAMILY_DATA = {
    "death": "1914-09-12",
    "birthPlace": "Culemborg",
    "deathPlace": "'s-Gravenhage",
-   "occ": null,
+   "occ": "broodbakker / bread baker",
    "father": "johannes-fredericus-valkonet-1805",
    "mother": "maria-labe",
    "spouse": null,
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Jongste bekende kind; beide ouders stierven in zijn geboortejaar.",
-   "noteEN": "Youngest known child; both parents died in his birth year."
+   "noteEN": "Youngest known child; both parents died in his birth year.",
+   "occNL": "broodbakker",
+   "occEN": "bread baker",
+   "occCategory": "crafts",
+   "occConfidence": "Confirmed",
+   "occSource": "Marriage 2 Jan 1878 's-Gravenhage, Haags Gemeentearchief 0335-01 reg.673 akte 2 https://www.openarchieven.nl/hga:1D7DBAAB-9F98-475F-BC59-9B7428B14969"
   },
   {
    "id": "johannes-albertus-valkonet",
@@ -6040,14 +7925,19 @@ window.FAMILY_DATA = {
    "death": "1823-10-03",
    "birthPlace": "Culemborg",
    "deathPlace": "Amsterdam",
-   "occ": "schipper; sjouwer; stoutwerker",
+   "occ": "schipper; sjouwer; stoutwerker / skipper; porter/labourer; stout worker",
    "father": "johannes-fredericus-valkenet-oud",
    "mother": "alida-rodegre",
    "spouse": "gertrudis-zielhorst",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "RK gedoopt Culemborg; vanaf 1815 Amsterdam. M. 1 mei 1804 Culemborg.",
-   "noteEN": "Catholic baptised Culemborg; Amsterdam from 1815. M. 1 May 1804 Culemborg."
+   "noteEN": "Catholic baptised Culemborg; Amsterdam from 1815. M. 1 May 1804 Culemborg.",
+   "occNL": "schipper; sjouwer; stoutwerker",
+   "occEN": "skipper; porter/labourer; stout worker",
+   "occCategory": "maritime",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "gertrudis-zielhorst",
@@ -6063,7 +7953,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gedoopt 3 dec 1782; stierf in het kinderbed van Albertus Franciscus. Ouders volgens samengestelde stamboom.",
-   "noteEN": "Christened 3 Dec 1782; died in childbed of Albertus Franciscus. Parents per compiled tree."
+   "noteEN": "Christened 3 Dec 1782; died in childbed of Albertus Franciscus. Parents per compiled tree.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "jacobus-zielhorst-d1811",
@@ -6072,14 +7967,19 @@ window.FAMILY_DATA = {
    "death": "1811-07-17",
    "birthPlace": null,
    "deathPlace": "Culemborg",
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "johanna-verkerk",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Geertruida volgens stamboomvanbaak (huwelijkse bijlage zoon Johannes).",
-   "noteEN": "Geertruida's father per stamboomvanbaak (marriage supplement of son Johannes)."
+   "noteEN": "Geertruida's father per stamboomvanbaak (marriage supplement of son Johannes).",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Compiled transcription son's marriage 15 Jan 1823 Culemborg (Gelders Archief 207 inv.5906 akte 1) https://www.genealogieonline.nl/en/stamboom-menting/I48118.php ; OpenArchieven index says 'geen beroep vermeld' — verify scan."
   },
   {
    "id": "johanna-verkerk",
@@ -6088,14 +7988,19 @@ window.FAMILY_DATA = {
    "death": "1798-02-10",
    "birthPlace": null,
    "deathPlace": "Culemborg",
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "jacobus-zielhorst-d1811",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Begraven Culemborg 10 feb 1798.",
-   "noteEN": "Buried Culemborg 10 Feb 1798."
+   "noteEN": "Buried Culemborg 10 Feb 1798.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Same 1823 son's marriage transcription/index discrepancy as jacobus-zielhorst-d1811."
   },
   {
    "id": "johanna-wilhelmina-valkonet",
@@ -6111,7 +8016,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Oudste kind, gedoopt 21 aug 1804.",
-   "noteEN": "Eldest child, christened 21 Aug 1804."
+   "noteEN": "Eldest child, christened 21 Aug 1804.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "jacobus-bernardus-valkonet",
@@ -6127,7 +8037,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gedoopt 7 feb 1808.",
-   "noteEN": "Christened 7 Feb 1808."
+   "noteEN": "Christened 7 Feb 1808.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "albertus-fransicus-valkonet",
@@ -6143,7 +8058,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gedoopt 29 mei 1810; moeder stierf in zijn kraambed.",
-   "noteEN": "Christened 29 May 1810; mother died in his childbed."
+   "noteEN": "Christened 29 May 1810; mother died in his childbed.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johannes-fredericus-valkenet-oud",
@@ -6159,7 +8079,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Johannes Albertus; mogelijk hertrouwd met Wilhelmina van Swol (onbewezen).",
-   "noteEN": "Father of Johannes Albertus; possibly remarried Wilhelmina van Swol (unproven)."
+   "noteEN": "Father of Johannes Albertus; possibly remarried Wilhelmina van Swol (unproven).",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "alida-rodegre",
@@ -6175,7 +8100,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Johannes Albertus Valkonet.",
-   "noteEN": "Mother of Johannes Albertus Valkonet."
+   "noteEN": "Mother of Johannes Albertus Valkonet.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "jan-jillis-valkenet",
@@ -6184,14 +8114,19 @@ window.FAMILY_DATA = {
    "death": "1840-12-09",
    "birthPlace": "Culemborg",
    "deathPlace": null,
-   "occ": "beurtschipper Culemborg-Rotterdam",
+   "occ": "beurtschipper Culemborg-Rotterdam / scheduled barge skipper Culemborg-Rotterdam",
    "father": "johannes-fredericus-valkenet-oud",
    "mother": "wilhelmina-van-swol",
    "spouse": null,
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Katholieke vader stemde in met Hervormde opvoeding; kleermakers- en schippersgilde. Verwantschap mogelijk.",
-   "noteEN": "Catholic father consented to Reformed upbringing; tailors' and skippers' guilds. Possible kin."
+   "noteEN": "Catholic father consented to Reformed upbringing; tailors' and skippers' guilds. Possible kin.",
+   "occNL": "beurtschipper Culemborg-Rotterdam",
+   "occEN": "scheduled barge skipper Culemborg-Rotterdam",
+   "occCategory": "maritime",
+   "occConfidence": "Possible",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "wilhelmina-van-swol",
@@ -6207,7 +8142,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Moeder van Jan Jillis; mogelijk tweede vrouw van Johannes Fredericus.",
-   "noteEN": "Mother of Jan Jillis; possibly Johannes Fredericus's second wife."
+   "noteEN": "Mother of Jan Jillis; possibly Johannes Fredericus's second wife.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "jacobus-ter-sielhorst",
@@ -6223,7 +8163,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Van Elteren/Etten; dubbelhuwelijk Werkhoven 2 jun 1704. Mogelijke verwant, niet aanhaken.",
-   "noteEN": "Of Elteren/Etten; double marriage Werkhoven 2 Jun 1704. Possible kin, do not attach."
+   "noteEN": "Of Elteren/Etten; double marriage Werkhoven 2 Jun 1704. Possible kin, do not attach.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "sara-van-werkhoven",
@@ -6239,7 +8184,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Trouwde Jacobus Zielhorst 2 jun 1704 Werkhoven RK.",
-   "noteEN": "Married Jacobus Zielhorst 2 Jun 1704 Werkhoven Catholic."
+   "noteEN": "Married Jacobus Zielhorst 2 Jun 1704 Werkhoven Catholic.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "wilhelmus-zielhorst-van-elteren",
@@ -6255,7 +8205,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Broer van Jacobus; trouwde Joanna van Werkhoven (weduwe) 2 jun 1704.",
-   "noteEN": "Brother of Jacobus; married Joanna van Werkhoven (widow) 2 Jun 1704."
+   "noteEN": "Brother of Jacobus; married Joanna van Werkhoven (widow) 2 Jun 1704.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joanna-van-werkhoven",
@@ -6271,7 +8226,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Zus van Sara; weduwe bij huwelijk 1704.",
-   "noteEN": "Sara's sister; widow at 1704 marriage."
+   "noteEN": "Sara's sister; widow at 1704 marriage.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "willem-zielhorst-1716",
@@ -6287,7 +8247,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gedoopt Culemborg; of Joanna Pellen = Joanna van Werkhoven is onopgelost.",
-   "noteEN": "Baptised Culemborg; whether Joanna Pellen = Joanna van Werkhoven unresolved."
+   "noteEN": "Baptised Culemborg; whether Joanna Pellen = Joanna van Werkhoven unresolved.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joanna-pellen",
@@ -6303,7 +8268,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Willem 1716 volgens stamboomforum/arstramrood.",
-   "noteEN": "Mother of Willem 1716 per stamboomforum/arstramrood."
+   "noteEN": "Mother of Willem 1716 per stamboomforum/arstramrood.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johannes-jacobus-heijster",
@@ -6312,14 +8282,19 @@ window.FAMILY_DATA = {
    "death": "1930-08-30",
    "birthPlace": "Tiel",
    "deathPlace": "Tiel",
-   "occ": "meubelmaker",
+   "occ": "meubelmaker / furniture maker",
    "father": "martinus-heijster",
    "mother": "helena-bek",
    "spouse": "regina-ruijs",
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Vader van Bep en Sis; doopgetuigen Joannes Bek en Wilhelmina van Ham.",
-   "noteEN": "Father of Bep and Sis; baptism witnesses Joannes Bek and Wilhelmina van Ham."
+   "noteEN": "Father of Bep and Sis; baptism witnesses Joannes Bek and Wilhelmina van Ham.",
+   "occNL": "meubelmaker",
+   "occEN": "furniture maker",
+   "occCategory": "crafts",
+   "occConfidence": "Family-stated",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "regina-ruijs",
@@ -6335,7 +8310,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Moeder van vier dochters; naam Regina keert terug bij Reggie.",
-   "noteEN": "Mother of four daughters; Regina recurs in Reggie's name."
+   "noteEN": "Mother of four daughters; Regina recurs in Reggie's name.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "regina-maria-heijster",
@@ -6344,14 +8324,19 @@ window.FAMILY_DATA = {
    "death": "1967-02-02",
    "birthPlace": "Tiel",
    "deathPlace": "Culemborg",
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": "johannes-jacobus-heijster",
    "mother": "regina-ruijs",
    "spouse": "hermanus-hendrikus-van-everdingen",
    "branch": "jansen",
    "confidence": "Confirmed",
    "noteNL": "Oudste zus van Bep; m. 15 apr 1931 Tiel. BS-index bevestigd.",
-   "noteEN": "Bep's eldest sister; m. 15 Apr 1931 Tiel. Civil index confirmed."
+   "noteEN": "Bep's eldest sister; m. 15 Apr 1931 Tiel. Civil index confirmed.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "BS Huwelijk Tiel 15 Apr 1931 akte 19, bride beroep zonder beroep — https://www.genealogieonline.nl/stamboom-van-everdingen-en-wegman/I1196090081.php"
   },
   {
    "id": "hermanus-hendrikus-van-everdingen",
@@ -6360,14 +8345,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": "Culemborg",
    "deathPlace": null,
-   "occ": "bakker (Tiel)",
+   "occ": "bakker (Tiel) / baker (Tiel)",
    "father": "cornelis-johannes-van-everdingen",
    "mother": "gerarda-johanna-miltenburg",
    "spouse": "regina-maria-heijster",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Man van Regina Maria Heijster.",
-   "noteEN": "Husband of Regina Maria Heijster."
+   "noteEN": "Husband of Regina Maria Heijster.",
+   "occNL": "bakker (Tiel)",
+   "occEN": "baker (Tiel)",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "cornelis-johannes-van-everdingen",
@@ -6376,14 +8366,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "broodbakker; brood- en banketbakker (Zandstraat 21, Culemborg); zonder beroep bij overlijden 1952 / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "gerarda-johanna-miltenburg",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Harry van Everdingen.",
-   "noteEN": "Father of Harry van Everdingen."
+   "noteEN": "Father of Harry van Everdingen.",
+   "occNL": "broodbakker; brood- en banketbakker (Zandstraat 21, Culemborg); zonder beroep bij overlijden 1952",
+   "occEN": "no occupation recorded",
+   "occCategory": "crafts",
+   "occConfidence": "Confirmed",
+   "occSource": "BS Huwelijk Culemborg 30 May 1900 broodbakker; 1927 bakery permit Zandstraat 21; BS Overlijden Culemborg 22 Jan 1952 zonder beroep — https://www.genealogieonline.nl/stamboom-van-everdingen-en-wegman/I1196070323.php"
   },
   {
    "id": "gerarda-johanna-miltenburg",
@@ -6392,14 +8387,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "zonder beroep / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "cornelis-johannes-van-everdingen",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Harry van Everdingen.",
-   "noteEN": "Mother of Harry van Everdingen."
+   "noteEN": "Mother of Harry van Everdingen.",
+   "occNL": "zonder beroep",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Confirmed",
+   "occSource": "BS Huwelijk Culemborg 30 May 1900 and BS Overlijden Culemborg 16 May 1951, both zonder beroep — https://www.genealogieonline.nl/stamboom-van-everdingen-en-wegman/I1196090071.php"
   },
   {
    "id": "geertruida-johanna-heijster",
@@ -6408,14 +8408,19 @@ window.FAMILY_DATA = {
    "death": "1992-12-10",
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "lerares",
+   "occ": "lerares / teacher",
    "father": "johannes-jacobus-heijster",
    "mother": "regina-ruijs",
    "spouse": null,
    "branch": "jansen",
    "confidence": "Confirmed",
    "noteNL": "Zus van Bep; woonde 1936 met Sis in Utrecht; begraven Driebergen-Rijsenburg Sint Petrus' Banden VI-091.",
-   "noteEN": "Bep's sister; lived with Sis in Utrecht 1936; buried Driebergen-Rijsenburg Sint Petrus' Banden VI-091."
+   "noteEN": "Bep's sister; lived with Sis in Utrecht 1936; buried Driebergen-Rijsenburg Sint Petrus' Banden VI-091.",
+   "occNL": "lerares",
+   "occEN": "teacher",
+   "occCategory": "education",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "francisca-catharina-heyster",
@@ -6424,14 +8429,19 @@ window.FAMILY_DATA = {
    "death": "1982",
    "birthPlace": "Tiel",
    "deathPlace": null,
-   "occ": "katholiek psychologe/pedagoge; Margriet-columniste",
+   "occ": "katholiek psychologe/pedagoge; Margriet-columniste / Catholic psychologist/pedagogue; Margriet columnist",
    "father": "johannes-jacobus-heijster",
    "mother": "regina-ruijs",
    "spouse": null,
    "branch": "jansen",
    "confidence": "Confirmed",
    "noteNL": "Tante van Reggie (niet haar moeder). Utrecht master 1935, promotie 1942; Anne Frank las haar; Otto Frank ontmoet 12 sep 1947. Ongehuwd/kinderloos volgens Margriet.",
-   "noteEN": "Reggie's aunt (not her mother). Utrecht master's 1935, doctorate 1942; read by Anne Frank; met Otto Frank 12 Sep 1947. Unmarried/childless per Margriet."
+   "noteEN": "Reggie's aunt (not her mother). Utrecht master's 1935, doctorate 1942; read by Anne Frank; met Otto Frank 12 Sep 1947. Unmarried/childless per Margriet.",
+   "occNL": "katholiek psychologe/pedagoge; Margriet-columniste",
+   "occEN": "Catholic psychologist/pedagogue; Margriet columnist",
+   "occCategory": "science",
+   "occConfidence": "Confirmed",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "martinus-heijster",
@@ -6447,7 +8457,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Vader van Johannes Jacobus; peter 1868 voor neef Willem.",
-   "noteEN": "Father of Johannes Jacobus; godfather 1868 to nephew Willem."
+   "noteEN": "Father of Johannes Jacobus; godfather 1868 to nephew Willem.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "helena-bek",
@@ -6463,7 +8478,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Gedoopt 27 dec 1837, peters Bartelomeus en Maria van Ham. Geen geïndexeerde akte gevonden.",
-   "noteEN": "Baptised 27 Dec 1837, godparents Bartelomeus and Maria van Ham. No indexed record found."
+   "noteEN": "Baptised 27 Dec 1837, godparents Bartelomeus and Maria van Ham. No indexed record found.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johannes-gerardus-heijster-1861",
@@ -6472,14 +8492,19 @@ window.FAMILY_DATA = {
    "death": "1932",
    "birthPlace": null,
    "deathPlace": null,
-   "occ": "kleermaker",
+   "occ": "kleermaker / tailor",
    "father": "martinus-heijster",
    "mother": "helena-bek",
    "spouse": "maria-gerdina-schoots",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Broer van Johannes Jacobus; m. 1894 Maria Gerdina Schoots.",
-   "noteEN": "Brother of Johannes Jacobus; m. 1894 Maria Gerdina Schoots."
+   "noteEN": "Brother of Johannes Jacobus; m. 1894 Maria Gerdina Schoots.",
+   "occNL": "kleermaker",
+   "occEN": "tailor",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "maria-gerdina-schoots",
@@ -6495,7 +8520,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vrouw van Johannes Gerardus Heijster 1861.",
-   "noteEN": "Wife of Johannes Gerardus Heijster 1861."
+   "noteEN": "Wife of Johannes Gerardus Heijster 1861.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "dirkje-maria-heijster",
@@ -6511,7 +8541,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Zuigeling.",
-   "noteEN": "Infant."
+   "noteEN": "Infant.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Infant, died 4 Sep 1901; no occupation possible — https://www.genealogieonline.nl/en/stamboom-loosschilder/I952.php"
   },
   {
    "id": "martinus-josephus-heijster-1866",
@@ -6527,7 +8562,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Mogelijke zoon van Martinus × Helena (past tussen 1861 en 1868); ouderschap onbewezen, akte nodig.",
-   "noteEN": "Possible son of Martinus × Helena (fits between 1861 and 1868); parentage unproven, record needed."
+   "noteEN": "Possible son of Martinus × Helena (fits between 1861 and 1868); parentage unproven, record needed.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "hendrika-van-frankfort",
@@ -6543,7 +8583,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vrouw van Martinus Josephus 1866, m. c.1888.",
-   "noteEN": "Wife of Martinus Josephus 1866, m. c.1888."
+   "noteEN": "Wife of Martinus Josephus 1866, m. c.1888.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johanna-heijster-1889",
@@ -6559,7 +8604,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "M. 23 mei 1914 Tiel.",
-   "noteEN": "M. 23 May 1914 Tiel."
+   "noteEN": "M. 23 May 1914 Tiel.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "martinus-josephus-heijster-1890",
@@ -6575,7 +8625,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gezinskaart Tiel 1917-1939.",
-   "noteEN": "Tiel household card 1917-1939."
+   "noteEN": "Tiel household card 1917-1939.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "janna-berta-heijster",
@@ -6591,7 +8646,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gezinskaart Tiel.",
-   "noteEN": "Tiel household card."
+   "noteEN": "Tiel household card.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "leonardus-johannes-heijster",
@@ -6607,7 +8667,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "M. 1934 Elisabeth Geertruida Kant; drie kinderen bekend.",
-   "noteEN": "M. 1934 Elisabeth Geertruida Kant; three children known."
+   "noteEN": "M. 1934 Elisabeth Geertruida Kant; three children known.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "petrus-johan-heijster",
@@ -6623,7 +8688,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Gezinskaart Tiel.",
-   "noteEN": "Tiel household card."
+   "noteEN": "Tiel household card.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johannes-gerardus-heijster-1799",
@@ -6632,14 +8702,19 @@ window.FAMILY_DATA = {
    "death": "1867-03-19",
    "birthPlace": null,
    "deathPlace": "Tiel",
-   "occ": "kleermaker",
+   "occ": "kleermaker / tailor",
    "father": "johannes-victor-heijster-oud",
    "mother": "jansje-van-leerdam",
    "spouse": "elisabeth-peeters",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Geboortejaar conflict: 13 nov 1799 (stamboom) vs 13 jan 1797 (bevolking Tiel). BS akte 47.",
-   "noteEN": "Birth conflict: 13 Nov 1799 (tree) vs 13 Jan 1797 (Tiel population register). Record 47."
+   "noteEN": "Birth conflict: 13 Nov 1799 (tree) vs 13 Jan 1797 (Tiel population register). Record 47.",
+   "occNL": "kleermaker",
+   "occEN": "tailor",
+   "occCategory": "crafts",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "elisabeth-peeters",
@@ -6655,7 +8730,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Bevolking zegt geb. 6 jun 1802; akte 114.",
-   "noteEN": "Population register says b. 6 Jun 1802; record 114."
+   "noteEN": "Population register says b. 6 Jun 1802; record 114.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "jantje-sina-heijster",
@@ -6671,7 +8751,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Zus van Martinus.",
-   "noteEN": "Sister of Martinus."
+   "noteEN": "Sister of Martinus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "hendrina-catharina-heijster",
@@ -6687,7 +8772,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Zus van Martinus.",
-   "noteEN": "Sister of Martinus."
+   "noteEN": "Sister of Martinus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johannes-victor-heijster-1829",
@@ -6703,7 +8793,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "RK begraafboek Tiel: 10 jaar, 4e klasse, Zandwijk.",
-   "noteEN": "Catholic burial register Tiel: aged 10, 4th class, Zandwijk."
+   "noteEN": "Catholic burial register Tiel: aged 10, 4th class, Zandwijk.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Child aged 10, died 15 Mar 1840; BS Overlijden Tiel 16 Mar 1840 akte 30 — https://www.genealogieonline.nl/genealogie-velders/I7639.php"
   },
   {
    "id": "elizabeth-heijster-1838",
@@ -6719,7 +8814,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van buitenechtelijke Willem 1868.",
-   "noteEN": "Mother of illegitimate Willem 1868."
+   "noteEN": "Mother of illegitimate Willem 1868.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "willem-heijster-1868",
@@ -6728,14 +8828,19 @@ window.FAMILY_DATA = {
    "death": "1917-01-05",
    "birthPlace": "Tiel",
    "deathPlace": "'s-Gravenhage",
-   "occ": "barbier",
+   "occ": "barbier / barber",
    "father": null,
    "mother": "elizabeth-heijster-1838",
    "spouse": "hendrika-peperkamp",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "RK St. Dominicus gedoopt 9 mei 1868, peters Martinus Heijster en Helena Bek. M. 24 mrt 1892 Valburg.",
-   "noteEN": "Catholic St Dominicus baptised 9 May 1868, godparents Martinus Heijster and Helena Bek. M. 24 Mar 1892 Valburg."
+   "noteEN": "Catholic St Dominicus baptised 9 May 1868, godparents Martinus Heijster and Helena Bek. M. 24 Mar 1892 Valburg.",
+   "occNL": "barbier",
+   "occEN": "barber",
+   "occCategory": "services",
+   "occConfidence": "Probable",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "hendrika-peperkamp",
@@ -6744,14 +8849,19 @@ window.FAMILY_DATA = {
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
-   "occ": null,
+   "occ": "dienstbode; zonder beroep (1892 e.v.) / no occupation recorded",
    "father": null,
    "mother": null,
    "spouse": "willem-heijster-1868",
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vrouw van Willem Heijster 1868.",
-   "noteEN": "Wife of Willem Heijster 1868."
+   "noteEN": "Wife of Willem Heijster 1868.",
+   "occNL": "dienstbode; zonder beroep (1892 e.v.)",
+   "occEN": "no occupation recorded",
+   "occCategory": "domestic",
+   "occConfidence": "Probable",
+   "occSource": "Dienstbode compiled unsourced https://www.genealogieonline.nl/stamboom-boris-bas/I22268.php ; zonder beroep BS Huwelijk Valburg 24 Mar 1892 akte 2 (Gelders Archief 0207 inv.2955.02) via WieWasWie https://www.wiewaswie.nl/nl/persoon/ark:37283/bbb8c1nx"
   },
   {
    "id": "johannes-victor-heijster-oud",
@@ -6767,7 +8877,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Woonde 1832 bij zoon Johannes Gerardus in Tiel.",
-   "noteEN": "Lived with son Johannes Gerardus in Tiel 1832."
+   "noteEN": "Lived with son Johannes Gerardus in Tiel 1832.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "jansje-van-leerdam",
@@ -6783,7 +8898,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Johannes Gerardus 1799.",
-   "noteEN": "Mother of Johannes Gerardus 1799."
+   "noteEN": "Mother of Johannes Gerardus 1799.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "wilhelmus-hijster-kloten",
@@ -6799,7 +8919,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Tiel RK cluster, zelfde parochie/jaren als Martinus × Helena; verwantschap mogelijk, niet samenvoegen.",
-   "noteEN": "Tiel Catholic cluster, same parish/years as Martinus × Helena; possible kin, do not merge."
+   "noteEN": "Tiel Catholic cluster, same parish/years as Martinus × Helena; possible kin, do not merge.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "geertruida-van-varik",
@@ -6815,7 +8940,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Moeder van Maria Sophia 1867 en Arnoldus 1869.",
-   "noteEN": "Mother of Maria Sophia 1867 and Arnoldus 1869."
+   "noteEN": "Mother of Maria Sophia 1867 and Arnoldus 1869.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "maria-sophia-hijster",
@@ -6831,7 +8961,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Gedoopt Tiel RK, peters Andreas Hijster alias Kloten en Maria de Leest.",
-   "noteEN": "Baptised Tiel Catholic, godparents Andreas Hijster alias Kloten and Maria de Leest."
+   "noteEN": "Baptised Tiel Catholic, godparents Andreas Hijster alias Kloten and Maria de Leest.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joannes-bek",
@@ -6847,7 +8982,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Vader van Helena; peter 1868 voor kleinzoon Johannes Jacobus.",
-   "noteEN": "Father of Helena; godfather 1868 to grandson Johannes Jacobus."
+   "noteEN": "Father of Helena; godfather 1868 to grandson Johannes Jacobus.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "wilhelmina-van-ham",
@@ -6863,7 +9003,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Moeder van Helena; meter 1868. Haar ouders onbewezen; Bartholomeus/Maria/Dirk/Joanna van Ham zijn kandidaat-broers/zussen.",
-   "noteEN": "Mother of Helena; godmother 1868. Her parents unproven; Bartholomeus/Maria/Dirk/Joanna van Ham are candidate siblings."
+   "noteEN": "Mother of Helena; godmother 1868. Her parents unproven; Bartholomeus/Maria/Dirk/Joanna van Ham are candidate siblings.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joanna-wilhelmina-bek",
@@ -6879,7 +9024,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Peters Carolus Bek en Petronella de Leeuw.",
-   "noteEN": "Godparents Carolus Bek and Petronella de Leeuw."
+   "noteEN": "Godparents Carolus Bek and Petronella de Leeuw.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joannes-henricus-bek",
@@ -6895,7 +9045,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Peters Petrus Heules en Maria van Ham.",
-   "noteEN": "Godparents Petrus Heules and Maria van Ham."
+   "noteEN": "Godparents Petrus Heules and Maria van Ham.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joanna-bartholomena-bek",
@@ -6911,7 +9066,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Peters Bartholomeus en Maria van Ham.",
-   "noteEN": "Godparents Bartholomeus and Maria van Ham."
+   "noteEN": "Godparents Bartholomeus and Maria van Ham.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "gijsbertus-bek",
@@ -6927,7 +9087,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Peters Petrus Gildmans en Theodora Bek.",
-   "noteEN": "Godparents Petrus Gildmans and Theodora Bek."
+   "noteEN": "Godparents Petrus Gildmans and Theodora Bek.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joannes-bek-jong",
@@ -6943,7 +9108,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Vader van Thomas Bek 1868; mogelijk broer van Helena, niet samenvoegen met vader.",
-   "noteEN": "Father of Thomas Bek 1868; possibly Helena's brother, do not merge with father."
+   "noteEN": "Father of Thomas Bek 1868; possibly Helena's brother, do not merge with father.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joanna-petronella-van-den-heuvel",
@@ -6959,7 +9129,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Moeder van Thomas Bek.",
-   "noteEN": "Mother of Thomas Bek."
+   "noteEN": "Mother of Thomas Bek.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "thomas-bek",
@@ -6975,7 +9150,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Gedoopt zelfde dag als Johannes Jacobus Heijster.",
-   "noteEN": "Baptised same day as Johannes Jacobus Heijster."
+   "noteEN": "Baptised same day as Johannes Jacobus Heijster.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "bartholomeus-van-ham",
@@ -6991,7 +9171,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "M. Tiel 23 mei 1829, getuigen Dirk van Ham en Dirk Pansier. Peter voor Helena Bek.",
-   "noteEN": "M. Tiel 23 May 1829, witnesses Dirk van Ham and Dirk Pansier. Godfather to Helena Bek."
+   "noteEN": "M. Tiel 23 May 1829, witnesses Dirk van Ham and Dirk Pansier. Godfather to Helena Bek.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "joanna-spijker",
@@ -7007,7 +9192,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vrouw van Bartholomeus van Ham.",
-   "noteEN": "Wife of Bartholomeus van Ham."
+   "noteEN": "Wife of Bartholomeus van Ham.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "helena-van-ham",
@@ -7023,7 +9213,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Peters Joannes Bek en Wilhelmina van Ham (wederkerig peterschap).",
-   "noteEN": "Godparents Joannes Bek and Wilhelmina van Ham (reciprocal sponsoring)."
+   "noteEN": "Godparents Joannes Bek and Wilhelmina van Ham (reciprocal sponsoring).",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "maria-van-ham",
@@ -7039,7 +9234,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Meter voor Helena Bek 1837 en Cristina Geurts 1832; kandidaat-zus van Wilhelmina.",
-   "noteEN": "Godmother to Helena Bek 1837 and Cristina Geurts 1832; candidate sister of Wilhelmina."
+   "noteEN": "Godmother to Helena Bek 1837 and Cristina Geurts 1832; candidate sister of Wilhelmina.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "francis-ruijs",
@@ -7055,7 +9255,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Vader van Regina Ruijs; niet aanhaken aan Heesch Ruijs-cluster zonder akte.",
-   "noteEN": "Father of Regina Ruijs; do not attach to Heesch Ruijs cluster without record."
+   "noteEN": "Father of Regina Ruijs; do not attach to Heesch Ruijs cluster without record.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "petronella-hermans",
@@ -7071,7 +9276,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Geboren 3,5 maand na huwelijk ouders; moeder stierf 1843.",
-   "noteEN": "Born 3.5 months after parents' marriage; mother died 1843."
+   "noteEN": "Born 3.5 months after parents' marriage; mother died 1843.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "roelof-ruijs",
@@ -7087,7 +9297,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Alleen familie-opgave.",
-   "noteEN": "Family-stated only."
+   "noteEN": "Family-stated only.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johanna-de-laat",
@@ -7103,7 +9318,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Family-stated",
    "noteNL": "Alleen familie-opgave.",
-   "noteEN": "Family-stated only."
+   "noteEN": "Family-stated only.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "willem-hermans",
@@ -7119,7 +9339,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "M. 1 aug 1842 Escharen; verkocht 1842 met Gerardus/Petronella/Sibilla Hermans huis De Wever-context.",
-   "noteEN": "M. 1 Aug 1842 Escharen; sold house 1842 with Gerardus/Petronella/Sibilla Hermans, De Wever context."
+   "noteEN": "M. 1 Aug 1842 Escharen; sold house 1842 with Gerardus/Petronella/Sibilla Hermans, De Wever context.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "anne-maria-van-der-linden",
@@ -7135,7 +9360,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Stierf maanden na geboorte van Petronella.",
-   "noteEN": "Died months after Petronella's birth."
+   "noteEN": "Died months after Petronella's birth.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "nicolaas-van-der-linden",
@@ -7151,7 +9381,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Vader van Anne Maria; kinderen o.a. Hendrikus, Arnoldus, Johannes, Cornelis, Gerardus, Hermina.",
-   "noteEN": "Father of Anne Maria; children incl. Hendrikus, Arnoldus, Johannes, Cornelis, Gerardus, Hermina."
+   "noteEN": "Father of Anne Maria; children incl. Hendrikus, Arnoldus, Johannes, Cornelis, Gerardus, Hermina.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "johanna-cornelissen",
@@ -7167,7 +9402,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Probable",
    "noteNL": "Moeder van Anne Maria van der Linden.",
-   "noteEN": "Mother of Anne Maria van der Linden."
+   "noteEN": "Mother of Anne Maria van der Linden.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   },
   {
    "id": "baltus-ruijs",
@@ -7176,14 +9416,19 @@ window.FAMILY_DATA = {
    "death": "1822",
    "birthPlace": "Heesch",
    "deathPlace": "Heesch",
-   "occ": "boer (cluster)",
+   "occ": "boer (cluster) / farmer (cluster attribution)",
    "father": null,
    "mother": null,
    "spouse": "honoria-ruijs",
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Heesch Ruijs-cluster; Francis Ruijs niet aanhaken.",
-   "noteEN": "Heesch Ruijs cluster; do not attach Francis Ruijs."
+   "noteEN": "Heesch Ruijs cluster; do not attach Francis Ruijs.",
+   "occNL": "boer (cluster)",
+   "occEN": "farmer (cluster attribution)",
+   "occCategory": "agriculture",
+   "occConfidence": "Possible",
+   "occSource": "Existing occ in main-current/data-jansen.json, from research-jansen/research-deep-jansen/research-heyster/research-reggie-designs files; not re-verified against original scan this round."
   },
   {
    "id": "honoria-ruijs",
@@ -7199,7 +9444,12 @@ window.FAMILY_DATA = {
    "branch": "jansen",
    "confidence": "Possible",
    "noteNL": "Huwelijk met dispensatie in Heesch-cluster.",
-   "noteEN": "Marriage with dispensation in Heesch cluster."
+   "noteEN": "Marriage with dispensation in Heesch cluster.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "Searched github-research/*.md, research-jansen.md, research-heyster.md, research-deep-jansen.md, research-siblings*.md, research-reggie*.md and web civil/population/patent indexes (OpenArchieven/WieWasWie/GenealogieOnline/Tiel RK books) 25 Dec 2026: no beroep found in indexed sources. Next: civil marriage/death akte scans, Tiel gezinskaart RAR 0605 inv.184 beroep column, RAR patentregisters 1806-1894 (transcription begun winter 2025)."
   }
  ],
  "chapters": [
@@ -7259,84 +9509,110 @@ window.FAMILY_DATA = {
    "nl": "Koos overleed 30 januari 2012, Pia's 51e verjaardag. Neef Harry Janus stierf ook op zijn verjaardag, in Vernon BC.",
    "person": "pia-de-jong",
    "titleEN": "He died on her birthday",
-   "titleNL": "Hij stierf op haar verjaardag"
+   "titleNL": "Hij stierf op haar verjaardag",
+   "branches": [],
+   "people": [
+    "pia-de-jong"
+   ]
   },
   {
    "confidence": "Probable",
    "en": "Josina and Anna Catharina Florijn married Petrus and Gregorius Fruijtier, Ossenisse 1791/1795.",
    "nl": "Josina en Anna Catharina Florijn trouwden Petrus en Gregorius Fruijtier, Ossenisse 1791/1795.",
    "titleEN": "Two sisters, two brothers",
-   "titleNL": "Twee zussen, twee broers"
+   "titleNL": "Twee zussen, twee broers",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Probable",
    "en": "Teun at Trio/Imprimatur Culemborg, Martinus Heruer in Leiden, Martin Boermeester to Newton MA.",
    "nl": "Teun bij Trio/Imprimatur Culemborg, Martinus Heruer in Leiden, Martin Boermeester naar Newton MA.",
    "titleEN": "Cigars on three branches",
-   "titleNL": "Sigaren op drie takken"
+   "titleNL": "Sigaren op drie takken",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Probable",
    "en": "Jansen, Valkonet, Heijster, Adri the Zouave — all tailors; Francina a seamstress.",
    "nl": "Jansen, Valkonet, Heijster, Adri de Zoeaaf — allemaal kleermakers; Francina naaister.",
    "titleEN": "Tailors everywhere",
-   "titleNL": "Kleermakers overal"
+   "titleNL": "Kleermakers overal",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Possible",
    "en": "Dijkgraaf surname, Koos at Rijkswaterstaat and De Jong & Sons, skiffs Koos and Trees. A theme, not evidence.",
    "nl": "Naam Dijkgraaf, Koos bij Rijkswaterstaat en De Jong & Sons, skiffs Koos en Trees. Thema, geen bewijs.",
    "titleEN": "Water in the blood",
-   "titleNL": "Water in het bloed"
+   "titleNL": "Water in het bloed",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Probable",
    "en": "Bernardus Florijn and father-in-law Teunis Rusting both Hollandsche Spoor.",
    "nl": "Bernardus Florijn en schoonvader Teunis Rusting beiden Hollandsche Spoor.",
    "titleEN": "The railway family",
-   "titleNL": "De spoorwegfamilie"
+   "titleNL": "De spoorwegfamilie",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Confirmed",
    "en": "Sis (Margriet), Reggie (graphic designer at Scheffer), Helena Pike (principal), Sister Rita (Suriname), Afra and Geertruida (teachers).",
    "nl": "Sis (Margriet), Reggie (grafisch ontwerper Scheffer), Helena Pike (directrice), Zuster Rita (Suriname), Afra en Geertruida (onderwijzeressen).",
    "titleEN": "Women who worked",
-   "titleNL": "Vrouwen die werkten"
+   "titleNL": "Vrouwen die werkten",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Probable",
    "en": "Noordholland via Theo 1964 / Koos 1989; Dijkgraaf itself via mother Aryaentge c.1594. Twice through women, 370 years apart.",
    "nl": "Noordholland via Theo 1964 / Koos 1989; Dijkgraaf zelf via moeder Aryaentge c.1594. Twee keer via vrouwen, 370 jaar apart.",
    "titleEN": "A surname rescued twice",
-   "titleNL": "Een naam, twee keer gered"
+   "titleNL": "Een naam, twee keer gered",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Probable",
    "en": "Cornelia Jacoba Winnipeg 1919 to Saskatchewan; brother Cornelis Johannes Canada 1923, destination unknown.",
    "nl": "Cornelia Jacoba Winnipeg 1919 naar Saskatchewan; broer Cornelis Johannes Canada 1923, bestemming onbekend.",
    "titleEN": "Canada twice",
-   "titleNL": "Canada twee keer"
+   "titleNL": "Canada twee keer",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Probable",
    "en": "Most ancestors barely moved; Ko Dijkgraaf ended in Iquitos, Peru.",
    "nl": "De meeste voorouders verhuisden nauwelijks; Ko Dijkgraaf eindigde in Iquitos, Peru.",
    "titleEN": "11 km median, 9,480 km to Iquitos",
-   "titleNL": "11 km mediaan, 9.480 km naar Iquitos"
+   "titleNL": "11 km mediaan, 9.480 km naar Iquitos",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Confirmed",
    "en": "Guilds abolished 1798; artisan ancestors appear in patent registers 1805–1893.",
    "nl": "Gilden afgeschaft 1798; ambachtsvoorouders staan in patentregisters 1805–1893.",
    "titleEN": "Not the guild, but the patent",
-   "titleNL": "Niet het gilde, maar het patent"
+   "titleNL": "Niet het gilde, maar het patent",
+   "branches": [],
+   "people": []
   },
   {
    "confidence": "Confirmed",
    "en": "Augusta Herreur's father is NN in her 1887 marriage act; mother Allegonda. Her Amsterdam 1864 birth act is the key.",
    "nl": "Augusta Herreurs vader is NN in haar huwelijksakte 1887; moeder Allegonda. Haar Amsterdamse geboorteakte 1864 is de sleutel.",
    "titleEN": "The blank father",
-   "titleNL": "De lege vader"
+   "titleNL": "De lege vader",
+   "branches": [],
+   "people": []
   }
  ],
  "events": [
@@ -7550,6 +9826,379 @@ window.FAMILY_DATA = {
    "nl": "Precies twee Noordhollands: Adri (1849) en Cornelis (1840), beiden Uithoorn. Dossiers opvraagbaar.",
    "titleEN": "Zouavenmuseum register",
    "titleNL": "Zoeavenmuseum-register"
+  }
+ ],
+ "stories": [
+  {
+   "titleNL": "Hij stierf op haar verjaardag",
+   "titleEN": "He died on her birthday",
+   "nl": "Koos overleed op 30 januari 2012, Pia's 51e verjaardag. Neef Harry Janus stierf ook op zijn verjaardag, in Vernon, British Columbia.",
+   "en": "Koos died on 30 January 2012, Pia's 51st birthday. Cousin Harry Janus also died on his birthday, in Vernon, British Columbia.",
+   "confidence": "Confirmed",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "koos-noordholland-de-jong",
+    "pia-de-jong",
+    "harry-janus"
+   ],
+   "person": "koos-noordholland-de-jong"
+  },
+  {
+   "titleNL": "Dubbele allianties",
+   "titleEN": "Double alliances",
+   "nl": "Josina en Anna Catharina Florijn trouwden in Ossenisse met de broers Petrus en Gregorius Fruijtier (1791/1795). Dubbele allianties komen vaker voor: Zielhorst × Werkhoven in 1704, Dijkgraaf × Kruijne in 1866/67.",
+   "en": "Josina and Anna Catharina Florijn married brothers Petrus and Gregorius Fruijtier at Ossenisse (1791/1795). Double alliances recur: Zielhorst × Werkhoven in 1704, Dijkgraaf × Kruijne in 1866/67.",
+   "confidence": "Probable",
+   "branches": [
+    "florijn",
+    "jansen",
+    "dijkgraaf"
+   ],
+   "people": [],
+   "person": null
+  },
+  {
+   "titleNL": "Sigaren op drie takken",
+   "titleEN": "Cigars on three branches",
+   "nl": "Teun Dijkgraaf maakte sigaren bij Trio in Culemborg; Martinus Heruer was sigarenmaker in Leiden; Martin Boermeester nam het vak mee naar Newton, Massachusetts. Drie takken, geen bekende verbinding.",
+   "en": "Teun Dijkgraaf made cigars at Trio in Culemborg; Martinus Heruer was a Leiden cigar maker; Martin Boermeester took the trade to Newton, Massachusetts. Three branches, no known link.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf",
+    "dejong"
+   ],
+   "people": [
+    "teunis-teun-dijkgraaf-1889"
+   ],
+   "person": "teunis-teun-dijkgraaf-1889"
+  },
+  {
+   "titleNL": "Kleermakers overal",
+   "titleEN": "Tailors everywhere",
+   "nl": "Jansen, Valkonet, Heijster, Adri de zoeaaf en Moerman waren kleermakers; Francina was naaister en Adriana coupeuse. De naald loopt door Culemborg, Tiel en Uithoorn.",
+   "en": "Jansen, Valkonet, Heijster, Adri the Zouave and Moerman were tailors; Francina was a seamstress and Adriana a dressmaker. The needle runs through Culemborg, Tiel and Uithoorn.",
+   "confidence": "Probable",
+   "branches": [
+    "jansen",
+    "dejong"
+   ],
+   "people": [
+    "adri-noordholland"
+   ],
+   "person": "adri-noordholland"
+  },
+  {
+   "titleNL": "Water in het bloed",
+   "titleEN": "Water in the blood",
+   "nl": "De achternaam Dijkgraaf, Koos bij Rijkswaterstaat en later De Jong & Sons in waterbeheer, roeiskiffs Koos en Trees op de Maas. Een thema, geen bewezen erfelijkheid — gelabeld als interpretatie.",
+   "en": "The Dijkgraaf surname, Koos at Rijkswaterstaat and later De Jong & Sons in water management, rowing skiffs Koos and Trees on the Maas. A theme, not proven inheritance — labelled as interpretation.",
+   "confidence": "Possible",
+   "branches": [
+    "dijkgraaf",
+    "dejong"
+   ],
+   "people": [
+    "koos-noordholland-de-jong",
+    "trees-florijn"
+   ],
+   "person": "koos-noordholland-de-jong"
+  },
+  {
+   "titleNL": "De spoorwegfamilie",
+   "titleEN": "The railway family",
+   "nl": "Bernardus Florijn en zijn schoonvader Teunis Rusting werkten allebei bij de Hollandsche Spoor. Petrus' verhuizing naar Hoorn valt samen met de opening van de lijn Zaandam–Hoorn in 1884.",
+   "en": "Bernardus Florijn and his father-in-law Teunis Rusting both worked for the Hollandsche Spoor railway. Petrus's move to Hoorn coincides with the Zaandam–Hoorn line opening in 1884.",
+   "confidence": "Probable",
+   "branches": [
+    "florijn"
+   ],
+   "people": [
+    "bernardus-florijn",
+    "teunis-rusting"
+   ],
+   "person": "bernardus-florijn"
+  },
+  {
+   "titleNL": "Vrouwen die werkten",
+   "titleEN": "Women who worked",
+   "nl": "Sis Heyster schreef voor Margriet en Libelle; Reggie ontwierp grafisch werk in Ridderkerk; Helena Pike was onderwijzeres en schoolhoofd in Saskatchewan; Rita verpleegde in Suriname; Afra en Geertruida gaven les.",
+   "en": "Sis Heyster wrote for Margriet and Libelle; Reggie designed graphics in Ridderkerk; Helena Pike taught and led a school in Saskatchewan; Rita nursed in Suriname; Afra and Geertruida taught.",
+   "confidence": "Confirmed",
+   "branches": [
+    "jansen",
+    "dejong",
+    "florijn"
+   ],
+   "people": [
+    "francisca-catharina-heyster",
+    "regina-cornelia-maria-jansen",
+    "helena-janus-pike",
+    "jacoba-florijn-rita"
+   ],
+   "person": "francisca-catharina-heyster"
+  },
+  {
+   "titleNL": "Een naam, twee keer gered",
+   "titleEN": "A surname rescued twice",
+   "nl": "Noordholland werd gered door Theo in 1964 en Koos in 1989; Pia koos ervoor de naam niet te nemen. Dijkgraaf zelf ging rond 1594 via moeder Aryaentge verder. Tweemaal via vrouwen, 370 jaar uit elkaar.",
+   "en": "Noordholland was rescued by Theo in 1964 and Koos in 1989; Pia chose not to take it. Dijkgraaf itself passed through mother Aryaentge around 1594. Twice through women, 370 years apart.",
+   "confidence": "Probable",
+   "branches": [
+    "dejong",
+    "dijkgraaf"
+   ],
+   "people": [
+    "theo-noordholland-de-jong",
+    "koos-noordholland-de-jong",
+    "pia-de-jong",
+    "aryaentge-crijns"
+   ],
+   "person": "theo-noordholland-de-jong"
+  },
+  {
+   "titleNL": "Canada, twee keer",
+   "titleEN": "Canada, twice",
+   "nl": "Cornelia Jacoba trouwde in Winnipeg in 1919 en boerde in Saskatchewan; haar broer Cornelis Johannes emigreerde in 1923 naar Canada, bestemming nog onbekend. Helena vertaalde de Nederlandse brieven en hield het contact levend.",
+   "en": "Cornelia Jacoba married in Winnipeg in 1919 and farmed in Saskatchewan; her brother Cornelis Johannes emigrated to Canada in 1923, destination still unknown. Helena translated the Dutch letters and kept contact alive.",
+   "confidence": "Probable",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "cornelia-jacoba-noordholland",
+    "cornelis-johannes-noordholland",
+    "helena-janus-pike"
+   ],
+   "person": "cornelia-jacoba-noordholland"
+  },
+  {
+   "titleNL": "Twee broers naar Rome",
+   "titleEN": "Two brothers for Rome",
+   "nl": "De broers Cornelis en Adri Noordholland dienden als pauselijke zoeaven; Adri tekende op 16 december 1867 voor twee jaar. Of zij bij Mentana of in Rome waren, is nog niet bewezen.",
+   "en": "Brothers Cornelis and Adri Noordholland served as Papal Zouaves; Adri enlisted on 16 December 1867 for two years. Whether they were at Mentana or in Rome is not yet proven.",
+   "confidence": "Probable",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "cornelis-noordholland-1840",
+    "adri-noordholland"
+   ],
+   "person": "cornelis-noordholland-1840"
+  },
+  {
+   "titleNL": "Zussen waaieren uit",
+   "titleEN": "Sisters scatter",
+   "nl": "Florijn-zussen waaierden uit: Rita als non en verpleegkundige naar Suriname, Diny naar Australië, Afra als lerares, Anna als verpleegkundige. Zorg en onderwijs reisden mee.",
+   "en": "Florijn sisters scattered: Rita as nun and nurse to Suriname, Diny to Australia, Afra as teacher, Anna as nurse. Care and teaching travelled with them.",
+   "confidence": "Probable",
+   "branches": [
+    "florijn"
+   ],
+   "people": [
+    "jacoba-florijn-rita",
+    "bernardina-florijn-diny"
+   ],
+   "person": "jacoba-florijn-rita"
+  },
+  {
+   "titleNL": "De lege vader",
+   "titleEN": "The blank father",
+   "nl": "Augusta Herreurs huwelijksakte uit 1887 vermeldt haar vader als NN en haar moeder Allegonda. Augusta werd geboren in Amsterdam op 26 januari 1864; Allegonda was dienstbode uit Leiden.",
+   "en": "Augusta Herreur's 1887 marriage act gives her father as NN and her mother as Allegonda. Augusta was born in Amsterdam on 26 January 1864; Allegonda was a Leiden domestic servant.",
+   "confidence": "Confirmed",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "augusta-herreur",
+    "allegonda-herreur"
+   ],
+   "person": "augusta-herreur"
+  },
+  {
+   "titleNL": "Teun bij de Imprimatur",
+   "titleEN": "Teun at the Imprimatur",
+   "nl": "Een personeelsfoto in Culemborg noemt Teunis Dijkgraaf uiterst rechts bij de Imprimatur, de dozen- en etikettenfabriek naast Trio en Cadena. Sigaren, dozen en etiketten: één industrie, drie werkplekken.",
+   "en": "A Culemborg staff photo names Teunis Dijkgraaf at far right at the Imprimatur, the box-and-label factory beside Trio and Cadena. Cigars, boxes and labels: one industry, three workplaces.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf"
+   ],
+   "people": [
+    "teunis-teun-dijkgraaf-1889"
+   ],
+   "person": "teunis-teun-dijkgraaf-1889"
+  },
+  {
+   "titleNL": "Koos' waterbureau",
+   "titleEN": "Koos's water consultancy",
+   "nl": "Aan Op het Schoor 3 in Roermond runde Koos De Jong & Sons, bureau voor watervoorziening, irrigatie en waterbeheer. Pia's consultancy zat op hetzelfde adres.",
+   "en": "At Op het Schoor 3 in Roermond, Koos ran De Jong & Sons, a bureau for water supply, irrigation and water management. Pia's consultancy was at the same address.",
+   "confidence": "Probable",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "koos-noordholland-de-jong",
+    "pia-de-jong"
+   ],
+   "person": "koos-noordholland-de-jong"
+  },
+  {
+   "titleNL": "Reggie's plattegronden",
+   "titleEN": "Reggie's maps",
+   "nl": "Reggie werkte als grafisch vormgever bij Scheffer in Ridderkerk, waarschijnlijk Scheffers Reclame: zeefdruk van stadsplattegronden en mediaposters, later signing. Haar schilderijen zijn in de familie; gesigneerd studiowerk is nog niet gevonden.",
+   "en": "Reggie worked as a graphic designer at Scheffer in Ridderkerk, probably Scheffers Reclame: screen-printed city maps and media posters, later signage. Her paintings remain in the family; signed studio work has not yet been found.",
+   "confidence": "Probable",
+   "branches": [
+    "jansen"
+   ],
+   "people": [
+    "regina-cornelia-maria-jansen"
+   ],
+   "person": "regina-cornelia-maria-jansen"
+  },
+  {
+   "titleNL": "Helena's brieven",
+   "titleEN": "Helena's letters",
+   "nl": "Helena Janus Pike, onderwijzeres en schoolhoofd in Waseca, vertaalde Nederlandse familiebrieven en hield contact met verwanten in Nederland, Engeland en Nieuw-Zeeland.",
+   "en": "Helena Janus Pike, teacher and principal at Waseca, translated Dutch family letters and kept contact with relatives in the Netherlands, England and New Zealand.",
+   "confidence": "Confirmed",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "helena-janus-pike"
+   ],
+   "person": "helena-janus-pike"
+  },
+  {
+   "titleNL": "Niet het gilde, maar het patent",
+   "titleEN": "Not the guild, but the patent",
+   "nl": "Gilden werden in 1798 afgeschaft. De ambachtslieden in deze boom staan niet in gildeboeken maar in patentregisters (1805–1893): naam, adres, beroep en nevenberoepen.",
+   "en": "Guilds were abolished in 1798. The artisans in this tree appear not in guild books but in patent registers (1805–1893): name, address, occupation and side trades.",
+   "confidence": "Confirmed",
+   "branches": [
+    "dijkgraaf",
+    "jansen",
+    "dejong",
+    "florijn"
+   ],
+   "people": [],
+   "person": null
+  },
+  {
+   "titleNL": "Leiden: bakkers, potten, schoenen",
+   "titleEN": "Leiden: bakers, pots, shoes",
+   "nl": "Lambertus de Jong en zijn broer Philippus waren broodbakkers in Leiden; hun vader Jacobus Filippus handelde in potten; de volgende generatie maakte schoenen. Bakkers, potten, schoenen: één Leidse eeuw.",
+   "en": "Lambertus de Jong and his brother Philippus were Leiden bread bakers; their father Jacobus Filippus dealt in pots; the next generation made shoes. Bakers, pots, shoes: one Leiden century.",
+   "confidence": "Probable",
+   "branches": [
+    "dejong"
+   ],
+   "people": [
+    "lambertus-de-jong-1835",
+    "jacobus-filippus-de-jong",
+    "jacobus-cornelis-de-jong-1862"
+   ],
+   "person": "lambertus-de-jong-1835"
+  },
+  {
+   "titleNL": "Anne Frank las haar tante",
+   "titleEN": "Anne Frank read her aunt",
+   "nl": "Anne Frank las Sis Heysters opvoedcolumns; Otto Frank stuurde haar in 1947 Het Achterhuis en zij ontmoetten elkaar op 12 september 1947. Sis was Reggie's tante, niet haar moeder.",
+   "en": "Anne Frank read Sis Heyster's parenting columns; Otto Frank sent her Het Achterhuis in 1947 and they met on 12 September 1947. Sis was Reggie's aunt, not her mother.",
+   "confidence": "Confirmed",
+   "branches": [
+    "jansen"
+   ],
+   "people": [
+    "francisca-catharina-heyster",
+    "regina-cornelia-maria-jansen"
+   ],
+   "person": "francisca-catharina-heyster"
+  },
+  {
+   "titleNL": "De gebombardeerde school",
+   "titleEN": "The bombed school",
+   "nl": "De Sint-Rosaschool van Trees in Amsterdam werd op 17 juli 1943 gebombardeerd, de dag voor haar dertiende verjaardag. In de hongerwinter at het gezin tulpenbollen.",
+   "en": "Trees's Sint-Rosa school in Amsterdam was bombed on 17 July 1943, the day before her thirteenth birthday. In the hunger winter the family ate tulip bulbs.",
+   "confidence": "Probable",
+   "branches": [
+    "florijn",
+    "dejong"
+   ],
+   "people": [
+    "trees-florijn"
+   ],
+   "person": "trees-florijn"
+  },
+  {
+   "titleNL": "Drie kusten",
+   "titleEN": "Three coasts",
+   "nl": "Jacob Dijkgraaf hertrouwde in Brooklyn in 1939; Job eindigde in Aptos, Californië; nicht Jacoba 'Ko' in Iquitos, Peru. Broers naar tegenoverliggende kusten, een nicht naar de Amazone.",
+   "en": "Jacob Dijkgraaf remarried in Brooklyn in 1939; Job ended in Aptos, California; niece Jacoba 'Ko' in Iquitos, Peru. Brothers to opposite coasts, a niece to the Amazon.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf"
+   ],
+   "people": [
+    "jacob-dijkgraaf-1892",
+    "job-dijkgraaf-1908",
+    "jacoba-ko-dijkgraaf-1928"
+   ],
+   "person": "jacob-dijkgraaf-1892"
+  },
+  {
+   "titleNL": "Dezelfde namen, steeds weer",
+   "titleEN": "The same names, again and again",
+   "nl": "Jacobus Cornelis en Jacobus Joseph wisselen elkaar af in de de Jong-lijn: Jacobus Cornelis (1862), Jacobus Joseph (1897), Koos Jacobus Cornelis (1928). Pieter komt vijftien keer voor; Elisabeth werd hergebruikt na een zuigelingensterfte.",
+   "en": "Jacobus Cornelis and Jacobus Joseph alternate in the de Jong line: Jacobus Cornelis (1862), Jacobus Joseph (1897), Koos Jacobus Cornelis (1928). Pieter appears fifteen times; Elisabeth was reused after an infant death.",
+   "confidence": "Probable",
+   "branches": [
+    "dejong",
+    "dijkgraaf"
+   ],
+   "people": [
+    "jacobus-cornelis-de-jong-1862",
+    "koos-noordholland-de-jong"
+   ],
+   "person": "jacobus-cornelis-de-jong-1862"
+  },
+  {
+   "titleNL": "Elf kilometer",
+   "titleEN": "Eleven kilometres",
+   "nl": "De mediane verhuizing van geboorte- naar sterfplaats is 11 km. De grootste is Ko naar Iquitos: 9.480 km. De meeste levens bleven lokaal; een paar waaierden wereldwijd uit.",
+   "en": "The median birth-to-death move is 11 km. The biggest is Ko to Iquitos: 9,480 km. Most lives stayed local; a few scattered worldwide.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf",
+    "jansen",
+    "dejong",
+    "florijn"
+   ],
+   "people": [
+    "jacoba-ko-dijkgraaf-1928"
+   ],
+   "person": "jacoba-ko-dijkgraaf-1928"
+  },
+  {
+   "titleNL": "Katholiek, hervormd, niets",
+   "titleEN": "Catholic, Hervormd, neither",
+   "nl": "Katholiek Culemborg en Tiel, hervormd Voorne-Putten, katholiek Zeeuws-Vlaanderen en West-Friesland — en Jaap, die volgens de familie niet kerkelijk was. Geloof tekent de kaart van deze boom.",
+   "en": "Catholic Culemborg and Tiel, Hervormd Voorne-Putten, Catholic Zeeuws-Vlaanderen and West-Friesland — and Jaap, who family says was not churchgoing. Faith draws this tree's map.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf",
+    "jansen",
+    "dejong",
+    "florijn"
+   ],
+   "people": [],
+   "person": null
   }
  ]
 };
