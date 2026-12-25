@@ -10,17 +10,19 @@
 <body>
 <div id="gate" role="dialog" aria-modal="true">
   <form id="gate-form">
-    <h1>De familie Dijkgraaf</h1>
+    <button type="button" id="toggle">EN</button>
+    <div class="kicker" id="edition">Familiearchief</div>
+    <h1>Dijkgraaf<br><em>&amp; de Jong</em></h1>
     <p id="gate-text">Voer het familie-wachtwoord in.</p>
-    <input id="gate-input" type="password" autocomplete="current-password" autofocus>
+    <input id="gate-input" aria-labelledby="gate-text" type="password" autocomplete="current-password" autofocus>
     <button type="submit">Open</button>
     <p id="gate-error" hidden></p>
-  </form>
+  </form><canvas class="cover" aria-hidden="true"></canvas>
 </div>
 <div id="app" hidden>
 <header>
   <div class="title">
-    <h1 id="site-title">De familie Dijkgraaf</h1>
+    <h1 id="site-title">Dijkgraaf <em>&amp; de Jong</em></h1>
     <p id="site-sub"></p>
   </div>
   <div class="controls">
@@ -52,7 +54,7 @@
 <aside id="panel" hidden></aside>
 <footer id="footer"></footer>
 </div>
-<script src="data.js"></script>
+<script src="oak.js"></script><script src="data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

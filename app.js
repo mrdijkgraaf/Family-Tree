@@ -29,7 +29,7 @@ const T={
   footer:'Built 25 December 2026 from family research. Labels: Confirmed / Probable / Family-stated / Possible / Unknown. Nothing upgraded without evidence.'}
 };
 const CONF={Confirmed:{nl:'Bevestigd',en:'Confirmed'},Probable:{nl:'Waarschijnlijk',en:'Probable'},'Family-stated':{nl:'Familie',en:'Family-stated'},Possible:{nl:'Mogelijk',en:'Possible'},Unknown:{nl:'Onbekend',en:'Unknown'}};
-const COL={dijkgraaf:'#8a3324',jansen:'#b7791f',dejong:'#2e6f6a',florijn:'#5b6abf'};
+const COL={dijkgraaf:'#206052',jansen:'#cc9049',dejong:'#ae5036',florijn:'#416c85'};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const yr=d=>d?String(d).slice(0,4):'?';
@@ -73,16 +73,28 @@ function renderFan(){const t=T[lang];const people=scoped();
     else{const [x0,y0]=pt(r1,a0),[x1,y1]=pt(r1,a1),[x2,y2]=pt(r0,a1),[x3,y3]=pt(r0,a0);
       const large=(a1-a0)>Math.PI?1:0;
       segs+=`<path class="fan-seg" data-id="${id}" fill="${COL[p.branch]}" fill-opacity="${1-gen*0.09}" d="M${x0},${y0} A${r1},${r1} 0 ${large} 1 ${x1},${y1} L${x2},${y2} A${r0},${r0} 0 ${large} 0 ${x3},${y3} Z"><title>${esc(p.name)} ${lifespan(p)}</title></path>`;
-      if(a1-a0>0.16&&gen<=5){const mid=(a0+a1)/2,[tx,ty]=pt((r0+r1)/2,mid);
-        segs+=`<text x="${tx}" y="${ty}" text-anchor="middle" font-size="${gen<3?13:10}" pointer-events="none">${esc(p.name.split(' ').slice(-1)[0])}</text>`;}}
+      if(a1-a0>0.16&&gen<=4){const mid=(a0+a1)/2,[tx,ty]=pt((r0+r1)/2,mid);
+        segs+=`<text x="${tx}" y="${ty}" text-anchor="middle" style="fill:${gen<=2?'#fff':'#18261f'}" font-size="${gen<3?13:10}" transform="rotate(${mid*180/Math.PI+(Math.cos(mid)<0?180:0)} ${tx} ${ty})" pointer-events="none">${esc(p.name.split(' ').slice(-1)[0])}</text>`;}}
     const mid=(a0+a1)/2;
     if(p.father)seg(p.father,gen+1,a0,mid);
     if(p.mother)seg(p.mother,gen+1,mid,a1);
   }
   seg(centerId,0,-Math.PI,Math.PI);
-  $('#view-fan').innerHTML=`${legend(people)}<p class="hint">${t.fanHint}</p>
+  $('#view-fan').innerHTML=`<div class="intro">
+  <div class="kicker">${lang==='nl'?'Kwartierstaat':'Ancestor chart'} &nbsp; / &nbsp; ${people.length} ${lang==='nl'?'personen':'people'}</div>
+  <h2>${lang==='nl'?'De familie van':'The family of'}<br><em>${esc(byId.get(centerId).name.split(' ').find(n=>['Matthijs','Pia','Robbert'].includes(n))||$('#center-select').selectedOptions[0].text)}</em></h2>
+  <p>${lang==='nl'?'Lees de waaier van binnen naar buiten. Elke ring gaat één generatie terug. Kies een naam voor het verhaal erachter.':'Read from the centre outwards. Each ring takes you back one generation. Select a name to read their story.'}</p>
+  ${legend(people)}
+  <button class="detail">${lang==='nl'?'Bekijk profiel':'View profile'} &nbsp; ↗</button></div>
    <svg viewBox="0 0 840 840" width="100%" style="max-width:840px;display:block;margin:auto">${segs}</svg>`;
-  document.querySelectorAll('.fan-seg').forEach(el=>el.onclick=()=>openPerson(el.dataset.id));
+  $('.detail').onclick=()=>openPerson(centerId);
+  document.querySelectorAll('.fan-seg').forEach(el=>{
+    el.setAttribute('tabindex','0');
+    el.setAttribute('role','button');
+    el.setAttribute('aria-label',byId.get(el.dataset.id).name);
+    el.onclick=()=>openPerson(el.dataset.id);
+    el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.onclick()}};
+  });
 }
 /* ---------- Classic tree ---------- */
 let classic={x:20,y:20,k:0.8};
@@ -181,7 +193,7 @@ function renderCards(view,items){$(view).innerHTML=`<div class="grid">${items.ma
 function renderSummary(){const chapters=D.chapters||[];
   $('#view-summary').innerHTML=chapters.map((c,i)=>`<h2>${i+1}. ${esc(lang==='nl'?c.titleNL:c.titleEN)}</h2><p>${esc(lang==='nl'?c.nl:c.en)}</p>`).join('');}
 /* ---------- Shell ---------- */
-function render(){const t=T[lang];const people=scoped();
+function render(){document.documentElement.lang=lang;const t=T[lang];const people=scoped();
   document.documentElement.lang=lang;
   $('#site-sub').textContent=t.sub(people.length);
   $('#center-label').textContent=t.center;$('#search').placeholder=t.search;
@@ -210,6 +222,16 @@ $('#search').oninput=e=>{const q=e.target.value.toLowerCase().trim();const box=$
 /* ---------- Passcode gate ---------- */
 async function sha256(s){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));
   return[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');}
+function coverLanguage(){
+  const nl=lang==='nl';
+  document.documentElement.lang=lang;
+  $('#toggle').textContent=nl?'EN':'NL';
+  $('#edition').textContent=nl?'Familiearchief':'Family archive';
+  $('#gate-text').textContent=nl?'Voer het familiewachtwoord in om de stamboom te bekijken.':'Enter the family password to explore the tree.';
+  $('#gate-form button[type=submit]').textContent=nl?'Open de stamboom  →':'Explore the tree  →';
+}
+$('#toggle').onclick=()=>{lang=lang==='nl'?'en':'nl';coverLanguage()};
+coverLanguage();
 function unlock(){$('#gate').hidden=true;$('#app').hidden=false;render();}
 if(sessionStorage.getItem('ft-unlocked')==='1')unlock();
 $('#gate-form').onsubmit=async e=>{e.preventDefault();
