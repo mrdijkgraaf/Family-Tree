@@ -53,7 +53,7 @@ function setHash(){
   history.replaceState(null,'','#'+lang+'-'+slug);
 }
 function changeCentre(id,back=false){
-  if(!byId.has(id)||id===centerId)return;
+  if(!byId.has(id)||(!back&&id===centerId))return;
   if(!back)fanTrail.push(centerId);
   centerId=id;
   classic={x:20,y:20,k:0.8};
@@ -551,6 +551,8 @@ function renderFacts(){
 /* ---------- Shell ---------- */
 function render(){document.documentElement.lang=lang;const t=T[lang];const people=scoped();
   document.documentElement.lang=lang;
+  $('#home-link').href='#'+lang+'-matthijs';
+  $('#home-link').title=lang==='nl'?'Naar de startpagina':'Back to home';
   $('#site-sub').textContent=t.sub(people.length);
   $('#center-label').textContent=t.center;$('#search').placeholder=t.search;
   const picker=$('#center-select');
@@ -574,6 +576,14 @@ function render(){document.documentElement.lang=lang;const t=T[lang];const peopl
   else if(tab==='sources')renderCards('#view-sources',D.sources||[]);
   else if(tab==='summary')renderSummary();
 }
+$('#home-link').onclick=e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  tab='fan';
+  fanTrail.length=0;
+  changeCentre(homeId,true);
+  window.scrollTo(0,0);
+};
 $('#lang-nl').onclick=()=>{lang='nl';render();};
 $('#lang-en').onclick=()=>{lang='en';render();};
 $('#center-select').onchange=e=>changeCentre(e.target.value);
