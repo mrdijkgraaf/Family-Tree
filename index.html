@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De familie Dijkgraaf — Stamboom / Family Tree</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true">
+  <form id="gate-form">
+    <h1>De familie Dijkgraaf</h1>
+    <p id="gate-text">Voer het familie-wachtwoord in.</p>
+    <input id="gate-input" type="password" autocomplete="current-password" autofocus>
+    <button type="submit">Open</button>
+    <p id="gate-error" hidden></p>
+  </form>
+</div>
+<div id="app" hidden>
+<header>
+  <div class="title">
+    <h1 id="site-title">De familie Dijkgraaf</h1>
+    <p id="site-sub"></p>
+  </div>
+  <div class="controls">
+    <label><span id="center-label">Middelpunt</span>
+      <select id="center-select">
+        <option value="matthijs-dijkgraaf">Matthijs</option>
+        <option value="pia-de-jong">Pia</option>
+        <option value="robbert-dijkgraaf">Robbert</option>
+      </select>
+    </label>
+    <div class="lang" role="group" aria-label="Taal / Language">
+      <button id="lang-nl" class="on">NL</button><button id="lang-en">EN</button>
+    </div>
+    <input id="search" type="search" placeholder="Zoek persoon…">
+    <div id="search-results"></div>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+<main>
+  <section id="view-fan" class="view"></section>
+  <section id="view-classic" class="view" hidden></section>
+  <section id="view-3d" class="view" hidden></section>
+  <section id="view-timeline" class="view" hidden></section>
+  <section id="view-places" class="view" hidden></section>
+  <section id="view-explore" class="view" hidden></section>
+  <section id="view-sources" class="view" hidden></section>
+  <section id="view-summary" class="view" hidden></section>
+</main>
+<aside id="panel" hidden></aside>
+<footer id="footer"></footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
