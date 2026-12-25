@@ -1,0 +1,625 @@
+{
+ "theo-noordholland-de-jong": {
+  "occNL": "auteur over katholieke iconografie (identiteit waarschijnlijk)",
+  "occEN": "author on Catholic iconography (identity probable)",
+  "category": "arts/scholarship",
+  "confidence": "possible",
+  "source": "research-noordholland.md: 'Théo Noordholland de Jong' cited via Persée for «Du Roi Très Chrétien au Christ-Roi. Aspects iconographiques…»; identity Probable/almost certain, not proven - wording deliberately not stronger than 'author on iconography'."
+ },
+ "ria-de-jong": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Family-stated sister of Koos only (family answers 25 Dec 2026); no public trace, full/married name unknown - nothing to search yet."
+ },
+ "alida-maria-noordholland": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in research-noordholland.md / github-research files or web 25 Dec 2026. Breaker: Amsterdam gezinskaart / CBG persoonskaart (ordered 25 Dec 2026, order 169127)."
+ },
+ "augusta-herreur": {
+  "occNL": "zonder beroep (1887)",
+  "occEN": "no occupation recorded (1887)",
+  "category": "none recorded",
+  "confidence": "confirmed",
+  "source": "Marriage act Leiden 31 Aug 1887, ELO 0516 inv.4883 akte 218 (WieWasWie extract, via github-research/new-gaps-dejong.md): beroep 'zonder'. Not rendered as homemaker - no such evidence."
+ },
+ "allegonda-herreur": {
+  "occNL": "dienstbode",
+  "occEN": "domestic servant",
+  "category": "domestic service",
+  "confidence": "probable",
+  "source": "github-research/new-gaps-dejong.md / research-dejong.md: dienstbode Amsterdam, SAA 5000/872 p.2657; 'zonder beroep' at death 1910. Unmarried mother of Augusta."
+ },
+ "theodora-aarnts": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: m. Amsterdam 17 Jan 1917 Lambertus Jacobus Antonius de Jong (GenealogieOnline Koenders), no beroep for her. Breaker: Amsterdam marriage akte 1917 / gezinskaart."
+ },
+ "johanna-koenders": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: m. Amsterdam 10 Jun 1920, witnesses named, no beroep for her (GenealogieOnline Koenders). Breaker: Amsterdam marriage akte 1920 / gezinskaart."
+ },
+ "johannes-hermanus-koenders": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "euphemia-blauwhof": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "maria-elisabeth-de-jong-1900": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in research-dejong.md; youngest child of Jacobus Cornelis x Augusta, b. 1900."
+ },
+ "elisabeth-de-vrind": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in research-dejong.md / new-gaps-dejong.md; d. 22 Aug 1865 aged 29. Breaker: Leiden marriage akte 1 Dec 1858 (beroep bruid)."
+ },
+ "maria-cornelia-duijkers": {
+  "occNL": "naaister",
+  "occEN": "seamstress",
+  "category": "craft/trade (sewing)",
+  "confidence": "probable",
+  "source": "research-dejong.md: naaister, b. Rotterdam 29 Nov 1835, m1 Leiden 8 Sep 1858 Cornelis van Schooten, m2 15 Nov 1865 Lambertus de Jong. Compiled source http://www.voy.com/104873/3/38.html - identity matches birth date, akte not yet read."
+ },
+ "hendrica-de-jong-1859": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: son Lambertus van Gils, schoenmaker, is not her; 'Hoerige Heintje' of Leiden is not shown to be her - nothing assigned."
+ },
+ "bartholomeus-figelet": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in research-dejong.md / github-research/new-gaps-dejong.md (line extended to François Friolet c.1644 Verviers, secondary). Breaker: Leiden RK/civil death act 1846."
+ },
+ "johanna-maria-de-laar": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep found; named as daughter of Hendrik van der Laar x Gertruda Wagemaker (research-dejong.md)."
+ },
+ "abraham-de-vrind-1805": {
+  "occNL": "opperman / metselaar",
+  "occEN": "hod carrier / mason",
+  "category": "craft/trade (building)",
+  "confidence": "probable",
+  "source": "github-research/new-gaps-dejong.md: opperman/metselaar, m. Leiden 10 Dec 1829 akte 234."
+ },
+ "elisabeth-clavan": {
+  "occNL": "spinster",
+  "occEN": "spinner",
+  "category": "craft/trade (textile)",
+  "confidence": "probable",
+  "source": "github-research/new-gaps-dejong.md: spinster at marriage Leiden 10 Dec 1829 akte 234; bapt. Leiden RK St-Jorissteeg 29 Apr 1805, ELO 1004 inv.297."
+ },
+ "maria-de-vrind": {
+  "occNL": "zonder beroep (1854)",
+  "occEN": "no occupation recorded (1854)",
+  "category": "none recorded",
+  "confidence": "probable",
+  "source": "WieWasWie index, marriage Leiden 9 Aug 1854, ELO 0516 inv.4845 akte 144: beroep 'zonder', likewise at children's births. https://www.wiewaswie.nl/nl/persoon/ark:37283/bbcdm6c6 Not rendered as homemaker."
+ },
+ "wilhelmus-lagas": {
+  "occNL": "wolkammer",
+  "occEN": "wool comber",
+  "category": "craft/trade (textile)",
+  "confidence": "probable",
+  "source": "WieWasWie index, marriage Leiden 9 Aug 1854, ELO 0516 inv.4845 akte 144: beroep wolkammer (a second source says machinewerker - conflict kept, index wording used). https://www.wiewaswie.nl/nl/persoon/ark:37283/bbcd4p8m"
+ },
+ "johanna-cornelia-tepol": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "catharina-kramp-hubertus": {
+  "occNL": "werkster",
+  "occEN": "charwoman / cleaning woman",
+  "category": "labour",
+  "confidence": "probable",
+  "source": "github-research/new-gaps-dejong.md: werkster 1828 and still werkster living 1858, ELO 0516/4819 akte 198. 'Hubertus' is an alias, not a second husband."
+ },
+ "cornelia-uljee": {
+  "occNL": "vergunninghoudster (1918)",
+  "occEN": "licence holder (1918, likely inn licence)",
+  "category": "hospitality",
+  "confidence": "probable",
+  "source": "GenealogieOnline Stamboom Van Rijn, Cornelia Uljee (1852-1918): 'Profession: 1918 vergunninghoudster' (compiled; plausibly the inn licence after husband Martinus Heruer, kastelein - verify in the akte). https://www.genealogieonline.nl/en/stamboom-van-rijn/I195358.php"
+ },
+ "hendrik-uljee": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "cornelia-van-leeuwen-uljee": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "jannetje-prins": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "helena-van-der-mark": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "hendrik-heruer": {
+  "occNL": "schoenmaker",
+  "occEN": "shoemaker",
+  "category": "craft/trade (shoemaking)",
+  "confidence": "probable",
+  "source": "github-research/new-gaps-dejong.md: schoenmaker, m. Leiden 23 Jun 1858 Jannetje Maria Labordus, ELO 0516/4849 akte 148."
+ },
+ "jannetje-maria-labordus": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "johannes-hendricus-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "hillegonda-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "catharina-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "martinus-petrus-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "none (died young)",
+  "confidence": "probable",
+  "source": "Born and died 1874 (data-dejong.json). No occupation - child."
+ },
+ "catharina-hillegonda-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "petrus-hendrik-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "none (died young)",
+  "confidence": "probable",
+  "source": "1878-1880 (data-dejong.json). No occupation - child."
+ },
+ "cornelia-alida-johanna-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "maria-augusta-aldegonda-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "alida-hillegonda-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "johan-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "none (died young)",
+  "confidence": "probable",
+  "source": "Born and died 1894 (data-dejong.json). No occupation - child."
+ },
+ "johannes-cornelis-roelandse": {
+  "occNL": "metaaldraaier",
+  "occEN": "metal turner / lathe operator",
+  "category": "craft/trade (metal)",
+  "confidence": "probable",
+  "source": "GenealogieOnline Stamboom Van Rijn (Cornelia Uljee page): Johannes Cornelis Roelandse 3 Mar 1875 Leiden akte 277 - 10 Feb 1963 akte 182, metaaldraaier, m. Leiden 25 May 1898 akte 173 Catharina Hillegonda Heruer. Not the Leiden painter Johannes Cornelis Roelandse (1888-1978) - different man. https://www.genealogieonline.nl/en/stamboom-van-rijn/I195358.php"
+ },
+ "petronella-kocken": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "nicolaas-opdam": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: son Martinus Opdam was a teacher, not him; the Lisse Nicolaas Opdam, bloemist, is a different man - not merged."
+ },
+ "arie-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "none (died young)",
+  "confidence": "probable",
+  "source": "1874-1875 (data-dejong.json). No occupation - child."
+ },
+ "wilhelmina-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "martinus-albertus-heruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "none (died young)",
+  "confidence": "probable",
+  "source": "1882-1884 (data-dejong.json). No occupation - child."
+ },
+ "jannetje-maria-herruer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "theodorus-willem-pet": {
+  "occNL": "vleeshouwersknecht; slager; arbeider aan de lichtfabriek",
+  "occEN": "butcher's assistant; butcher; gasworks labourer",
+  "category": "craft/trade (butchery); labour",
+  "confidence": "probable",
+  "source": "GenealogieOnline Genealogie van der Wal / Parlevliet: Theodorus Willem Pet b. Leiden 31 May 1874, d. 12 Feb 1948, m. Leiden 28 Feb 1894 Jannetje Maria Herruer; beroepen vleeshouwersknecht, arbeider Lichtfabriek, slager (compiled, no sources shown). https://www.genealogieonline.nl/genealogie-van-der-wal/I520641.php"
+ },
+ "cornelis-dirkse-noordholland": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "jacoba-van-der-wanssem": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "cornelis-van-leeuwen": {
+  "occNL": "werkman",
+  "occEN": "workman / labourer",
+  "category": "labour",
+  "confidence": "probable",
+  "source": "research-noordholland.md / github-research/new-gaps-dejong.md: werkman, aged 74/79/84 in children's acts, d. Leimuiden 14 Oct 1857, ELO 123.1.16 deel 62 akte 38. Parents corrected to Thomas van Leeuwen x Lijsje Bitter."
+ },
+ "aaltje-blom": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "jan-heiligers": {
+  "occNL": "kleermaker",
+  "occEN": "tailor",
+  "category": "craft/trade (tailoring)",
+  "confidence": "probable",
+  "source": "github-research/new-dorothea.md: kleermaker per 1829 marriage index reference; his parentage (Martinus Heiligers x Willemijntje Kruijt) remains a hypothesis - occupation label kept Probable, identity not upgraded."
+ },
+ "wilhelmina-wageman": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "anna-maria-helena-noordholland": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "jan-hendrik-boermeester": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "janna-kalkhoven": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "martin-boermeester-1916": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: Newton High 1937 only. A Martin Boermeester Jr. in Bentley accounting commencement 1940 is a possible lead, parentage unproven - accountant NOT assigned."
+ },
+ "theresia-maria-cornelia-noordholland": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "geertruida-van-der-stroom": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "elisabeth-clasina-adriana-noordholland-1879": {
+  "occNL": null,
+  "occEN": null,
+  "category": "none (died young)",
+  "confidence": "probable",
+  "source": "b. 10 Oct 1879, presumably died young - name reused for sister b. 1889 (research-noordholland.md). No occupation - child."
+ },
+ "dorothea-alida-noordholland": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "johanna-maria-scheffer": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "maria-fiereg": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: marriage Amsterdam 29 Dec 1909 verified in index (research-noordholland.md), no beroep. Breaker: marriage akte / gezinskaart departure c.1923."
+ },
+ "jan-christiaan-fiereg": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: named only as Maria Fiereg's father; no beroep. Breaker: Amsterdam marriage akte 1909 (parents' beroepen)."
+ },
+ "anna-wilhelmina-neijman": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "cornelia-jacoba-noordholland": {
+  "occNL": "boerin",
+  "occEN": "farmer",
+  "category": "agriculture",
+  "confidence": "probable",
+  "source": "research-janus.md / family answers 25 Dec 2026: farmed south of Waseca, Saskatchewan (Battlevale) with Hendrik Janus from 1919; six children from 1920. Family/obituary evidence, Probable-high; her Amsterdam birth act 3 Feb 1887 still not found."
+ },
+ "elisabeth-clasina-adriana-noordholland-1889": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "hendrik-jansma": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "jacoba-gooijaarts": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "johannes-mattheus-donkers": {
+  "occNL": "chauffeur (1935), nachtwaker (1941), employé bij de PTT",
+  "occEN": "chauffeur (1935), night watchman (1941), PTT employee",
+  "category": "transport; postal service",
+  "confidence": "probable",
+  "source": "Wijers kwartierstaat Donkers (compiled): Johannes Mattheus Donkers b. Ambt Almelo 23 Jul 1910, father of journalist Jan Donkers. https://www.hjmwijers.nl/Artes/Donkers-JM-kwst.htm"
+ },
+ "johannes-frederik-theodorus-reekers": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "geertruida-adam": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "dorothea-elisabeth-reekers": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "willem-van-erp": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "dio-janus": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026 (research-janus.md + exact-name): dates/parents only, no occupation. Not inferred as farmer from Saskatchewan family context."
+ },
+ "evelyn-kirk": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "edna-alexander": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "lil-szkwarek": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "research-janus.md: obituary gives Dorothy's sweet-shop work, none for Lil herself. Not inferred."
+ },
+ "dorothy-janus": {
+  "occNL": "winkelbediende in een snoepwinkel (Brits-Columbia)",
+  "occEN": "sweet-shop worker (British Columbia)",
+  "category": "retail",
+  "confidence": "probable",
+  "source": "research-janus.md via Lil Szkwarek obituary: Dorothy worked in a sweet shop in BC by c.1950 and introduced Lil to Harry. Identity Probable-high; her birth date is in conflict in sources."
+ },
+ "harold-skands": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "william-janus": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "Web search 25 Dec 2026: dates/parents only (b. 10 Oct 1923/24 candidate, d. Oct 1997 Maidstone), no occupation found."
+ },
+ "evelyn-janus-william": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "kelly-janus": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "1967-2019; no occupation in research-janus.md or web 25 Dec 2026. Recent - left unknown."
+ },
+ "everard-pike": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "winifred-pike": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "ellen-pike-oddan": {
+  "occNL": "lerares; later medewerkster van een provinciaal parlementslid, boerin/veehoudster en muzieklerares",
+  "occEN": "teacher; later constituency assistant to an MLA, farmer/Hereford rancher and music teacher",
+  "category": "education; agriculture",
+  "confidence": "confirmed",
+  "source": "McCaw Funeral Service obituary, Phoebe 'Ellen' Oddan: taught Lloydminster, Lashburn, Waseca, Hillmond, Maidstone; Constituency Assistant for MLA Violet Stanger; farming/Hereford ranching; music teacher. https://mccawfuneralservice.com/tribute/details/2663/Ellen-Oddan/charities.html"
+ },
+ "maurice-oddan": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "mark-oddan": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "cornelia-nellie-janus": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ },
+ "ernie-bruder": {
+  "occNL": null,
+  "occEN": null,
+  "category": "unknown",
+  "confidence": "unknown",
+  "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
+ }
+}

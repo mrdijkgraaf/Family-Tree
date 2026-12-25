@@ -1,0 +1,170 @@
+{
+  "cornelis-hermanus-kruip": {
+    "occNL": null,
+    "occEN": null,
+    "category": "unknown",
+    "confidence": "unknown",
+    "source": "No occupation in files checked: family-answers-2026-12-25.md names only 'Cor Kruip' as Afra's husband; research-siblings-florijn.md §1.2 identifies him probably-high (not proven) as Cornelis Hermanus Kruip 1924-2005 (Familie Kruip, genealogieonline.nl/familie-kruip/I500573.php) with no occupation stated. Not inferred."
+  },
+  "antonia-florijn-tonnie": {
+    "occNL": null,
+    "occEN": null,
+    "category": "unknown",
+    "confidence": "unknown",
+    "source": "No occupation in files checked: family-answers-2026-12-25.md gives only 'Tonnie (Antoine) b. 14 May'; research-siblings-florijn.md §1.4: no spouse/children/death found, name/year discrepancy flagged. Recent/living privacy: nothing beyond family-stated, so left unknown."
+  },
+  "bernardina-florijn-diny": {
+    "occNL": null,
+    "occEN": null,
+    "category": "unknown",
+    "confidence": "unknown",
+    "source": "No occupation in files checked: family-stated emigration to Australia only (family-answers-2026-12-25.md; research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4, still blocked, no Australian record found). Do not infer homemaker or list as deceased."
+  },
+  "johannes-potvliet": {
+    "occNL": null,
+    "occEN": null,
+    "category": "unknown",
+    "confidence": "unknown",
+    "source": "No occupation in files checked: spouse-name only in compiled Van Rijn list (research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4); '14 maart 1922 Amsterdam' probably his birth, not marriage. No Australian/Dutch record found; other Johannes Potvliets are 18th-19th-c. namesakes, not merged."
+  },
+  "doodgeboren-florijn-1929": {
+    "occNL": null,
+    "occEN": null,
+    "category": "none (stillborn)",
+    "confidence": "probable",
+    "source": "Stillborn daughter, Hoorn 19 Jan 1929 akte 12 (data-florijn.json; research-siblings-florijn.md §1.7, Van Rijn only) — no occupation by definition."
+  },
+  "trees-florijn": {
+    "occNL": "eerste baan in een apotheek (Amsterdam); later huisvrouw",
+    "occEN": "first job in a pharmacy (Amsterdam); later homemaker",
+    "category": "pharmacy; household",
+    "confidence": "confirmed",
+    "source": "Published, not in family-answers-2026-12-25.md: Pia de Jong column 'The talking cure' (June 2021) via research-dejong.md — first job at a pharmacy, Amsterdam childhood; Princeton Magazine profile via research-dejong.md/research-context.md — homemaker, raised three children. Exact role title unknown: research-innovative-institutions-trade.md §12 warns do not upgrade to pharmacist/apothekersassistente; site only as 'first job in a pharmacy'."
+  },
+  "doodgeboren-florijn-1932": {
+    "occNL": null,
+    "occEN": null,
+    "category": "none (stillborn)",
+    "confidence": "probable",
+    "source": "Stillborn daughter, Hoorn 13 Aug 1932 akte 102 (data-florijn.json; research-siblings-florijn.md §1.7, Van Rijn only) — no occupation by definition."
+  },
+  "doodgeboren-florijn-1935": {
+    "occNL": null,
+    "occEN": null,
+    "category": "none (stillborn)",
+    "confidence": "probable",
+    "source": "Stillborn son, Hoorn 27 Feb 1935 akte 21 (data-florijn.json; research-siblings-florijn.md §1.7, Van Rijn only) — no occupation by definition."
+  },
+  "anna-catharina-florijn-1774": {
+    "occNL": "werkvrouw / dagloonster",
+    "occEN": "working woman / day labourer",
+    "category": "labour",
+    "confidence": "probable",
+    "source": "Existing occ verified in research-siblings-florijn.md §5 ('Anna Catharina: werkvrouw/dagloonster', citing Kurvers genealogieonline.nl/stamboom_kurvers/I2360.php and Joop Maas). Compiled-tree level, no primary akte read for occupation."
+  },
+  "catherine-florijn-1779": {
+    "occNL": "dagloonster (journalière)",
+    "occEN": "day labourer",
+    "category": "labour",
+    "confidence": "possible",
+    "source": "Existing occ verified in research-zeeuws.md: Catherine Florijn b.22 Oct 1779 Ossenisse, journaliere, m.9 Jul 1800 (Kurvers genealogieonline.nl/en/stamboom_kurvers/I6196.php). Person/parentage Possible only — do not attach; occupation is as recorded for that Catherine."
+  },
+  "jeanne-seij": {
+    "occNL": "dagloonster (journalière)",
+    "occEN": "day labourer",
+    "category": "labour",
+    "confidence": "confirmed",
+    "source": "1809 Ossenisse marriage record read: Jeanne Seij, age 24, journaliere (OpenArchieven OSS-H-1809 akte 10, via research-zeeuws.md and research-siblings-florijn.md §5). Death-1868 conflict does not affect occupation."
+  },
+  "jan-francies-florijn-sr": {
+    "occNL": "dagloner (journalier)",
+    "occEN": "day labourer",
+    "category": "labour",
+    "confidence": "confirmed",
+    "source": "1809 Ossenisse marriage record read: Jean Francois Florijn, age 24, journalier (OpenArchieven OSS-H-1809 akte 10, via research-zeeuws.md; research-florijn.md)."
+  },
+  "maria-florijn-1854": {
+    "occNL": "dagloonster",
+    "occEN": "day labourer",
+    "category": "labour",
+    "confidence": "probable",
+    "source": "Existing occ verified: research-siblings-florijn.md §4 (Maria twin 1854, dagloonster, m. de Maagt, d.1882) and research-deep-florijn-part3-spouses.md, GeneaNet dewaalj. Compiled-tree level."
+  },
+  "petrus-augustinus-florijn": {
+    "occNL": "polderwerker, later pakhuisknecht (Hoorn)",
+    "occEN": "polder labourer, later warehouse servant/hand (Hoorn)",
+    "category": "labour; warehouse",
+    "confidence": "probable",
+    "source": "Existing occ verified in research-florijn.md (polderwerker, later pakhuisknecht at Hoorn; genea.pedete.net/niedorp/5477.htm, Stolk tree); pakhuisknecht corroborated as groom's father's occupation on Bernardus's 1918 Hoorn marriage (akte 39, via research-westfriesland.md)."
+  },
+  "josina-judoca-florijn": {
+    "occNL": "dagloonster",
+    "occEN": "day labourer",
+    "category": "labour",
+    "confidence": "probable",
+    "source": "Existing occ verified: research-siblings-florijn.md §4 (Josina Judoca, dagloonster, m.21 Jan 1881 Petrus de Waal, d.1940 Nijmegen). Compiled-tree level."
+  },
+  "pieter-koppies": {
+    "occNL": "zeilenmaker",
+    "occEN": "sailmaker",
+    "category": "craft/trade (maritime)",
+    "confidence": "probable",
+    "source": "Existing occ verified: Pieter Koppies aged 68, zeilenmaker, Hoorn birth witness 11 Feb 1842 (Rijerkerk-Bronner tree, via research-deep-florijn-part2-koppies-veronica.md §1). Caveat: identification as Johannes's father is probable/unproven (unsourced compiled trees); occupation belongs to the 1842 Hoorn witness."
+  },
+  "johannes-koppies": {
+    "occNL": "inlandse kramer",
+    "occEN": "domestic pedlar / hawker",
+    "category": "commerce (peddling)",
+    "confidence": "probable",
+    "source": "Existing occ verified: Johannes Koppies aged 31, inlandse kramer of Hoorn, birth witness 5 May 1853 (Dijst tree transcription, via research-deep-florijn-part2-koppies-veronica.md §1.2); age fits Hoorn register b.23 Oct 1822. Identification as Jacoba's father probable, not proven."
+  },
+  "bernardus-florijn": {
+    "occNL": "beambte aan de Hollandsche Spoor, later onderladingmeester NS",
+    "occEN": "Hollandsche Spoor railway official, later NS assistant loading master",
+    "category": "transport (railway)",
+    "confidence": "probable",
+    "source": "Existing occ verified: beambte at 1918 Hoorn marriage akte 39, later onderladingmeester NS (Van Rijn list re-verified in research-westfriesland.md; research-florijn.md). Later title compiled-tree level; no NS personnel record found."
+  },
+  "teunis-rusting": {
+    "occNL": "broodbakker, later besteller aan de Hollandsche Spoor",
+    "occEN": "bread baker, later Hollandsche Spoor railway deliveryman/messenger",
+    "category": "craft/trade (baking); transport (railway)",
+    "confidence": "probable",
+    "source": "Existing occ verified in research-florijn.md (broodbakker at marriage, later besteller; De Goeij-Hendriks tree) and research-westfriesland.md (besteller on daughter Veronica's 1918 marriage entry)."
+  },
+  "dirk-koppes": {
+    "occNL": "landman",
+    "occEN": "farmer",
+    "category": "agriculture",
+    "confidence": "probable",
+    "source": "Existing occ verified in research-florijn.md (Dirk Koppes 1822-1860 Avenhorn, landman; Van Rijn trees I19067/I20955). Landman = farmer/agriculturalist; land ownership not stated. Note Koppes ≠ Koppies."
+  },
+  "jacoba-florijn-rita": {
+    "occNL": "non (zuster Rita), verpleging in Suriname",
+    "occEN": "nun (Sister Rita), nursing in Suriname",
+    "category": "religion; healthcare (nursing)",
+    "confidence": "probable",
+    "source": "Family-stated: oldest sibling, nun name Rita, many years in Suriname (family-answers-2026-12-25.md); nurse in Suriname family-stated in github-research/new-gaps-florijn-diaspora.md §5. Congregation (probably Zusters van Liefde van Tilburg, Paramaribo) is probable-high, not person-proven — do not state as fact (research-family-answers.md §2)."
+  },
+  "afra-florijn": {
+    "occNL": "onderwijzeres",
+    "occEN": "teacher",
+    "category": "education",
+    "confidence": "confirmed",
+    "source": "Family-stated: 'Afra teacher, not nun' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.2). Tilburg kloosters/gestichten registration is institution-unknown and must not override this to 'nun'."
+  },
+  "anna-florijn-floor": {
+    "occNL": "verpleegkundige",
+    "occEN": "nurse",
+    "category": "healthcare (nursing)",
+    "confidence": "confirmed",
+    "source": "Family-stated: 'Anna, later Floor, nurse' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.3). Spouse/fate unknown; no further detail published."
+  },
+  "maria-veronica-florijn-rietje": {
+    "occNL": "werkzaam in 'hervorm winkel' (lezing onzeker)",
+    "occEN": "worked in a 'hervorm winkel' (reading uncertain)",
+    "category": "retail (uncertain)",
+    "confidence": "possible",
+    "source": "Family-stated with uncertain reading: worked at 'hervorm winkel' (?) (family-answers-2026-12-25.md; research-siblings-florijn.md §1.5). Wording not interpreted or corrected — exact employer/role unknown."
+  }
+}

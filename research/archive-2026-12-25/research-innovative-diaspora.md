@@ -1,0 +1,22 @@
+# Innovative diaspora research — 25 Dec 2026
+
+Angle: passenger manifests + public trees/DNA cousins, all branches (389 people).
+Confidence: Confirmed / Probable / Family-stated / Possible / Unknown. Public-tree hints = Possible until records. Negatives scoped "not web-indexed" — HAL, Ellis Island, FamilySearch/Ancestry, LAC, NAA indexes are form-based and do not expose person pages to search.
+
+Detail file: research-innovative-diaspora-manifests.md (manifests child round, full 9-step browser/library search script).
+
+## Top finds
+
+1. **Jacob Dijkgraaf was in New York by Feb 1939, not Washington (Probable, compiled tree).** m2 Maria Sepulveda Y Montalvo 19 Feb 1939 Brooklyn; Maria b.12 Sep 1904 Sabana Grande, Puerto Rico, d.29 Jan 1998 Sabana Grande; son Lorenzo Dykgraaf b.12 Aug 1940 New York, d.16 Feb 1981 Vancouver WA (SP&S Railway). Arrival window Dec 1929 (divorce) – Feb 1939, destination New York. Search T715 passenger AND crew lists (merchant-navy engineer), not Seattle. Cheapest confirmation: Brooklyn marriage certificate; then 1940 Brooklyn census immigration year.
+2. **Catharina Racké dates fixed (Probable): b.11 Jan 1908 Naaldwijk, d.20 Mar 1977 Watsonville** (replaces c.1976). Job Dijkgraaf family manifest not web-indexed; routes HAL booker index, Ancestry "Canada and U.S., Dutch Emigrants 1946–1963" (CRC-channel caveat), UK lists for Henry's England leg.
+3. **Cornelis Johannes Noordholland (Canada 1923) sits in Form 30A window** (official record 1 Jun 1921–31 Dec 1924), name-indexed on Ancestry/FamilySearch though not LAC. Search wife's surname Fiereg first. Same route Cornelia/Hendrik Janus if arrived 1919–24; else 1921/1926/1931 census immigration-year column. No Janus/Noordholland manifest web-indexed.
+4. **Boermeester household enlarged**: Martin (cigar maker) + Anna, 19 Channing St Newton MA 1949, plus Martin Jr b.c.1919 (Newton High 1937) beside John Martin (1910). Sons' census birthplaces bracket crossing before Ellis Island/HAL/Boston + MA naturalization M1545/M1368. Newton Graphic July 1937 OCR names Martin Boermeester + John Martin; 1940/1955 Newton directories list Martin Boermeester.
+5. **Rita Florijn Suriname sailing archive pinpointed**: KNSM archive Stadsarchief Amsterdam toegang 30565 — printed lists 1940–52 inv.1653, name-indexed klappers West-Indië 1949–51 inv.1661–1662, lists 1954–63 inv.1679–1696. Person not web-indexed.
+6. **Diny Potvliet / Ko Sucher**: not web-indexed (site:naa.gov.au Potvliet/Florijn no results — says nothing about NameSearch). Exact NAA/Nationaal Archief script in manifests file; Ko × Heinrich Sucher US-arrival/HAL/South Bend routes, Peru via Lima, USHMM Peru index predates 1949 marriage do-not-force. Helena Pike Saskatchewan-born, no manifest; parents' arrival is question.
+7. **Public trees at frontiers — no new parent named (not web-indexed)**: Pieter Florijn (GenealogieOnline Kurvers: Maria Anna Florijn b.22 Jun 1772 Ossenisse child Pieter × Anna Apollonia de Bruyn, no sources, no parents for Pieter); Jacobus Filippus de Jong parents not named in indexed trees; Augusta Herreur father not named; Veronica Rusting dates not found; Corn generation unresolved in trees (Valkenet-De Kruijf tree: Johannes Henricus Corn b.20 Apr 1868 Everdingen, Hendrikus Korn 22 Oct–5 Nov 1876, children Henricus Corn × Francina Maria Valkonet, no sources — confirms children, not father's identity/age).
+8. **DNA cousins**: no Dijkgraaf/Dykgraaf Y-DNA result web-indexed; Dutch DNA project (FTDNA) public SNP pages exist, requires ≥37 STR + male-line ancestor NL pre-1820 — Dijkgraaf line qualifies on paper (surname through mother c.1594, Y is Arent's). Lorenzo Dykgraaf obituary not web-indexed; WA Death Index / Clark County CCGS card index route. Potvliet Australia obituary not web-indexed; Ryerson Index route. Boermeester MA living-generation public salary record Martin D. Boermeester Concord MA — name only, do not contact/expand. One autosomal test Pia/Robbert generation watch surnames/places: Dykgraaf WA/NY, Boermeester MA, Janus/Pike/Skands/Bruder SK, Sucher Peru, Potvliet AU. No testing authorized.
+
+## Caveats
+- Two child rounds (trees, DNA) errored inference 429; parent completed those searches directly 25 Dec 2026, shallower than planned — rerun possible.
+- Three manifests searches hit HTTP 429 (Sucher South Bend, Dutch Potvliet, Nationaal Archief cards) incomplete.
+- All compiled-tree dates Probable/Possible until certificates/census/manifests seen.

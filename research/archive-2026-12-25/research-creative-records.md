@@ -1,0 +1,79 @@
+# Creative records round — military, civic & occupational
+Researched Fri 25 Dec 2026 (web search only; no archive visits, no logins). Confidence labels as in tree. Negative results stated as searched-and-not-found online, never as absence in the archive.
+
+## Genuinely new findings
+
+### 1. Teunis Dijkgraaf (1889) was a cigar maker in Middelharnis in 1912 — resolves the "brother's occupation" flag
+- 16 Feb 1912, Middelharnis marriage of Johannes Hubertus Homburg × Maartje van der Slik: witnesses incl. "Teunis Dijkgraaf, oud 22 jaar, sigarenmaker … wonende te Middelharnis" (with Hermanus Hubertus Hoesen, 47, also sigarenmaker). https://www.genealogieonline.nl/gerrit-de-klark-en-voorgeslacht/I644.php
+- 26 Jun 1912, Brielle marriage of his sister Adriana Pietertje Dijkgraaf (b.10 Sep 1890 Brielle, coupeuse, d.3 Mar 1935 IJmuiden) × Jan van Heijzen: witness "Teunis Dijkgraaf, 23 jaar, sigarenmaker, broeder der bruid, wonende te Middelharnis". https://www.genealogieonline.nl/genealogie-ter-aar/I811.php
+- **Probable–high** (two independent marriage-act transcriptions, age/place consistent). So sigarenmaker is Teun's own trade, practised on Goeree-Overflakkee (Middelharnis) before his 1914 Brielle marriage to Aartje Koert of Ooltgensplaat — same island, which plausibly explains how they met. Culemborg move (household Delft→Culemborg c.1928–30) then follows the cigar trade: Culemborg ~40% of workforce in tobacco c.1900 (540 people), factories Cadena (1873), Trio (1889), Dejaco mechanised c.1930; piece-paid, "maandaghouden" culture; export collapse after 1922, dismissals (Laan), some makers went independent. Sources: https://www.culemborgtoen.nu/havana-aan-de-lek/ ; https://verhaalvangelderland.nl/verhalen/verenigen-onder-slechte-arbeidsomstandigheden/ (book: Eillebrecht/Grimbergen/Schipper, *De sigarennijverheid in Culemborg*, 1986). Union paper *De Sigarenmaker* (NISTB) reported factory conditions — a Delpher search target for named Culemborg makers, not yet done.
+- Sister Adriana's husband Jan van Heijzen (b.8 May 1886 Oostvoorne, machinist) died 23 Feb 1919 "Noordzee" age 32 — merchant-navy/fishing death at sea, WWI aftermath; she remarried Herbert de Krijger (vishandelaar) 21 Apr 1927 Velsen. https://www.dijkgraaf.org/humo-gen/family/8/F98/ — check Oorlogsgravenstichting/koopvaardij LOCK cards for Jan van Heijzen (see §6).
+
+### 2. Florijn/Rusting: railway family on both sides; NS personnel registers are online to 1920
+- Bernardus Florijn: "beambte aan de Hollandsche Spoor, later Onderladingmeester NS"; father-in-law Teunis Rusting: "besteller aan de Hollandsche Spoor" (1918 Hoorn marriage transcription). https://www.genealogieonline.nl/stamboom-van-rijn/I164952.php
+- Het Utrechts Archief holds ~1.5 km NS/predecessor archives; **personeelsregisters 1836–1920 are online searchable** (personal data, functions with dates, standplaats, bezoldiging, straffen/beloningen); post-1920 via correspondent (paid, privacy) inlichtingen@hetutrechtsarchief.nl. https://hetutrechtsarchief.nl/over-ons/nieuws/archief-van-van-ns-overgedragen-aan-het-utrechts-archief ; https://hetutrechtsarchief.nl/hulp-bij-onderzoek/online-bronnen
+- Bernardus (b.1893, married 1918 as beambte) and Teunis Rusting (b.1856) both likely in the pre-1920 online registers — **single highest-value next click**; would give entry date, postings (Hoorn→Amsterdam move date), salary, discipline. Not searched here (needs HUA site search interaction).
+- WWII angle: NS archief 958 (Het Utrechts Archief) has the register of personnel proposed for herdenkingspenningen for the Spoorwegstaking of 17 Sep 1944 (series A–S and T–Z, c.1947) plus "niet of niet volledig gestaakte personen" and Zuiveringscommissie series — Bernardus (age 51, Amsterdam) would be in A–S either as striker or in the not-fully-struck series. Handle with care; do not presume either way. Via oorlogsbronnen.nl descriptions: https://www.oorlogsbronnen.nl/zoeken?term=ns&tab=bronnen&page=218 . Web search "Florijn spoorwegstaking" found no named hit (negative, online only).
+
+### 3. Jaap Dijkgraaf: Havenbedrijf archive identified; dienstplicht cohort too late for Indonesia
+- Gemeentelijk Havenbedrijf Rotterdam archive at Stadsarchief Rotterdam: toegang 589-01 (1932–1963), 589-01a (1963–1993/2004, incl. personele aangelegenheden), 589-02 Kapiteinskamer scheepsbewegingen 1940–1974; formed 1930s by merger of Havendienst, Dokken en Veren, Handelsinrichting. https://www.archivesportaleurope.net/advanced-search/search-in-archives/results-(archives)/?repositoryCode=NL-RtSA&levelName=archdesc&t=fa&recordId=589-01a
+- EEG-assistant personnel file itself likely restricted/privacy; ask Stadsarchief re personeelsdossiers GHR + ABP pension angle. Web search "Jacob Dijkgraaf Havenbedrijf EEG" = no named hit (negative).
+- Born 3 Apr 1930 → lichting 1950. Indonesia conscript deployments were 1946–1949 (~95,000 dienstplichtigen); Korea (1950–54) was volunteers only. So Jaap almost certainly did ordinary dienstplicht in NL/Germany, no Indië. https://nl.wikipedia.org/wiki/Dienstplicht ; https://vox-voks.nl/de-vergeten-oorlog.html
+- Staten van dienst for men born after 1925: request via ministerie van Defensie form (free stamkaart). Born 1921–1925: in bewerking, not yet requestable — relevant if Koos was born then. https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/militairen-onderofficieren-en-soldaten-landmacht-nederland-1813-1940
+
+### 4. Koos Noordholland de Jong: the Indonesia-cohort question is open and answerable
+- Koos's birth year is unknown; Ignatius College Amsterdam, met Trees just after WWII. If born c.1926–1928 he falls in lichtingen 1946–1948 — the Indonesia deployment cohorts. If born 1921–1925 his staat van dienst is currently unrequestable (in bewerking); born after 1925, Defensie form applies (grandson can request deceased grandfather's stamkaart). This is now a concrete reason to pin Koos's birth year (CBG card ordered 25 Dec may do it).
+- No waterschap/Rijkswaterstaat employer hit online for "Noordholland de Jong" beyond the known Raad van State 2007 case (ing. J.C., Roermond) and son Joost's water career. Negative online; employer still unknown — do not assert Rijkswaterstaat. Plausible employers to test via adresboeken/telefoonboeken Roermond + KvK: Waterschap Roer en Overmaas / Zuiveringschap Limburg, Provinciale Waterstaat Limburg, Rijkswaterstaat directie Limburg, or a private ingenieursbureau.
+
+### 5. Surname-origin check: no ancestor was the dijkgraaf of Voorne (so far)
+- The title dijkgraaf on Voorne belonged to the chair of the Hoogheemraadschap/Generale Dijkage van Voorne (created 1630 by Staten van Holland; hoogheemraadschap 16th c.–1954, then Brielse Dijkring); polder boards (e.g. Oudenhoorn) had a "voorzitter", not dijkgraaf. https://nl.wikipedia.org/wiki/Hoogheemraadschap_van_Voorne ; https://www.debrielsemaasmond.nl/wp-content/uploads/Mare_18-1.pdf (Brielse Mare 18-1, Apr 2008: Oudenhoorn polder cup/bokaal 1697, voorzitters 1943–73)
+- Nationaal Archief 3.17.04: bestuursarchieven land van Voorne 1594–1811 (Baljuw en Leenmannen; Opperdijkgraaf en Heemraden/Generale Dijkage). https://www.nationaalarchief.nl/onderzoeken/archief/3.17.04/beschrijving/content_and_structure?page=1
+- The family's Pieter Krijnen (c.1652–1697) generation were Oudenhoorn farmers; surname came through mother Aryaentge Crijns Dijckgraaf. No evidence any Dijkgraaf ancestor held the office — surname is occupational-origin somewhere earlier/other branch, not a Voorne office held by this line. To test: heemraden/polderbestuur lists Oudenhoorn & Heenvliet in Streekarchief Voorne-Putten; Brielse schutterij vendel paintings 1660 (Oranje vendel, capt. burgemeester Maarten van der Fuick) — schutterij was burgher militia, three vendels 17th c., garnizoensstad until 1882. https://www.levedevestingbrielle.nl/tag/schutterij/
+
+## Militie/dienstplicht — who, which cohort, where
+System: Wet Nationale Militie 1861 — registration at 19th year, loting Feb–Mar, lotingsregister gives name, birth date/place, beroep, parents, lot number, **lengte (height)**, exemption grounds (incl. broederdienst); plaatsvervanging abolished 1898. Registers split: gemeente (inschrijving/alfabetische lijst) + provincie (lotingsregister). https://www.drentsarchief.nl/onderzoeken/start-je-onderzoek/zoeken-op-onderwerp/stamboomonderzoek/militaire-voorvaders ; Amsterdam militieregisters 1828–1940 indexed online (VeleHanden): https://beta.archief.amsterdam/bronnen/46-militieregisters-1828-1940
+Zuid-Holland lotings-/alfabetische registers 1881–1941: Nationaal Archief toegang **3.02.25** (1719 inv.nrs, by kanton). https://nationaalarchief.nl/onderzoeken/archief/3.02.25/beschrijving/did
+
+| Ancestor | Born | Lichting | Likely register / note |
+|---|---|---|---|
+| Teunis Dijkgraaf | 1815 Goudswaard | 1835 | ZH militie pre-1881: gemeente/provincie, Streekarchief VP; schutterij Brielle also possible |
+| Cornelis Noordholland | 1840 Uithoorn | 1860 | Noord-Holland/Utrecht militie; wagenmaker |
+| Teunis Dijkgraaf | 1858 Brielle | 1878 | ZH pre-1881 series; broederdienst check (many brothers) |
+| Johannes Cornelis Jansen | 1861 Culemborg | 1881 | Gelderland militie, Gelders Archief/Regionaal Archief Rivierenland |
+| Jacobus Cornelis de Jong | c.1861 Leiden | c.1881 | ZH 3.02.25 (Leiden kanton) — could confirm birth year/parents! |
+| Johannes Jacobus Heijster | 1868 Tiel | 1888 | Gelderland; meubelmaker |
+| Petrus Augustinus Florijn | 1855 Ossenisse | 1875 | Zeeland militie, Zeeuws Archief |
+| Teunis Dijkgraaf | 1889 Brielle | 1909 | ZH 3.02.25 Brielle kanton; reservist, mobilisatie 1914 possible |
+| Bernardus Florijn | 1893 Oude Niedorp | 1913 | Noord-Holland militie; mobilisatie 1914–18 likely — check NS register gap |
+| Henricus Johannes Jansen | 1894 Culemborg | 1914 | Gelderland; called up into WWI mobilisatie Aug 1914 |
+| Jacobus Joseph de Jong | 1897 Leiden | 1917 | ZH 3.02.25; WWI mobilisatie, behanger |
+| Jacob "Jaap" Dijkgraaf | 1930 Culemborg | 1950 | Defensie stamkaart (born >1925) |
+| Koos de Jong | ? | ? | Defensie stamkaart once birth year known; Indië cohort if b.1926–28 |
+
+Militie registers are the best untried source for **height, occupation at 19, exemption/broederdienst, and confirming parents** — and for Jacobus Cornelis de Jong possibly breaking the Leiden wall. None are name-indexed online for ZH/Gelderland/Zeeland/NH (Amsterdam excepted); this is reading-room/scan-on-demand work. Stamboeken landmacht 1813–1924 at Nationaal Archief (CBG microfiches); controlelijsten 1904–1923 (2.13.66, by regiment); BRIOP stamkaarten 1914–1962 (2.13.251). KNIL: index Oost-Indië Suppletiefolio's 1817–1949 — no family indication of KNIL service; only test if a militie register shows overseas service.
+
+## Civic/occupational sources mapped (not yet searched by name)
+- **Patentregisters 1819–1893** (gemeente-archieven, rarely indexed, no privacy restriction): all occupations incl. side-trades, year by year — ideal for kleermaker Johannes Jansen (~1824), koopman Johannes Cornelis Jansen, meubelmaker Heijster, wagenmaker Cornelis Noordholland, schoenmaker Jacobus Cornelis de Jong (Leiden patentregisters SA III inv.2121–2164, 1816–1893, Erfgoed Leiden). https://www.zeeuwsarchief.nl/zoekgids/nijverheid/ ; https://collecties.erfgoedleiden.nl/collecties/uw-verhalen/uw-verhalen/scheepseigenaren-uit-de-patentregisters-1816-1830-251
+- **Adresboeken**: Amsterdam 1821–1940 digitised + OCR-searchable (Transkribus) — search Noordholland (Oostenburgervoorstraat 57), Florijn, de Jong households for occupation/address/phone year by year. https://www.amsterdam.nl/stadsarchief/gemeenteblad-adresboeken-en-amstelodamum-doorzoekbaar ; Rotterdam adresboeken 1808–1939 (already known). Library of Congress guide to NL directories: https://guides.loc.gov/Netherlands-phone-directories/online
+- **Kiezerslijsten**: census-suffrage era lists (pre-1917/19) in gemeente-archieven show who met tax threshold — a wealth/status signal for koopman Jansen (Culemborg), kleermakers, Heijster (Tiel). Not online-indexed; reading room.
+- **KvK handelsregister dossiers**: Zuid-Holland bedrijvenregister indexed at Nationaal Archief (toegang 3.17.17) — several Rotterdam "Dijkgraaf" firms (J.J., L., B., M.J. Dijkgraaf) surfaced, none identified as family; test only if a family member ran a business (koopman Jansen Culemborg → KvK Gelderland dossiers, Gelders Archief; Heijster meubelmakerij Tiel; cigar makers rarely registered). Example: https://www.nationaalarchief.nl/onderzoeken/index/nt00350/3d003a26-588c-102d-ada4-005056a23d00
+- **Merchant navy**: monsterrollen in gemeente-archieven/Nationaal Archief; Marine stamboeken 1813–1940 (2.12.14, digital indexes schepelingen 1860–1901, mariniers 1814–1888); WWII koopvaardij LOCK stamkaarten (~17,000 online via oorlogsbronnen/NIMH) + nalatenschapdossiers zeelieden 1940–45 (2.16.54, alphabetical klapper). Relevant to Jan van Heijzen (d.1919 Noordzee) and any Voorne-Putten seafaring in-laws (van der Bruggen zeeloods/visser Vlaardingen). https://www.nationaalarchief.nl/onderzoeken/archief/2.12.14/beschrijving/access_and_use?tab=files ; https://www.nationaalarchief.nl/onderzoeken/archief/2.16.54/beschrijving/appendices
+
+## WWII / CABR — awareness only
+- Oorlogsgravenstichting search surfaced Andries Dijkgraaf (1910 Velp–1944, 2e stuurman koopvaardij, Japanese internment, Menteng Pulo) and Anthonij Dijkgraaf (1809–1899, MWO.4 Antwerpen 1832) — **neither is this family** (Velp/Linschoten lines); do not attach. https://oorlogsgravenstichting.nl/bijdragen/andries-dijkgraaf-bb7f0feb-3fa1-403b-bbb9-58313b660dc4 ; https://www.tracesofwar.com/persons/124491/dijkgraaf-anthonij
+- No Florijn/Heijster/Jansen war-dead hit in this search (negative, online only). Family members alive in 1940–45 (Bernardus NS Amsterdam, Teun Culemborg, Henricus Jansen, Jacobus Joseph/Alida Amsterdam, Trees/Koos Amsterdam) — NIOD/oorlogsbronnen name search still worth one pass.
+- CABR (bijzondere rechtspleging 1944–52, 3.8 km, Nationaal Archief): paper dossiers requestable by dossier name with onderzoeksbelang; digitised third full-text searchable only on secured reading-room computers (NA + regional archives incl. Zeeuws Archief), no photos/prints, digitisation to 2027; online publication blocked on privacy law, wetswijziging pending. **No indication any family member has a CABR dossier; do not go fishing** — note only that the route exists if a specific name ever arises. https://www.zeeuwsarchief.nl/cabr/ ; https://zoek.officielebekendmakingen.nl/ah-tk-20242025-1139.html
+
+## Negative results (online, 25 Dec 2026)
+- "Henricus Johannes Jansen" Culemborg / "Johannes Cornelis Jansen" koopman: only same-name others (Huijbergen, Uden, Raalte, Aalten) — no Culemborg hit.
+- "Johannes Jacobus Heijster" Tiel meubelmaker: only known gezinskaart inv.184 reference (Anne Frank House) and daughter Regina Maria's 1931 marriage; no trade directory hit.
+- "Jacob Dijkgraaf" Havenbedrijf EEG; "Florijn" spoorwegstaking; "Noordholland de Jong" waterschap/Rijkswaterstaat: no named hits beyond already-known items.
+- Culemborg "het Kalf" nickname (Teunis bought a calf drunk) already in research-archives-jaap.md — not new.
+
+## Priority next steps
+1. HUA online NS personeelsregisters: Bernardus Florijn + Teunis Rusting (free, online, likely rich).
+2. Amsterdam adresboeken OCR: Noordholland, Florijn, de Jong (free, online).
+3. Defensie stamkaart requests: Jaap (b.1930) now; Koos once CBG card gives birth year.
+4. Militie registers scan-on-demand: Teunis 1889 + Jacobus Joseph 1897 + Jacobus Cornelis c.1861 (ZH 3.02.25); Henricus Jansen 1894 (Gelderland); Bernardus 1893 (Noord-Holland).
+5. Delpher: *De Sigarenmaker* Culemborg/Middelharnis mentions; Middelharnis cigar factory identity c.1912.
+6. Stadsarchief Rotterdam: GHR personeelsdossiers access question (toegang 589-01/01a).
