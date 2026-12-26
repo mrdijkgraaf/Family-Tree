@@ -450,6 +450,14 @@
    "nl": "Vier onderzoeksbestanden 26 december 2026 (research-deep-dijkgraaf2-a/b/c/d: pre-1620 oorsprong, voorouderlijnen, partners/verwanten, akte-verificatie); samengesteld/indexniveau, geen originele scan gelezen tenzij vermeld, conflicten bewaard. Arent/Aryaentge/Tannetje Mogelijk.",
    "en": "Four research files 26 December 2026 (research-deep-dijkgraaf2-a/b/c/d: pre-1620 origins, ancestor lines, spouses/collaterals, akte verification); compiled/index level, no original scan read unless stated, conflicts preserved. Arent/Aryaentge/Tannetje Possible.",
    "confidence": "Probable"
+  },
+  {
+   "titleNL": "NGV Rotterdam 1340 (1992) — Kwartierstaat Van Oosterhoud",
+   "titleEN": "NGV Rotterdam 1340 (1992) — Van Oosterhoud kwartierstaat",
+   "nl": "R. de Hek, aanvullingen en korrekties, jaargang 6 sept 1992 no.3, nrs.1136-1139, 2272-2273, 4546-4547, 9094-9095, 18190, 36380. Gedrukte kwartierstaat zonder aktecitaten in fragment; Probable. Origineel: 1340 feb/apr 1991, aanvullingen mrt 1992.",
+   "en": "R. de Hek, additions and corrections, vol.6 Sep 1992 no.3, nos.1136-1139, 2272-2273, 4546-4547, 9094-9095, 18190, 36380. Printed kwartierstaat, no akte citations in excerpt; Probable. Original: 1340 Feb/Apr 1991, additions Mar 1992.",
+   "confidence": "Probable",
+   "url": "https://ngv-rotterdam.nl/wp-content/uploads/2022/05/1340-1992-3.pdf"
   }
  ],
  "stories": [
@@ -1918,6 +1926,22 @@
    "people": [
     "krijn-ariens-dijkgraeff",
     "aryaentge-crijns"
+   ],
+   "person": "krijn-ariens-dijkgraeff"
+  },
+  {
+   "titleNL": "Drie memorielanden, gedrukt in 1992",
+   "titleEN": "Three memorielanden, in print in 1992",
+   "nl": "In 1673 was Krijn Ariens Dijkgraaf possesseur van drie memorielanden te Abbenbroek — dezelfde percelen als zijn grootmoeder Lijsbeth. De gedrukte kwartierstaat Van Oosterhoud (NGV 1340, 1992) geeft ook zijn tweede huwelijk in 1677 en scherpt sterfgrenzen aan tot op de dag, maar citeert geen akten.",
+   "en": "In 1673 Krijn Ariens Dijkgraaf was possesseur of three memorielanden at Abbenbroek — the same parcels as his grandmother Lijsbeth. The printed Van Oosterhoud kwartierstaat (NGV 1340, 1992) also gives his second marriage in 1677 and sharpens death bounds to the day, but cites no akten.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf"
+   ],
+   "people": [
+    "krijn-ariens-dijkgraeff",
+    "lijsbeth-gijsbrechts",
+    "sandrijntje-pieters"
    ],
    "person": "krijn-ariens-dijkgraeff"
   }
