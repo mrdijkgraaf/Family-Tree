@@ -1,0 +1,279 @@
+{
+  "batch": "deep-dijkgraaf batch3 spouse/collateral (c)",
+  "date": "2026-12-26",
+  "method": "Web search/text only; no paid/contact/login; no Open Archieven API (429 respected). No scan inspected; nothing new Confirmed.",
+  "confidence_scale": {
+    "Confirmed": "original inspected",
+    "Probable": "converging index/compiled",
+    "Possible": "single unsourced/hypothesis",
+    "Unknown": "not retrieved"
+  },
+  "read_first": [
+    "research-round2-c-part1.md",
+    "research-round3-c.md §1",
+    "research-round4-c.md §§5,10",
+    "research-round5-a.md",
+    "research-round5-b.md",
+    "research-round6-a.md",
+    "merge-audit/conflicts.json",
+    "merge-audit/output/data-dijkgraaf.json"
+  ],
+  "targets": [
+    {
+      "line": "Moerman-Rozenburg",
+      "confidence": "Probable",
+      "facts": [
+        "Jacob Moerman bapt 1727-02-02 Rozenburg d1784-05-03, son Pieter Jansz Moerman x Maertje Leeuwenschilt; occ arbeider/bouwman/aannemer van dijkwerken/kerkmeester/diaken/ingeland/secretaris polderbestuur/schepen",
+        "Sara van Dijk bapt 1730-11-10 Rozenburg d1800-12-03 Rozenburg, parents Unknown; m1751-11-07 Rozenburg",
+        "children Pieter 1763-1831, Leuntje 1767-1810 (buried 1810-03-30; death 13/27/30 Mar conflict)"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/genealogie_mostert/I34716.php",
+        "https://www.petervalstar.nl/gen/getperson.php?personID=I4915&tree=valstar"
+      ]
+    },
+    {
+      "line": "Moerman-Brielle/Oostvoorne",
+      "confidence": "Probable",
+      "facts": [
+        "Cornelis Ariensz Moerman bapt 1743-11-10 Abbenbroek d1808-10-31 Brielle, tapper/zakkendrager, son Arie Cornelisz x Neeltje van der Haar/Heer",
+        "Aaltje Jansdr Brouwer bapt bef1741-09-08 Brielle d1782-08-10, dau Jan Brouwer x Ariaantje van der Velden; m1767-09-06 Brielle; Cornelis m2 1783 Maria Hazenbroek",
+        "10 children, Arij 1776 8th; Arij x Rebekka children Aaltje1799 Johan1801 Cornelis1804 Cornelis1805 Julianus1808 Jan1810"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/genealogie_mostert/I5526.php",
+        "https://www.genealogieonline.nl/en/stamboom-familie-van-der-krans/I15107.php"
+      ]
+    },
+    {
+      "line": "Warbout",
+      "confidence": "Probable",
+      "facts": [
+        "Dirk Pietersz Warbout b1745-04-25 Oostvoorne son Pieter x Hillegond van Taalen; Aaltje Laaij 1735-03-20/1809-01-26 Oostvoorne dau Jan Laaij x Marijtje Noordijk; m1771-05-03 Oostvoorne",
+        "children Pieter1772 Jan1774 Maria1775 Maarten1778; duplicate Dirk1778/Jan1774 nodes are traps",
+        "Maarten x Pietertje 11 children 1803-1827 incl Jobje1805 Jannetje1811 (dienstbode 1838)"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/stamboom-drektraan/I513466.php",
+        "https://www.genealogieonline.nl/en/kwartierstaat-dietz/I6011.php",
+        "https://www.genealogieonline.nl/genealogie_mostert/I60416.php"
+      ]
+    },
+    {
+      "line": "Voogt",
+      "confidence": "Probable",
+      "facts": [
+        "Willem Arendsz Voogt 1723-06-06 Hoogvliet d1770-07-09/12 son Arij Cornelisz x Ariaantje van der Parre; m1756-09-05 Hoogvliet Maartje Pieters van Dijk",
+        "Pieter Willemsz bapt1766-02-02 Hoogvliet, 9 children m1 Leuntje Moerman, m2 Cornelia Verburg 1813",
+        "Kors Pietersz Voogt 1795-1860 bouwman x Pleuntje Verboon/Verboom 1812-1860; Willemtje b1847-08-14 Rozenburg d1908-10-23 Brielle, m1873-05-21 Brielle akte17 Pieter Dijkgraaf; siblings Leuntje1837 Arij1838 Pieter1840 Willem1842 Willem1843 Wilmina1845 Jacob1851"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/stamboom-wolffenbuttel/I502203.php",
+        "https://www.wikitree.com/wiki/Voogt-152",
+        "https://www.dijkgraaf.org/rolffs/ppl/2/b/b9aa8c276b451b5d9b2.html"
+      ],
+      "traps": [
+        "Elizabeth Voogt bapt1775 attached to Willem d1770 - do not attach",
+        "bouwman mistranslated builder"
+      ]
+    },
+    {
+      "line": "van Dijk",
+      "confidence": "Probable",
+      "facts": [
+        "Pieter Jansz van Dijk bef1759 Vlaardingen-bef1795 x Cornelia Lievaart 1757-09-27/1823-07-29 Rozenburg dau Cornelis Willemsz Lievaart x Aarjaantje Buijs; m1779-11-27/12-12 Rozenburg",
+        "children Jan1782 Cornelis1784 Lena1785 Cornelis1786 Pieter1788 Dirk1790 Arijaantje c1792; Cornelia m2 1795 Frederik Vogelaar",
+        "Jan Pietersz children deaths Pieter1884 Arendje1874 Cornelia1894 Arjaantje1895 Neeltje1811-1849 new; Jacoba1822 Possible"
+      ],
+      "refs": [
+        "https://www.stamboomvennik.nl/getperson.php?personID=I132702&tree=vennik",
+        "https://www.genealogieonline.nl/van-der-ende-stamboom/I15074.php"
+      ],
+      "unknown": [
+        "Sara/Maartje van Dijk link to Pieter Jansz line - no evidence, do not merge"
+      ]
+    },
+    {
+      "line": "Koert/Menheer",
+      "confidence": "Possible",
+      "facts": [
+        "Willem Koert identity Unknown; Tannetje Menheer parentage Possible only, m1845-05-02 Oude-Tonge single unsourced tree",
+        "Cornelis Koert 1848-1897 x Hester Romijn Probable couple, occupation Unknown, 2 known children"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/van-rumpt-stamboom/I73730.php"
+      ],
+      "breaker": "RHC VPGO 1131 Huwelijksakten Oude-Tonge 1845 inv1035 (derived) + bijlagen DGS6581242; SGO 1123/1059/14"
+    },
+    {
+      "line": "Kruijne",
+      "confidence": "Probable",
+      "facts": [
+        "Adrianus Kruijne 1842-09-11/1922-04-11 Brielle son Arij Kruijne x Janna Berkhout = Gerritje's brother; siblings Klaas1839 Leendert1852-1939",
+        "Arij sr b1810 son Leendert Kruijne x Gerritje de Groot 1784-1858; Leendert d bef1814-05-04",
+        "trap Leendert Kruijne b1802 zeeloods different man"
+      ],
+      "refs": [
+        "https://www.genealogy.com/ftm/r/o/e/Martin-Roelofs/WEBSITE-0001/UHP-1459.html",
+        "https://www.genealogieonline.nl/stamboom-dolne/I509784.php"
+      ]
+    },
+    {
+      "line": "Berkhout-Spijkenisse",
+      "confidence": "Probable",
+      "facts": [
+        "Arent/Arij Cornelisz c1655/60-1713-10-14 Spijkenisse son Cornelis Cornelisz x Maertje Ackersdijck; children Cornelis1686 Gerrit1695",
+        "Cornelis x Grietje Smitkam 11 children incl Jan1718 Dirk1727",
+        "Jan Berkhout 1718 x Geertrui van Bochoven b1725-08-08 Nieuw-Beijerland dau Jan Aartsz x Anna Vermaas; Lijntje1759/60",
+        "Dirk children incl Jan1762-1845 bouwman/veearts"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/van-der-waal-stamboom/I14227.php",
+        "https://www.genealogieonline.nl/en/stamboom-familie-van-der-hoek/I465.php"
+      ],
+      "traps": [
+        "Arent Berkhout Zoutteven testating 1742 Schiedam 258 inv875b is later namesake"
+      ]
+    },
+    {
+      "line": "Berkhout-Pernis/Brielle",
+      "confidence": "Probable",
+      "facts": [
+        "Janna Berkhout 1813-04-17 Pernis-1868-11-19 Brielle dau Klaas Berkhout c1778-1865-11-29 Brielle (akte125) loodsman Maas/Goeree x Adriana Sneep d1859-01-27 Brielle",
+        "siblings Jan1802 Arij1807 Cornelis1810 Heijnderik1817 Henderijntje1819-1902",
+        "Klaas parents Unknown; no link to Spijkenisse Berkhouts retrieved"
+      ],
+      "refs": [
+        "https://www.sjouke.nl/individual.php?pid=I80&gedid=1",
+        "https://www.genealogieonline.nl/enorme-stamboom-starten-bij-walter-planije/I16470.php"
+      ]
+    },
+    {
+      "line": "Romijn",
+      "confidence": "Probable",
+      "facts": [
+        "Jan Arijsz Romeijn bapt1779-02-10 Middelharnis d1826-04-13 son Arie Cornelisz x Anna van Es; Maria Simonsdr van Noord bapt1771-02-24 Oude-Tonge d1822-03-20 dau Simon Arensz x Hester Lodder; m1804-04-30 Den Bommel",
+        "children Anna1804 Pieter1809 Arij1811 Simon1815",
+        "Maria1839/Johanna1842 Romijn spouses Unknown (negative)"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/stamboom-hartog-en-van-eck/I4587.php"
+      ]
+    },
+    {
+      "line": "Arensman",
+      "confidence": "Probable",
+      "facts": [
+        "Cornelis Arisman sr 1747-05-15/1826-02-02 x Anneke Lucas 1747-09-04/1821-03-15 (15 May conflict) dau Cornelis Dingemansz Lucas x Geertje Dubbelman; m1771-08-18 Lage Zwaluwe, 7 children",
+        "Cornelis jr bapt1774-01-02 d1845-12-03 Stad; Johanna de Visser 1774-01-13 Hooge Zwaluwe-1846-09-12 dau Pieter de Visser"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/koert-genealogy/P1963.php",
+        "https://www.genealogieonline.nl/genealogie-dubbelman/I11.php"
+      ]
+    },
+    {
+      "line": "Sliedrecht",
+      "confidence": "Possible",
+      "facts": [
+        "Candidate parents Lambregt Janse van Sliedrecht b1603-08-03 Fijnaart son Jan Lambrecht x Lijsbeth Jacob x Teuntge Ariens m1625, 7 children incl Cornelia1630-1672 (data 1634)",
+        "c1577 Lambregt x Pietertje Jansdr impossible - trap",
+        "m1651 vs 1657 Maassluis unresolved"
+      ],
+      "refs": [
+        "https://www.genealogieonline.nl/en/dinteloord-en-omliggende-gemeenten/I118239.php",
+        "https://www.genealogieonline.nl/en/van-der-waal-stamboom/I201950.php"
+      ]
+    }
+  ],
+  "person_updates": [
+    {
+      "id": "adrianus-kruijne",
+      "set": {
+        "birth": "1842-09-11 Brielle",
+        "death": "1922-04-11 Brielle",
+        "father": "arij-kruijne-sr",
+        "mother": "janna-berkhout"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "willemtje-voogt",
+      "set": {
+        "birth": "1847-08-14 Rozenburg",
+        "death": "1908-10-23 Brielle",
+        "father": "kors-pietersz-voogt (new)",
+        "mother": "pleuntje-verboon (new)"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "arij-kruijne-sr",
+      "set": {
+        "birth": "1810 Brielle",
+        "father": "leendert-kruijne-sr (new)",
+        "mother": "gerritje-de-groot (new)"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "janna-berkhout",
+      "set": {
+        "birth": "1813-04-17 Pernis",
+        "death": "1868-11-19 Brielle",
+        "father": "klaas-berkhout (new)",
+        "mother": "adriana-sneep (new)"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "jan-berkhout",
+      "set": {
+        "birth": "1718-10-09 Spijkenisse",
+        "father": "cornelis-berkhout",
+        "mother": "grietje-jansdr-smitskam"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "geertrui-bockhove",
+      "set": {
+        "name": "Geertrui van Bochoven/Bokhoven",
+        "birth": "1725-08-08 Nieuw-Beijerland"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "tannetje-menheer",
+      "set": {
+        "confidence": "Possible (downgrade from Probable)"
+      },
+      "confidence": "Possible"
+    },
+    {
+      "id": "cornelis-arensman",
+      "set": {
+        "death": "1845-12-03 Stad aan 't Haringvliet",
+        "father": "cornelis-arisman-sr (new)",
+        "mother": "anneke-lucas (new)"
+      },
+      "confidence": "Probable"
+    },
+    {
+      "id": "johanna-pietersdr-de-visser",
+      "set": {
+        "birth": "1774-01-13 Hooge Zwaluwe",
+        "death": "1846-09-12 Stad aan 't Haringvliet"
+      },
+      "confidence": "Probable"
+    }
+  ],
+  "negative_scope": "Indexed web only 2026-12-26 exact-name+place queries; not form databases/unindexed scans/bevolking. Maria/Johanna Romijn spouses, Cornelis Koert occ, Klaas Berkhout parents, Sara/Maartje van Dijk links not retrieved.",
+  "ranked_next": [
+    "WieWasWie KoertxMenheer 1845 RHC1131 inv1035+bijlagen DGS6581242",
+    "Brielle huwelijken 1837/1866/1867/1873 akte17 scans",
+    "Stad aan 't Haringvliet Romijn 1839-1852; SGO1123/1059/14",
+    "Willemstad DTB Cornelia c1630-34; Fijnaart NH Dopen 1587-1664",
+    "DTB Rozenburg/Hoogvliet/Oostvoorne/Spijkenisse/Pernis upgrades"
+  ]
+}
