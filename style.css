@@ -396,3 +396,13 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
  #app #tabs button{font-size:11px;padding-inline:4px}
  #app .find{padding-inline:7px}
 }
+
+/* Fan depth / gaps */
+.fan-gap{stroke:#a89f8d;stroke-width:1;stroke-dasharray:4 3;cursor:help}
+.fan-gap:focus{outline:none;stroke:#5c5546;stroke-width:2}
+.fan-stats{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;margin:.6rem 0;font-size:.82rem}
+.fan-stats strong{margin-right:.25rem}
+.fan-stats span{border:1px solid var(--line,#d8d2c4);border-radius:999px;padding:.12rem .5rem;background:rgba(255,255,255,.55)}
+.gap-toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.9rem;white-space:nowrap;cursor:pointer}
+.gap-toggle input{width:1.05rem;height:1.05rem;accent-color:#5c5546}
+@media(max-width:640px){.fan-stats{font-size:.76rem}.gap-toggle{font-size:.84rem}}

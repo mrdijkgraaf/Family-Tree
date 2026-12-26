@@ -143,8 +143,8 @@ function openPerson(id){const p=byId.get(id);if(!p)return;const t=T[lang];
 function legend(people){const t=T[lang];const used=[...new Set(people.map(p=>p.branch))];
   return `<div class="legend">${used.map(b=>`<span><span class="dot" style="background:${COL[b]}"></span>${esc(t.branches[b]||b)}</span>`).join('')}</div>`;}
 /* ---------- Fan chart ---------- */
-let wideFan=true;
-try{wideFan=localStorage.getItem('family-fan-shape')!=='circle'}catch{}
+let wideFan=true,showGaps=true;
+try{wideFan=localStorage.getItem('family-fan-shape')!=='circle';showGaps=localStorage.getItem('family-fan-gaps')!=='0'}catch{}
 const pastel={dijkgraaf:'#dbc9ad',jansen:'#afd6ac',dejong:'#abc9dc',florijn:'#dfb5b4'};
 function renderFan(){const t=T[lang];const people=scoped();
   // Allocate outer arcs by recorded leaves so a deep line stays selectable.
@@ -167,7 +167,9 @@ function renderFan(){const t=T[lang];const people=scoped();
   view.classList.toggle('wide-fan',wideFan);
   const limit=Math.min(generationLimit,line.length);
   const step=(410-hub)/Math.max(1,limit-1);
-  let segs='';
+  const knownByGen=Array(limit).fill(0);let gapCount=0;
+  (function count(node,gen){if(gen>=limit)return;if(node){knownByGen[gen]++;count(node.father,gen+1);count(node.mother,gen+1)}else if(gen>0)gapCount++})(root,0);
+  let segs='<defs><pattern id="gap-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#f4f1ea"/><line x1="0" y1="0" x2="0" y2="7" stroke="#b9b2a4" stroke-width="2"/></pattern></defs>';
   function seg(node,gen,a0,a1){const {p,father,mother}=node,id=p.id;
     if(gen>=limit)return;
     const r0=gen===0?0:hub+(gen-1)*step,r1=gen===0?hub:hub+gen*step;
@@ -195,10 +197,15 @@ function renderFan(){const t=T[lang];const people=scoped();
         segs+=`<text x="${tx}" y="${ty}" dominant-baseline="middle" text-anchor="middle" style="fill:${!wideFan&&gen<=4?'#fff':'#18261f'}" font-size="${wideFan?Math.min(15,step*.65):12}" transform="rotate(${rotation} ${tx} ${ty})">${esc(label)}</text>`;
       }
     }
-    const split=gen<2?0.5:(father?.size||0)/node.size;
+    const split=(showGaps||gen<2)?0.5:(father?.size||0)/node.size;
     const mid=a0+(a1-a0)*split;
-    if(father)seg(father,gen+1,a0,mid);
-    if(mother)seg(mother,gen+1,mid,a1);
+    const gap=(g,x0,x1,role)=>{if(g>=limit)return;const gr0=hub+(g-1)*step,gr1=hub+g*step;
+      const [gx0,gy0]=pt(gr1,x0),[gx1,gy1]=pt(gr1,x1),[gx2,gy2]=pt(gr0,x1),[gx3,gy3]=pt(gr0,x0);
+      const gl=(x1-x0)>Math.PI?1:0;
+      const label=(nl?'Onbekend':'Unknown')+' · '+(role==='father'?(nl?'vader van ':'father of '):(nl?'moeder van ':'mother of '))+p.name+' · '+(nl?'generatie ':'generation ')+g;
+      segs+=`<path class="fan-gap" data-label="${esc(label)}" fill="url(#gap-hatch)" d="M${gx0},${gy0} A${gr1},${gr1} 0 ${gl} 1 ${gx1},${gy1} L${gx2},${gy2} A${gr0},${gr0} 0 ${gl} 0 ${gx3},${gy3} Z"><title>${esc(label)}</title></path>`;};
+    if(father)seg(father,gen+1,a0,mid);else if(showGaps)gap(gen+1,a0,mid,'father');
+    if(mother)seg(mother,gen+1,mid,a1);else if(showGaps)gap(gen+1,mid,a1,'mother');
   }
   const sweep=wideFan?Math.PI*1.16:Math.PI*2;
   const axis=wideFan?-Math.PI/2:0;
@@ -221,6 +228,10 @@ function renderFan(){const t=T[lang];const people=scoped();
     ${line.map(p=>`<button data-person="${esc(p.id)}"><span>${yr(p.birth)} &nbsp; ${esc(p.name)}<br><small class="occ-line">${esc(occText(p))}</small></span><small>${status(p)}</small></button>`).join('')}
   </details>
   ${legend(people)}
+  <div class="fan-stats" aria-label="${nl?'Bekende voorouders per generatie':'Known ancestors per generation'}">
+    <strong>${limit} ${nl?'generaties':'generations'}${showGaps?` · ${gapCount} ${nl?'gaten':'gaps'}`:''}</strong>
+    ${knownByGen.map((known,gen)=>gen?`<span title="${nl?'Generatie':'Generation'} ${gen}">${gen}: ${known}/${2**gen}</span>`:'').join('')}
+  </div>
   <button class="detail">${lang==='nl'?'Bekijk profiel':'View profile'} &nbsp; ↗</button>
   ${fanTrail.length?`<button class="fan-back">← ${nl?'Terug':'Back'}</button>`:''}</div>
    <svg viewBox="0 0 840 ${wideFan?534:840}" width="100%" style="max-width:${wideFan?1240:840}px;display:block;margin:auto">${segs}</svg>
@@ -270,6 +281,14 @@ function renderFan(){const t=T[lang];const people=scoped();
     el.onclick=()=>{tip.hidden=true;person.id===centerId?openPerson(centerId):changeCentre(person.id)};
     el.oncontextmenu=e=>{e.preventDefault();tip.hidden=true;openPerson(person.id)};
     el.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();el.onclick()}};
+  });
+  document.querySelectorAll('.fan-gap').forEach(el=>{
+    el.setAttribute('tabindex','0');el.setAttribute('role','img');
+    el.setAttribute('aria-label',el.dataset.label);
+    el.onpointermove=e=>{if(e.pointerType!=='touch'){tip.textContent=el.dataset.label;tip.hidden=false;tip.style.left=Math.max(6,Math.min(e.clientX-tip.offsetWidth/2,innerWidth-tip.offsetWidth-6))+'px';tip.style.top=(e.clientY>tip.offsetHeight+20?e.clientY-tip.offsetHeight-12:e.clientY+16)+'px'}};
+    el.onfocus=()=>{const box=el.getBoundingClientRect();tip.textContent=el.dataset.label;tip.hidden=false;tip.style.left=Math.max(6,box.x+box.width/2-tip.offsetWidth/2)+'px';tip.style.top=Math.max(6,box.y-tip.offsetHeight-8)+'px'};
+    el.onblur=el.onpointerleave=()=>{tip.hidden=true};
+    el.onclick=()=>{tip.textContent=el.dataset.label;tip.hidden=false};
   });
 }
 /* ---------- Classic tree ---------- */

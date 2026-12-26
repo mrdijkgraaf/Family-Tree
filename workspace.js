@@ -133,12 +133,17 @@ function installFan(view,count,limit){
   svg.replaceWith(frame);frame.append(svg);
   const dock=document.createElement('div');
   dock.className='tools';
-  dock.innerHTML=`<select aria-label="${tr('Generaties','Generations')}">
+  dock.innerHTML=`<label class="gap-toggle"><input type="checkbox" ${showGaps?'checked':''}> ${tr('Toon gaten','Show gaps')}</label><select aria-label="${tr('Diepte in generaties','Depth in generations')}">
     ${Array.from({length:Math.max(1,count-1)},(_,i)=>count-i).map(n=>
       `<option value="${n}" ${n===limit?'selected':''}>${n} ${tr('generaties','generations')}</option>`).join('')}
     </select><div class="magnify"></div><button class="fit" aria-label="${tr('Volledig scherm','Full screen')}"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" fill="none" stroke-width="2"><path d="M4 10V4H10 M14 4H20V10 M20 14V20H14 M10 20H4V14"/></svg></button>`;
   view.append(dock);
   dock.prepend(view.querySelector('.fan-shape'));
+  dock.querySelector('.gap-toggle input').onchange=e=>{
+    showGaps=e.target.checked;
+    try{localStorage.setItem('family-fan-gaps',showGaps?'1':'0')}catch{}
+    renderFan();
+  };
   dock.querySelector('select').onchange=e=>{
     generationLimit=+e.target.value===count?Infinity:+e.target.value;renderFan();
   };
