@@ -466,6 +466,14 @@
    "en": "South Holland tree (tree_id=8, 3,557 people, updated 19 Mar 2025) compared page by page 26 Dec 2026: 13 early new people, exact dates for cousins, Berkhout/Voogt collaterals; no akte citations on the pages, so compiled/Probable (pre-1650 Possible). Privacy-withheld children noted as counts only. SVP leads: Brielle marriage akte 1846 no.29, marriage akte 1888 akte 33, birth akte 1858 no.110 (toegang 358 inv.62).",
    "confidence": "Probable",
    "url": "https://www.dijkgraaf.org/humo-gen/tree_index/8/"
+  },
+  {
+   "titleNL": "Amerikaanse nazaten — rouwadvertenties/openbare bronnen",
+   "titleEN": "US descendants — obituaries/public records check",
+   "nl": "Controle 26 dec 2026: Bernard Dykgraaf rouwadvertentie Watsonville 2025; Lorenzo/Jacob Washington-Oregon; Boermeester Newton/Dartmouth/WWII-register/Borelli 2025; Sucher South Bend-minuten en SSA-index. Levenden alleen genoemd waar rouwadvertentie hen noemt; geen contactgegevens. Rapport research/research-us-descendants.md.",
+   "en": "Check 26 Dec 2026: Bernard Dykgraaf Watsonville obituary 2025; Lorenzo/Jacob Washington-Oregon; Boermeester Newton/Dartmouth/WWII Registry/Borelli 2025; Sucher South Bend minutes and SSA index. Living people named only where an obituary named them; no contact details. Report research/research-us-descendants.md.",
+   "confidence": "Probable",
+   "url": "https://www.avemariamemorialchapel.com/obituaries/bernard-dykgraaf"
   }
  ],
  "stories": [
@@ -1983,6 +1991,24 @@
    "branches": [
     "dijkgraaf"
    ]
+  },
+  {
+   "titleNL": "Familie in New York of Californië?",
+   "titleEN": "Family in New York or California?",
+   "nl": "New York is historisch: Jacob huwde 1939 in Brooklyn, Lorenzo werd er 1940 geboren; de traceerbare familie zit daarna in Washington en Oregon, zonder aangetoonde huidige NYC-tak. Californië is echt: Jobs zoon Bernard Dykgraaf overleed 2025 in Watsonville, met kinderen en zussen Ina, Ellie en Joke in de rouwadvertentie; Henry overleed 2008 in Missouri. Boermeester-nazaten via Ann Borelli; Sucher-kinderen blijven privacy-afgeschermd.",
+   "en": "New York is historical: Jacob married in Brooklyn in 1939, Lorenzo was born there in 1940; the traceable family is afterwards in Washington and Oregon, with no present-day NYC branch established. California is real: Job's son Bernard Dykgraaf died at Watsonville in 2025, his obituary naming children and sisters Ina, Ellie and Joke; Henry died in Missouri in 2008. Boermeester descendants run through Ann Borelli; the Sucher children remain privacy-withheld.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf",
+    "dejong"
+   ],
+   "people": [
+    "lorenzo-dykgraaf",
+    "bernard-dykgraaf-1943",
+    "henry-c-dijkgraaf",
+    "john-martin-boermeester"
+   ],
+   "person": "bernard-dykgraaf-1943"
   }
  ]
 }

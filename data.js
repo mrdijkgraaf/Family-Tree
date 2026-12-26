@@ -2830,23 +2830,23 @@ window.FAMILY_DATA = {
   {
    "id": "john-martin-boermeester",
    "name": "John Martin Boermeester",
-   "birth": "1910",
-   "death": "2007",
+   "birth": "1910-07-16",
+   "death": "2007-10-31",
    "birthPlace": null,
-   "deathPlace": null,
-   "occ": null,
+   "deathPlace": "Mount Pleasant, South Carolina, USA (buried Newton, Massachusetts)",
+   "occ": "actuaris John Hancock; US Navy Operations Research Group / John Hancock actuary; US Navy Operations Research Group",
    "father": "martin-boermeester",
    "mother": "anna-maria-helena-noordholland",
    "spouse": null,
    "branch": "dejong",
-   "confidence": "Possible",
-   "noteNL": "Waarschijnlijke zoon van Martin en Anna in Massachusetts; ouderschap niet akte-bewezen. Martin (1916-2000) blijft ongekoppeld.",
-   "noteEN": "Probable son of Martin and Anna in Massachusetts; parentage not record-proven. Martin (1916-2000) remains unlinked.",
-   "occNL": null,
-   "occEN": null,
-   "occCategory": "unknown",
-   "occConfidence": "Unknown",
-   "occSource": "No occupation in sources read; not inferred."
+   "confidence": "Probable",
+   "noteNL": "Waarschijnlijke zoon van Martin en Anna in Massachusetts; ouderschap niet akte-bewezen. Martin (1916-2000) blijft ongekoppeld. Dartmouth '31; twee dochters; dochter gehuwd Raymond F. Borelli (WWII-register). Echtgenote Marion Graham (1912-1999), begraven Newton.",
+   "noteEN": "Probable son of Martin and Anna in Massachusetts; parentage not record-proven. Martin (1916-2000) remains unlinked. Dartmouth '31; two daughters; a daughter married Raymond F. Borelli (WWII Registry). Wife Marion Graham (1912-1999), buried Newton.",
+   "occNL": "actuaris John Hancock; US Navy Operations Research Group",
+   "occEN": "John Hancock actuary; US Navy Operations Research Group",
+   "occCategory": "finance",
+   "occConfidence": "Probable",
+   "occSource": "Dartmouth Alumni Magazine / WWII Memorial Registry, read 26 Dec 2026."
   },
   {
    "id": "johannes-frederik-theodorus-reekers",
@@ -13952,8 +13952,8 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "dijkgraaf",
    "confidence": "Probable",
-   "noteNL": "In Amerika geboren zoon van emigrant Jacob Dijkgraaf.",
-   "noteEN": "American-born son of emigrant Jacob Dijkgraaf.",
+   "noteNL": "In Amerika geboren zoon van emigrant Jacob Dijkgraaf. Samengestelde boom: echtgenote en twee kinderen privacy-afgeschermd; geen overlijdensbericht gevonden, geen huidige NYC-tak aangetoond.",
+   "noteEN": "American-born son of emigrant Jacob Dijkgraaf. Compiled tree: wife and two children privacy-withheld; no obituary found, no present-day NYC branch established.",
    "occNL": "werknemer SP&S Railway",
    "occEN": "SP&S Railway employee",
    "occCategory": "transport",
@@ -19867,6 +19867,27 @@ window.FAMILY_DATA = {
    "occCategory": "unknown",
    "occConfidence": "Probable",
    "occSource": "research-daughter-vangelder.md / research-daughter-aryaentge.md 26 Dec 2026"
+  },
+  {
+   "id": "bernard-dykgraaf-1943",
+   "name": "Bernard Dykgraaf",
+   "birth": "1943-02-25",
+   "death": "2025-01-12",
+   "birthPlace": "Vreeland",
+   "deathPlace": "Watsonville, California, USA",
+   "occ": null,
+   "father": "job-dijkgraaf-1908",
+   "mother": "catharina-wilhelmina-racke",
+   "spouse": null,
+   "branch": "dijkgraaf",
+   "confidence": "Probable",
+   "noteNL": "Zoon van Job en 'Miep' Dykgraaf, broer van Henry; overleed Watsonville 12 jan 2025. Rouwadvertentie noemt kinderen en zussen Ina, Ellie en Joke; woonplaatsen nabestaanden niet vermeld. Moeder als Catharina Wilhelmina Racké Waarschijnlijk, niet door advertentie alleen bewezen.",
+   "noteEN": "Son of Job and 'Miep' Dykgraaf, brother of Henry; died Watsonville 12 Jan 2025. Obituary names children and sisters Ina, Ellie and Joke; survivors' residences not stated. Mother as Catharina Wilhelmina Racké Probable, not proven by obituary alone.",
+   "occNL": null,
+   "occEN": null,
+   "occCategory": "unknown",
+   "occConfidence": "Unknown",
+   "occSource": "No occupation in obituary read; not inferred."
   },
   {
    "id": "antonia-florijn-tonnie",
@@ -30605,6 +30626,14 @@ window.FAMILY_DATA = {
    "en": "South Holland tree (tree_id=8, 3,557 people, updated 19 Mar 2025) compared page by page 26 Dec 2026: 13 early new people, exact dates for cousins, Berkhout/Voogt collaterals; no akte citations on the pages, so compiled/Probable (pre-1650 Possible). Privacy-withheld children noted as counts only. SVP leads: Brielle marriage akte 1846 no.29, marriage akte 1888 akte 33, birth akte 1858 no.110 (toegang 358 inv.62).",
    "confidence": "Probable",
    "url": "https://www.dijkgraaf.org/humo-gen/tree_index/8/"
+  },
+  {
+   "titleNL": "Amerikaanse nazaten — rouwadvertenties/openbare bronnen",
+   "titleEN": "US descendants — obituaries/public records check",
+   "nl": "Controle 26 dec 2026: Bernard Dykgraaf rouwadvertentie Watsonville 2025; Lorenzo/Jacob Washington-Oregon; Boermeester Newton/Dartmouth/WWII-register/Borelli 2025; Sucher South Bend-minuten en SSA-index. Levenden alleen genoemd waar rouwadvertentie hen noemt; geen contactgegevens. Rapport research/research-us-descendants.md.",
+   "en": "Check 26 Dec 2026: Bernard Dykgraaf Watsonville obituary 2025; Lorenzo/Jacob Washington-Oregon; Boermeester Newton/Dartmouth/WWII Registry/Borelli 2025; Sucher South Bend minutes and SSA index. Living people named only where an obituary named them; no contact details. Report research/research-us-descendants.md.",
+   "confidence": "Probable",
+   "url": "https://www.avemariamemorialchapel.com/obituaries/bernard-dykgraaf"
   }
  ],
  "stories": [
@@ -32122,6 +32151,24 @@ window.FAMILY_DATA = {
    "branches": [
     "dijkgraaf"
    ]
+  },
+  {
+   "titleNL": "Familie in New York of Californië?",
+   "titleEN": "Family in New York or California?",
+   "nl": "New York is historisch: Jacob huwde 1939 in Brooklyn, Lorenzo werd er 1940 geboren; de traceerbare familie zit daarna in Washington en Oregon, zonder aangetoonde huidige NYC-tak. Californië is echt: Jobs zoon Bernard Dykgraaf overleed 2025 in Watsonville, met kinderen en zussen Ina, Ellie en Joke in de rouwadvertentie; Henry overleed 2008 in Missouri. Boermeester-nazaten via Ann Borelli; Sucher-kinderen blijven privacy-afgeschermd.",
+   "en": "New York is historical: Jacob married in Brooklyn in 1939, Lorenzo was born there in 1940; the traceable family is afterwards in Washington and Oregon, with no present-day NYC branch established. California is real: Job's son Bernard Dykgraaf died at Watsonville in 2025, his obituary naming children and sisters Ina, Ellie and Joke; Henry died in Missouri in 2008. Boermeester descendants run through Ann Borelli; the Sucher children remain privacy-withheld.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf",
+    "dejong"
+   ],
+   "people": [
+    "lorenzo-dykgraaf",
+    "bernard-dykgraaf-1943",
+    "henry-c-dijkgraaf",
+    "john-martin-boermeester"
+   ],
+   "person": "bernard-dykgraaf-1943"
   }
  ]
 };

@@ -8028,8 +8028,8 @@
   "spouse": null,
   "branch": "dijkgraaf",
   "confidence": "Probable",
-  "noteNL": "In Amerika geboren zoon van emigrant Jacob Dijkgraaf.",
-  "noteEN": "American-born son of emigrant Jacob Dijkgraaf.",
+  "noteNL": "In Amerika geboren zoon van emigrant Jacob Dijkgraaf. Samengestelde boom: echtgenote en twee kinderen privacy-afgeschermd; geen overlijdensbericht gevonden, geen huidige NYC-tak aangetoond.",
+  "noteEN": "American-born son of emigrant Jacob Dijkgraaf. Compiled tree: wife and two children privacy-withheld; no obituary found, no present-day NYC branch established.",
   "occNL": "werknemer SP&S Railway",
   "occEN": "SP&S Railway employee",
   "occCategory": "transport",
@@ -13943,5 +13943,26 @@
   "occCategory": "unknown",
   "occConfidence": "Probable",
   "occSource": "research-daughter-vangelder.md / research-daughter-aryaentge.md 26 Dec 2026"
+ },
+ {
+  "id": "bernard-dykgraaf-1943",
+  "name": "Bernard Dykgraaf",
+  "birth": "1943-02-25",
+  "death": "2025-01-12",
+  "birthPlace": "Vreeland",
+  "deathPlace": "Watsonville, California, USA",
+  "occ": null,
+  "father": "job-dijkgraaf-1908",
+  "mother": "catharina-wilhelmina-racke",
+  "spouse": null,
+  "branch": "dijkgraaf",
+  "confidence": "Probable",
+  "noteNL": "Zoon van Job en 'Miep' Dykgraaf, broer van Henry; overleed Watsonville 12 jan 2025. Rouwadvertentie noemt kinderen en zussen Ina, Ellie en Joke; woonplaatsen nabestaanden niet vermeld. Moeder als Catharina Wilhelmina Racké Waarschijnlijk, niet door advertentie alleen bewezen.",
+  "noteEN": "Son of Job and 'Miep' Dykgraaf, brother of Henry; died Watsonville 12 Jan 2025. Obituary names children and sisters Ina, Ellie and Joke; survivors' residences not stated. Mother as Catharina Wilhelmina Racké Probable, not proven by obituary alone.",
+  "occNL": null,
+  "occEN": null,
+  "occCategory": "unknown",
+  "occConfidence": "Unknown",
+  "occSource": "No occupation in obituary read; not inferred."
  }
 ]
