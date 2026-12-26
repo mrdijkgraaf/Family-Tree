@@ -1,0 +1,1270 @@
+{
+ "teunis-dijkgraaf-1889": {
+  "name": "Teunis Dijkgraaf",
+  "found": 163,
+  "hits": [
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Overledene",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 12,
+     "month": 10,
+     "year": 1969
+    },
+    "eventplace": [
+     "Culemborg"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:18CF5C98-C6B4-45AF-B1E8-E4D14FF1006A"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Vader",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 12,
+     "month": 10,
+     "year": 1969
+    },
+    "eventplace": [
+     "Culemborg"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:18CF5C98-C6B4-45AF-B1E8-E4D14FF1006A"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 1,
+     "month": 3,
+     "year": 1889
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E0-E1CC-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Vader",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 1,
+     "month": 3,
+     "year": 1889
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E0-E1CC-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Vader van de bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 11,
+     "month": 6,
+     "year": 1914
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E1-D75A-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 11,
+     "month": 6,
+     "year": 1914
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E1-D75A-330C-E053-050011AC1609"
+   }
+  ]
+ },
+ "aartje-koert": {
+  "name": "Aartje Koert",
+  "found": 12,
+  "hits": [
+   {
+    "personname": "Aartje Koert",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 11,
+     "month": 6,
+     "year": 1914
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E1-D75A-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Aartje Koert",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 31,
+     "month": 3,
+     "year": 1893
+    },
+    "eventplace": [
+     "Ooltgensplaat"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Goeree-Overflakkee",
+    "url": "https://www.openarchieven.nl/sgo:5F9234C5-3C18-47EE-BFAC-D54CB5CCB5F0"
+   }
+  ]
+ },
+ "teunis-dijkgraaf-1858": {
+  "name": "Teunis Dijkgraaf",
+  "found": 163,
+  "hits": [
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Overledene",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 31,
+     "month": 1,
+     "year": 1942
+    },
+    "eventplace": [
+     "Delft"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E4-7B7A-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Vader",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 31,
+     "month": 1,
+     "year": 1942
+    },
+    "eventplace": [
+     "Delft"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E4-7B7A-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Vader van de bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 7,
+     "month": 11,
+     "year": 1888
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E1-D430-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 7,
+     "month": 11,
+     "year": 1888
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E1-D430-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 11,
+     "month": 10,
+     "year": 1858
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E0-CD7C-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Teunis Dijkgraaf",
+    "relationtype": "Vader",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 11,
+     "month": 10,
+     "year": 1858
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E0-CD7C-330C-E053-050011AC1609"
+   }
+  ]
+ },
+ "jobje-van-dijk": {
+  "name": "Jobje van Dijk",
+  "found": 129,
+  "hits": [
+   {
+    "personname": "Jobje van Dijk",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 7,
+     "month": 11,
+     "year": 1888
+    },
+    "eventplace": [
+     "Brielle"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:4B7771E1-D430-330C-E053-050011AC1609"
+   },
+   {
+    "personname": "Jobje van Dijk",
+    "relationtype": "Overledene",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 30,
+     "month": 4,
+     "year": 1952
+    },
+    "eventplace": [
+     "Rijswijk"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Archief Delft",
+    "url": "https://www.openarchieven.nl/ade:621a11c6-4025-11e5-a8c7-6399e11ede81"
+   },
+   {
+    "personname": "Jobje van Dijk",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 16,
+     "month": 4,
+     "year": 1864
+    },
+    "eventplace": [
+     "Rozenburg"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Stadsarchief Rotterdam",
+    "url": "https://www.openarchieven.nl/srt:8BAB0032-04CA-4030-9FF1-42FC6E98F31F"
+   }
+  ]
+ },
+ "cornelia-van-toledo": {
+  "name": "Cornelia van Toledo",
+  "found": 275,
+  "hits": [
+   {
+    "personname": "Cornelia Antonia van Toledo",
+    "relationtype": "Moeder",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 12,
+     "month": 2,
+     "year": 1902
+    },
+    "eventplace": [
+     "Delft"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Archief Delft",
+    "url": "https://www.openarchieven.nl/ade:8f495e50-4024-11e5-bb40-cbf6474aa8c8"
+   },
+   {
+    "personname": "Cornelia Francina van Toledo",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 3,
+     "month": 9,
+     "year": 1902
+    },
+    "eventplace": [
+     "'s-Gravenhage"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Haags Gemeentearchief",
+    "url": "https://www.openarchieven.nl/hga:466BF3E1-5146-4A06-903E-F086D08D03A5"
+   },
+   {
+    "personname": "Cornelia Francina van Toledo",
+    "relationtype": "Moeder",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 25,
+     "month": 12,
+     "year": 1902
+    },
+    "eventplace": [
+     "'s-Gravenhage"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Haags Gemeentearchief",
+    "url": "https://www.openarchieven.nl/hga:4CF0631B-3DF9-4195-93CB-08780C4D7226"
+   },
+   {
+    "personname": "Cornelia Jannetje van Toledo",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1902
+    },
+    "eventplace": [
+     "Zuidland"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:516F25CC-5187-7426-E053-CA00A8C0CF1F"
+   },
+   {
+    "personname": "Cornelia Johanna van Toledo",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1902
+    },
+    "eventplace": [
+     "Zuidland"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Streekarchief Voorne-Putten",
+    "url": "https://www.openarchieven.nl/svp:516F25CC-507B-7426-E053-CA00A8C0CF1F"
+   }
+  ]
+ },
+ "henricus-jansen": {
+  "name": "Henricus Johannes Jansen",
+  "found": 929,
+  "hits": [
+   {
+    "personname": "Bernardus Henricus Johannes Jansen",
+    "relationtype": "Partner",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 4,
+     "month": 1,
+     "year": 1972
+    },
+    "eventplace": [
+     "'s-Gravenhage"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Haags Gemeentearchief",
+    "url": "https://www.openarchieven.nl/hga:0C850DE8-8C30-4F66-B3B7-0715FC56ACEF"
+   }
+  ]
+ },
+ "bep-heijster": {
+  "name": "Elizabeth Antonia Heijster",
+  "found": 6,
+  "hits": [
+   {
+    "personname": "Elizabeth Antonia Heijster",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 20,
+     "month": 3,
+     "year": 1905
+    },
+    "eventplace": [
+     "Tiel"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:BCBEA21D-81DD-4724-BD72-437D0E41948C"
+   }
+  ]
+ },
+ "johannes-cornelis-jansen": {
+  "name": "Johannes Cornelis Jansen",
+  "found": 3757,
+  "hits": [
+   {
+    "personname": "Adrianus Johannes Cornelis Maria Jansen",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 25,
+     "month": 3,
+     "year": 1938
+    },
+    "eventplace": [
+     "Ginneken"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Stadsarchief Breda",
+    "url": "https://www.openarchieven.nl/brd:d51b1f91-8152-a461-a2ec-356a9583eb0f"
+   },
+   {
+    "personname": "Anthonius Johannes Cornelis Jansen",
+    "relationtype": "Relatie",
+    "eventtype": "BS Overlijden",
+    "eventdate": {
+     "day": 5,
+     "month": 5,
+     "year": 1938
+    },
+    "eventplace": [
+     "Nieuwveen"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Erfgoed Leiden en omstreken",
+    "url": "https://www.openarchieven.nl/elo:a147be55-aaf2-89d0-a122-d8f193951621"
+   },
+   {
+    "personname": "Anthonius Johannes Cornelis Jansen",
+    "relationtype": "Relatie",
+    "eventtype": "BS Overlijden",
+    "eventdate": {
+     "day": 18,
+     "month": 5,
+     "year": 1938
+    },
+    "eventplace": [
+     "Nieuwveen"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Erfgoed Leiden en omstreken",
+    "url": "https://www.openarchieven.nl/elo:bc5e4aa2-ee90-773d-2f6c-d33a91578003"
+   },
+   {
+    "personname": "Antonius Johannes Cornelis Jansen",
+    "relationtype": "Relatie",
+    "eventtype": "BS Overlijden",
+    "eventdate": {
+     "day": 31,
+     "month": 8,
+     "year": 1938
+    },
+    "eventplace": [
+     "Nieuwveen"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Erfgoed Leiden en omstreken",
+    "url": "https://www.openarchieven.nl/elo:927a5000-b472-0f92-f99d-b325dd9c6d76"
+   }
+  ]
+ },
+ "cornelia-corn": {
+  "name": "Cornelia Johanna Corn",
+  "found": 46,
+  "hits": [
+   {
+    "personname": "Cornelia Johanna Corn",
+    "relationtype": "Overledene",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 24,
+     "month": 6,
+     "year": 1924
+    },
+    "eventplace": [
+     "Culemborg"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:8831EAD5-1EF5-46B5-B875-DA5B0FDA5B82"
+   },
+   {
+    "personname": "Cornelia Johanna Corn",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 10,
+     "month": 9,
+     "year": 1872
+    },
+    "eventplace": [
+     "Amsterdam"
+    ],
+    "sourcetype": "Overgenomen delen",
+    "archive_org": "Stadsarchief Amsterdam",
+    "url": "https://www.openarchieven.nl/saa:addbbebe-35bb-40a7-b1c0-42e4cfa66da6"
+   },
+   {
+    "personname": "Cornelia Johanna Corn",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 18,
+     "month": 9,
+     "year": 1872
+    },
+    "eventplace": [
+     "Everdingen"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:DE685027-02BF-4724-B772-829929B4E13A"
+   }
+  ]
+ },
+ "francina-valkonet": {
+  "name": "Francina Maria Valkonet",
+  "found": 19,
+  "hits": [
+   {
+    "personname": "Francina Maria Valkonet",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 22,
+     "month": 10,
+     "year": 1844
+    },
+    "eventplace": [
+     "Culemborg"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:5FF07D0A-1BCD-4DE5-BB68-80E0565353F2"
+   },
+   {
+    "personname": "Francina Maria Valkonet",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 22,
+     "month": 10,
+     "year": 1844
+    },
+    "eventplace": [
+     "Amsterdam"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Stadsarchief Amsterdam",
+    "url": "https://www.openarchieven.nl/saa:6a9ac134-99ad-4611-a953-f937fba869df"
+   },
+   {
+    "personname": "Francina Maria Valkonet",
+    "relationtype": "Overledene",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 23,
+     "month": 1,
+     "year": 1844
+    },
+    "eventplace": [
+     "Culemborg"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:FEB93424-26D5-43E8-9DEB-2776C8E5FA6E"
+   }
+  ]
+ },
+ "bernardus-florijn": {
+  "name": "Bernardus Florijn",
+  "found": 66,
+  "hits": [
+   {
+    "personname": "Bernardus Florijn",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 27,
+     "month": 6,
+     "year": 1918
+    },
+    "eventplace": [
+     "Hoorn"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:DAF15BC0-039C-4BEF-82BB-C7ABCD8AA135"
+   },
+   {
+    "personname": "Bernardus Florijn",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 11,
+     "month": 9,
+     "year": 1893
+    },
+    "eventplace": [
+     "Oude Niedorp"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Regionaal Archief Alkmaar",
+    "url": "https://www.openarchieven.nl/raa:f3c9eecb-fea0-43b8-9b14-ab97ed59509f"
+   },
+   {
+    "personname": "Bernardus Florijn",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 11,
+     "month": 9,
+     "year": 1893
+    },
+    "eventplace": [
+     "Oude Niedorp"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Regionaal Archief Alkmaar",
+    "url": "https://www.openarchieven.nl/raa:f92906b2-4ca0-cd43-0508-972934a6f75d"
+   },
+   {
+    "personname": "Johannes Bernardus Florijn",
+    "relationtype": "Vader",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 3,
+     "month": 4,
+     "year": 1918
+    },
+    "eventplace": [
+     "Groenlo"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Gelders Archief",
+    "url": "https://www.openarchieven.nl/gld:50C49C28-6081-4482-A16E-BCA381675F1E"
+   }
+  ]
+ },
+ "veronica-rusting": {
+  "name": "Veronica Catharina Rusting",
+  "found": 16,
+  "hits": [
+   {
+    "personname": "Veronica Catharina Rusting",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 17,
+     "month": 2,
+     "year": 1893
+    },
+    "eventplace": [
+     "Medemblik"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Westfries Archief",
+    "url": "https://www.openarchieven.nl/wfa:0336DA16-1A88-4198-B019-7BDC312F295A"
+   },
+   {
+    "personname": "Veronica Catharina Rusting",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 27,
+     "month": 6,
+     "year": 1918
+    },
+    "eventplace": [
+     "Hoorn"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:DAF15BC0-039C-4BEF-82BB-C7ABCD8AA135"
+   }
+  ]
+ },
+ "petrus-florijn-1855": {
+  "name": "Petrus Augustinus Florijn",
+  "found": 59,
+  "hits": [
+   {
+    "personname": "Petrus Augustinus Florijn",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 12,
+     "month": 2,
+     "year": 1855
+    },
+    "eventplace": [
+     "Ossenisse"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Zeeuws Archief",
+    "url": "https://www.openarchieven.nl/zar:3F7A888D-DAEF-47A1-8DC5-BF4DF249F7EB"
+   },
+   {
+    "personname": "Petrus Augustinus Florijn",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 19,
+     "month": 9,
+     "year": 1884
+    },
+    "eventplace": [
+     "Hoorn"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:938EE317-7F3D-48F4-B1C4-69628AF1E5A5"
+   }
+  ]
+ },
+ "teunis-rusting": {
+  "name": "Teunis Rusting",
+  "found": 98,
+  "hits": [
+   {
+    "personname": "Teunis Rusting",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 22,
+     "month": 12,
+     "year": 1856
+    },
+    "eventplace": [
+     "Spanbroek"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Westfries Archief",
+    "url": "https://www.openarchieven.nl/wfa:3EA5773F-8875-446B-B400-4ED6137E19A2"
+   },
+   {
+    "personname": "Teunis Rusting",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1856
+    },
+    "eventplace": [
+     "Utrecht"
+    ],
+    "sourcetype": "Personeelsregister",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:66CE5D2E-C4E0-2D86-E053-4701000AC26F"
+   },
+   {
+    "personname": "Teunis Rusting",
+    "relationtype": "Personeelslid",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1856
+    },
+    "eventplace": [
+     "Utrecht"
+    ],
+    "sourcetype": "Personeelsregister",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:7A28810D-DAE8-3D74-E053-4701000A7A8E"
+   },
+   {
+    "personname": "Teunis Rusting",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1856
+    },
+    "eventplace": [
+     "Utrecht"
+    ],
+    "sourcetype": "Personeelsregister",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:7543B3A4-F5E3-EE5F-E053-4701000A0028"
+   },
+   {
+    "personname": "Teunis Rusting",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 4,
+     "month": 4,
+     "year": 1883
+    },
+    "eventplace": [
+     "Spanbroek"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:B7406CF1-B7D9-4E3A-B370-E4E5111ADEAB"
+   },
+   {
+    "personname": "Teunis Rusting",
+    "relationtype": "Vader",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 6,
+     "month": 7,
+     "year": 1883
+    },
+    "eventplace": [
+     "Andijk"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Westfries Archief",
+    "url": "https://www.openarchieven.nl/wfa:BC9B0CB3-DCA8-42BA-BBD0-F1D35DBA3C0F"
+   }
+  ]
+ },
+ "aafje-koppes": {
+  "name": "Aafje Koppes",
+  "found": 94,
+  "hits": [
+   {
+    "personname": "Aafje Koppes",
+    "relationtype": "Overledene",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 14,
+     "month": 3,
+     "year": 1899
+    },
+    "eventplace": [
+     "Medemblik"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:53146C60-D320-4EF7-A099-6443349A1329"
+   },
+   {
+    "personname": "Aafje Koppes",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 12,
+     "month": 10,
+     "year": 1856
+    },
+    "eventplace": [
+     "Avenhorn"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Westfries Archief",
+    "url": "https://www.openarchieven.nl/wfa:6F0EBF65-8999-4AC2-8D2A-3073DA9B4BDE"
+   },
+   {
+    "personname": "Aafje Koppes",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 4,
+     "month": 4,
+     "year": 1883
+    },
+    "eventplace": [
+     "Spanbroek"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:B7406CF1-B7D9-4E3A-B370-E4E5111ADEAB"
+   },
+   {
+    "personname": "Aafje Koppes",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 22,
+     "month": 7,
+     "year": 1883
+    },
+    "eventplace": [
+     "Akersloot"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Regionaal Archief Alkmaar",
+    "url": "https://www.openarchieven.nl/raa:cd4c9aa2-8d66-297a-1eb2-49ba670ee6c3"
+   },
+   {
+    "personname": "Aafje Koppes",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 22,
+     "month": 7,
+     "year": 1883
+    },
+    "eventplace": [
+     "Akersloot"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Regionaal Archief Alkmaar",
+    "url": "https://www.openarchieven.nl/raa:72ed23ec-8824-4ed0-96d3-eb2893c5ca66"
+   }
+  ]
+ },
+ "jacobus-joseph-dejong": {
+  "name": "Jacobus Joseph de Jong",
+  "found": 6,
+  "hits": [
+   {
+    "personname": "Jacobus Joseph de Jong",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 6,
+     "month": 10,
+     "year": 1926
+    },
+    "eventplace": [
+     "Amsterdam"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:B8A8F280-556B-4CDF-B6B7-AD5F043945DC"
+   },
+   {
+    "personname": "Jacobus Joseph de Jong",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 10,
+     "month": 2,
+     "year": 1897
+    },
+    "eventplace": [
+     "Leiden"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Erfgoed Leiden en omstreken",
+    "url": "https://www.openarchieven.nl/elo:3f28c640-1411-08d3-331f-73eacc09c2ca"
+   }
+  ]
+ },
+ "alida-noordholland": {
+  "name": "Alida Maria Noordholland",
+  "found": 1,
+  "hits": [
+   {
+    "personname": "Alida Maria Noordholland",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 6,
+     "month": 10,
+     "year": 1926
+    },
+    "eventplace": [
+     "Amsterdam"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:B8A8F280-556B-4CDF-B6B7-AD5F043945DC"
+   }
+  ]
+ },
+ "lambertus-dejong": {
+  "name": "Lambertus de Jong",
+  "found": 2578,
+  "hits": [
+   {
+    "personname": "Adriaan Lambertus de Jong",
+    "relationtype": "Getuige",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 25,
+     "month": 2,
+     "year": 1889
+    },
+    "eventplace": [
+     "Sprang"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Langstraat Heusden Altena",
+    "url": "https://www.openarchieven.nl/sha:1f0584a9-4207-3bd3-b57b-3061a09f02f8"
+   },
+   {
+    "personname": "Adriaan Lambertus de Jong",
+    "relationtype": "Getuige",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 26,
+     "month": 3,
+     "year": 1889
+    },
+    "eventplace": [
+     "Sprang"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Langstraat Heusden Altena",
+    "url": "https://www.openarchieven.nl/sha:33097e5c-4088-1a89-81ed-5a1bc8c90c2c"
+   },
+   {
+    "personname": "Adriaan Lambertus de Jong",
+    "relationtype": "Getuige",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 23,
+     "month": 5,
+     "year": 1889
+    },
+    "eventplace": [
+     "Sprang"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Streekarchief Langstraat Heusden Altena",
+    "url": "https://www.openarchieven.nl/sha:7a772aef-89e2-5685-4961-8d565f2ecfd7"
+   },
+   {
+    "personname": "Adriaan Lambertus de Jong",
+    "relationtype": "Getuige",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 22,
+     "month": 8,
+     "year": 1889
+    },
+    "eventplace": [
+     "Sprang"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Streekarchief Langstraat Heusden Altena",
+    "url": "https://www.openarchieven.nl/sha:98586dbe-6dc6-fa41-8246-2f257d6ceab8"
+   }
+  ]
+ },
+ "elisabeth-devrind": {
+  "name": "Elisabeth de Vrind",
+  "found": 173,
+  "hits": [
+   {
+    "personname": "Elisabeth de Vrind",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 1,
+     "month": 12,
+     "year": 1858
+    },
+    "eventplace": [
+     "Leiden"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Erfgoed Leiden en omstreken",
+    "url": "https://www.openarchieven.nl/elo:15d8869f-cd91-400f-0626-d6ffde6ada2f"
+   }
+  ]
+ },
+ "cornelis-noordholland": {
+  "name": "Cornelis Noordholland",
+  "found": 61,
+  "hits": [
+   {
+    "personname": "Cornelis Noordholland",
+    "relationtype": "Bruidegom",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 19,
+     "month": 8,
+     "year": 1874
+    },
+    "eventplace": [
+     "Haarlem"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:0A3C7A7C-00AC-41EE-B173-A65826FB3A39"
+   },
+   {
+    "personname": "Cornelis Noordholland",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1840
+    },
+    "eventplace": [
+     "Utrecht"
+    ],
+    "sourcetype": "Personeelsregister",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:66BFBBA8-07C8-FC0A-E053-4701000A90FF"
+   },
+   {
+    "personname": "Cornelis Noordholland",
+    "relationtype": "Personeelslid",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1840
+    },
+    "eventplace": [
+     "Utrecht"
+    ],
+    "sourcetype": "Personeelsregister",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:7A28810D-BF79-3D74-E053-4701000A7A8E"
+   },
+   {
+    "personname": "Cornelis Noordholland",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 1,
+     "month": 8,
+     "year": 1840
+    },
+    "eventplace": [
+     "Uithoorn"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:7C237BCD-8E45-4172-A9BC-59238BF8E99D"
+   }
+  ]
+ },
+ "dorothea-heiligers": {
+  "name": "Dorothea Heiligers",
+  "found": 66,
+  "hits": [
+   {
+    "personname": "Dorothea Heiligers",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 19,
+     "month": 8,
+     "year": 1874
+    },
+    "eventplace": [
+     "Haarlem"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:0A3C7A7C-00AC-41EE-B173-A65826FB3A39"
+   },
+   {
+    "personname": "Dorothea Heiligers",
+    "relationtype": "Kind",
+    "eventtype": "Geboorte",
+    "eventdate": {
+     "day": 27,
+     "month": 7,
+     "year": 1849
+    },
+    "eventplace": [
+     "Haarlem"
+    ],
+    "sourcetype": "BS Geboorte",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:8198236F-C804-4BC6-A9E5-63E9440CAE4A"
+   },
+   {
+    "personname": "Dorothea Heiligers",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "year": 1849
+    },
+    "eventplace": [
+     "Haarlem"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Noord-Hollands Archief",
+    "url": "https://www.openarchieven.nl/nha:ABA61A02-C44F-48D0-99A7-A76FA760AC75"
+   },
+   {
+    "personname": "Dorothea Heiligers",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 27,
+     "month": 7,
+     "year": 1849
+    },
+    "eventplace": [
+     "Amsterdam"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Stadsarchief Amsterdam",
+    "url": "https://www.openarchieven.nl/saa:b332581a-0484-4c3d-a7d6-70da1fe6fce6"
+   },
+   {
+    "personname": "Dorothea Heiligers",
+    "relationtype": "Geregistreerde",
+    "eventtype": "Registratie",
+    "eventdate": {
+     "day": 27,
+     "month": 7,
+     "year": 1849
+    },
+    "eventplace": [
+     "Amsterdam"
+    ],
+    "sourcetype": "Bevolkingsregister",
+    "archive_org": "Stadsarchief Amsterdam",
+    "url": "https://www.openarchieven.nl/saa:bc650b5d-05a6-4277-98e9-0bbe1f43ebc4"
+   },
+   {
+    "personname": "Maria Dorothea Heiligers",
+    "relationtype": "Moeder",
+    "eventtype": "Overlijden",
+    "eventdate": {
+     "day": 18,
+     "month": 7,
+     "year": 1849
+    },
+    "eventplace": [
+     "Utrecht"
+    ],
+    "sourcetype": "BS Overlijden",
+    "archive_org": "Het Utrechts Archief",
+    "url": "https://www.openarchieven.nl/hua:F2C01EBD-87B6-4B03-AC03-FA50380BED7D"
+   }
+  ]
+ },
+ "augusta-herreur": {
+  "name": "Augusta Maria Allegonda Herreur",
+  "found": 7,
+  "hits": [
+   {
+    "personname": "Augusta Maria Allegonda Herreur",
+    "relationtype": "Bruid",
+    "eventtype": "Huwelijk",
+    "eventdate": {
+     "day": 31,
+     "month": 8,
+     "year": 1887
+    },
+    "eventplace": [
+     "Leiden"
+    ],
+    "sourcetype": "BS Huwelijk",
+    "archive_org": "Erfgoed Leiden en omstreken",
+    "url": "https://www.openarchieven.nl/elo:1f129583-f02c-84a9-25e5-ceee7f8da0b0"
+   }
+  ]
+ }
+}

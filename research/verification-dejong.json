@@ -1,0 +1,643 @@
+{
+  "title": "Primary-record verification, de Jong/Noordholland branch",
+  "date": "2026-12-26",
+  "scope": "Seven Probable couples in main-merged/data-dejong.json",
+  "method": "Open Archieven API name censuses + indexed-act pages (ELO, SAA, NHA, HUA) fetched 2026-12-26; WieWasWie via cited detail links only. No original scan read this round, so no Confirmed upgrades. ELO record pages returned HTTP 403 to text fetch; a 429 rate limit then stopped further fetching. Negatives are scoped to the named censuses; absence in an index is not absence in the register.",
+  "constraints_observed": [
+    "no paid sources",
+    "no contact",
+    "nothing published",
+    "site data not edited"
+  ],
+  "confidence_scale": {
+    "Probable-high (index)": "archive index of a primary act naming person/parents",
+    "Probable": "converging index/compiled evidence",
+    "Possible": "compiled lead only",
+    "Unknown": "not found"
+  },
+  "couples": [
+    {
+      "couple": "Jacobus Joseph de Jong x Alida Maria Noordholland",
+      "site_ids": [
+        "jacobus-joseph-de-jong-1897",
+        "alida-maria-noordholland"
+      ],
+      "marriage": {
+        "date": "1926-10-06",
+        "place": "Amsterdam",
+        "confidence": "Probable-high (index)",
+        "ref": "NHA archief 358.6 inv.2917 akte Reg.8F fol.11",
+        "url": "https://www.openarchieven.nl/nha:B8A8F280-556B-4CDF-B6B7-AD5F043945DC",
+        "note": "Index names groom, bride and all four parents; index-verifies both parentages. Huwelijksbijlagen 1926 reg.8F range NHA inv.3837-3840 uninspected."
+      },
+      "persons": [
+        {
+          "id": "jacobus-joseph-de-jong-1897",
+          "birth": {
+            "date": "1897-02-10",
+            "place": "Leiden",
+            "confidence": "Probable-high (index)",
+            "ref": "ELO BS Geboorte, mother Augusta Maria Allegonda Herreur, akte number not in API excerpt",
+            "url": "https://www.openarchieven.nl/elo:3f28c640-1411-08d3-331f-73eacc09c2ca"
+          },
+          "death": {
+            "date": "1971-04-13",
+            "place": "Brunssum (buried Leeuwen/Roermond)",
+            "confidence": "Probable",
+            "basis": "Wijers kwartierstaat + Graftombe grave transcription; OA census 'Jacobus Joseph de Jong' 6 hits, 3 ours, no death hit"
+          },
+          "occupation": {
+            "value": "behanger",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Jacobus Cornelis de Jong",
+            "mother": "Augusta Maria Allegonda Herreur",
+            "confidence": "Probable-high (index)",
+            "basis": "1926 marriage index + 1897 birth index"
+          },
+          "extra_refs": [
+            {
+              "what": "SAA Militieregisters",
+              "url": "https://www.openarchieven.nl/saa:98533454-f6b6-56a3-e053-b784100ade19"
+            }
+          ]
+        },
+        {
+          "id": "alida-maria-noordholland",
+          "birth": {
+            "date": "1892-05-01",
+            "place": "Amsterdam",
+            "confidence": "Probable",
+            "basis": "Wijers + Graftombe; OA census 1 hit only (1926 marriage), no indexed birth act"
+          },
+          "death": {
+            "date": "1974-11-26",
+            "place": "buried Leeuwen, Roermond; death place unverified",
+            "confidence": "Probable",
+            "basis": "Graftombe; Wijers '[Geulle] na 1973' stale"
+          },
+          "occupation": {
+            "value": null,
+            "confidence": "Unknown",
+            "breaker": "beroep bruid in 1926 marriage act Reg.8F fol.11; do not fill huisvrouw"
+          },
+          "parents": {
+            "father": "Cornelis Noordholland",
+            "mother": "Dorothea Heiligers",
+            "confidence": "Probable-high (index)",
+            "basis": "1926 marriage index"
+          }
+        }
+      ],
+      "conflicts": [
+        "Wijers '[Geulle] na 1973' vs Graftombe d.26 Nov 1974 buried Leeuwen: death place vs burial place to distinguish"
+      ]
+    },
+    {
+      "couple": "Jacobus Cornelis de Jong x Augusta Maria Allegonda Herreur",
+      "site_ids": [
+        "jacobus-cornelis-de-jong-1862",
+        "augusta-herreur"
+      ],
+      "marriage": {
+        "date": "1887-08-31",
+        "place": "Leiden",
+        "confidence": "Probable-high (index)",
+        "ref": "ELO archief 0516 inv.4883 akte 218; bride 23 b. Amsterdam, father NN, mother Allegonda Herreur, zonder beroep; WieWasWie detail 50374416",
+        "url": "https://www.openarchieven.nl/elo:1f129583-f02c-84a9-25e5-ceee7f8da0b0",
+        "note": "Huwelijksbijlagen lost (Bezuidenhout 1945, NA 3.330.01). Groom parents not in index excerpt in hand (ELO page 403)."
+      },
+      "persons": [
+        {
+          "id": "jacobus-cornelis-de-jong-1862",
+          "birth": {
+            "date": "c.1861/62",
+            "place": "Leiden (compiled)",
+            "confidence": "Probable",
+            "basis": "age 27 at son's birth registration 28 Jan 1889; age 58 schoenmaker Amsterdam witness 10 Jun 1920; site '1862' compiled only"
+          },
+          "death": {
+            "date": null,
+            "confidence": "Unknown",
+            "basis": "alive 1920; named father 1926/1928, living/deceased unstated in excerpts"
+          },
+          "occupation": {
+            "value": "schoenmaker",
+            "confidence": "Probable-high (index)"
+          },
+          "parents": {
+            "father": "Lambertus de Jong",
+            "mother": "Elisabeth de Vrind",
+            "confidence": "Probable",
+            "basis": "humanitarisme.nl compiled; 1887 act full text outstanding"
+          }
+        },
+        {
+          "id": "augusta-herreur",
+          "birth": {
+            "date": "1864-01-26",
+            "place": "Amsterdam",
+            "confidence": "Probable (index)",
+            "ref": "SAA Bevolkingsregister archief 5000 deel 872 p.2657, Karthuizersstraat buurt PP no.181, RK, same page as mother",
+            "url": "https://www.openarchieven.nl/saa:44b1a3b2-bdab-4d95-a11d-596b6cfbf9f9",
+            "note": "Site has year only; civil birth akte sought SAA 5009 inv.600 (deduced). OA census 'Augusta Herruer' 1 hit; 'Augusta Herreur' 7 hits all mother roles."
+          },
+          "death": {
+            "date": null,
+            "confidence": "Unknown"
+          },
+          "occupation": {
+            "value": "zonder beroep (1887)",
+            "confidence": "Probable-high (index)"
+          },
+          "parents": {
+            "father": null,
+            "mother": "Hillegonda/Allegonda Herruer (Leiden 11 Mar 1838 - Leiden 20 Nov 1910)",
+            "confidence": "Probable-high (index chain)",
+            "mother_refs": [
+              "birth ELO 0516/4699 akte 363 elo:babfd5b2-80e7-7f72-55cb-7b22e65a3760, parents Pierre Herruer schoenmaker x Catharina Hubertus",
+              "SAA 5000/872 p.2657 saa:601b3251-d734-42a2-8af5-efdcefe542ad",
+              "death ELO 0516/5031 akte 801 elo:d953ca95-8c84-6a71-7454-70fb69a916c1 age 72"
+            ],
+            "grandparents": "Pieter/Pierre Herour (bapt. Leiden Pieterskerk 29 Dec 1799, d. Leiden 5 Jan 1858 ELO 0516/4979 akte 14) x Catharina Kramp/Hubertus (b. Leiden 19 Jan 1805, m. Leiden 23 Oct 1828 ELO 0516/4819 akte 198, father NN)"
+          }
+        }
+      ],
+      "children_indexed": [
+        {
+          "name": "Lambertus Jacobus Antonius de Jong",
+          "birth": "1889-01-26 Leiden",
+          "ref": "ELO 0516/4754 akte 113",
+          "url": "https://www.openarchieven.nl/elo:797a79dc-98b4-1483-ab46-c89fb514e155",
+          "note": "witnesses father 27 schoenmaker, Martinus Laurentius Herreur 38 sigarenmaker (maternal uncle), Theodorus Hubertus van Schooten 29 stoffeerder"
+        },
+        {
+          "name": "Jacobus Joseph de Jong",
+          "birth": "1897-02-10 Leiden",
+          "url": "https://www.openarchieven.nl/elo:3f28c640-1411-08d3-331f-73eacc09c2ca"
+        },
+        {
+          "name": "Maria Elisabeth de Jong (compiled b.1900)",
+          "note": "Augusta indexed mother of bride Amsterdam 19 Dec 1928, nha:260AC0EC-63FD-49B1-81F0-6D4B24E91252; bride identity not verified this round"
+        }
+      ],
+      "conflicts": [
+        "Hillegonda birth 11 Mar 1838 (birth/death acts, age 72 in 1910) vs Leiden population registers 11 Mar 1842: same woman, year understated",
+        "Augusta is granddaughter, not daughter, of Pieter x Catharina; do not merge Hillegonda b.1838 with niece Hillegonda b. Leiden 10 Mar 1864 d.24 Jul 1911 (ELO 0516/5032 akte 528)"
+      ]
+    },
+    {
+      "couple": "Lambertus de Jong x Elisabeth de Vrind",
+      "site_ids": [
+        "lambertus-de-jong-1835",
+        "elisabeth-de-vrind"
+      ],
+      "marriage": {
+        "date": "1858-12-01",
+        "place": "Leiden",
+        "confidence": "Probable-high (index)",
+        "ref": "Elisabeth Clavan indexed mother of the bride; akte number not in excerpt",
+        "url": "https://www.openarchieven.nl/elo:15d8869f-cd91-400f-0626-d6ffde6ada2f"
+      },
+      "persons": [
+        {
+          "id": "lambertus-de-jong-1835",
+          "birth": {
+            "date": "1835-05-20",
+            "place": "Leiden",
+            "confidence": "Probable",
+            "basis": "Scharleman compiled, no act retrieved"
+          },
+          "death": {
+            "date": "1889-11-26",
+            "place": "Leiderdorp",
+            "confidence": "Probable-high (index)",
+            "ref": "BS Overlijden, father Jacobus Filippus de Jong named",
+            "url": "https://www.openarchieven.nl/elo:3a0651f5-c06e-2e40-c43a-00607ea4dfde"
+          },
+          "occupation": {
+            "value": "broodbakker",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Jacobus Filippus de Jong",
+            "mother": "Hendrika Figelet",
+            "confidence": "Probable",
+            "basis": "father index-named at 1889 death; mother compiled"
+          },
+          "remarriage": {
+            "date": "1865-11-15",
+            "place": "Leiden",
+            "spouse": "Maria Cornelia Duijkers b.29 Nov 1835",
+            "confidence": "Probable",
+            "basis": "compiled only; act not retrieved"
+          }
+        },
+        {
+          "id": "elisabeth-de-vrind",
+          "birth": {
+            "date": "1836-04-03",
+            "place": "Leiden",
+            "confidence": "Probable-high (index)",
+            "ref": "mother Elisabeth Clavan",
+            "url": "https://www.openarchieven.nl/elo:c21adf7b-f188-b8d5-0b20-e272b607d7a5"
+          },
+          "death": {
+            "date": "1865-08-22",
+            "place": "Leiden",
+            "confidence": "Probable-high (index)",
+            "ref": "mother Elisabeth Clavan named",
+            "url": "https://www.openarchieven.nl/elo:b6ca3fcb-3f2f-2527-2a26-acd4883f8bee"
+          },
+          "occupation": {
+            "value": null,
+            "confidence": "Unknown",
+            "breaker": "beroep bruid in 1858 marriage act"
+          },
+          "parents": {
+            "father": "Abraham de Vrind",
+            "mother": "Elisabeth Clavan",
+            "confidence": "Probable",
+            "basis": "mother index-named at birth/marriage/death; father compiled"
+          },
+          "extra_refs": [
+            {
+              "what": "Leiden bevolkingsregister 1854-61 RK, ELO 0516 inv.1148 fol.263",
+              "url": "https://www.openarchieven.nl/elo:dcffb65d-179b-ec04-d9c6-fab7d04ca9a2"
+            }
+          ]
+        }
+      ],
+      "conflicts": [
+        "Lambertus death place Leiderdorp (index, Scharleman) vs Leiden (humanitarisme): index stands",
+        "Do-not-merge: Jacobus Filippus de Jong father Leiderdorp 27 Dec 1852 and father of bride Leiderdorp 20 Jul 1882 is a younger namesake, not the 1801-1842 man; Haarlem/Leiden notarial Lambertus de Jong koopman is a different man"
+      ]
+    },
+    {
+      "couple": "Abraham de Vrind x Elisabeth Clavan/Clavant",
+      "site_ids": [
+        "abraham-de-vrind-1805",
+        "elisabeth-clavan"
+      ],
+      "marriage": {
+        "date": "1829-12-10",
+        "place": "Leiden",
+        "confidence": "Probable",
+        "ref": "akte 234, opperman x spinster (transcribed in prior research; full text unretrieved)",
+        "note": "Index split: her own marriage/death indexed under Clavant, mother roles under Clavan; Clavan-only search is a false negative. OA census 'Elisabeth Clavan' 37 hits."
+      },
+      "persons": [
+        {
+          "id": "abraham-de-vrind-1805",
+          "birth": {
+            "date": "bapt. 1805-06-17",
+            "place": "Leiden",
+            "confidence": "Probable",
+            "ref": "probable register ELO 1004 inv.303 (RK Utrechtse Veer); entry/godparents unread; baptism not birth"
+          },
+          "death": {
+            "date": "1877-08-09",
+            "place": "Leiden",
+            "confidence": "Probable",
+            "basis": "compiled age 72; no indexed hit isolated in 271-hit census; remarriage 1864 Anna Maria Huig compiled"
+          },
+          "occupation": {
+            "value": "opperman/metselaar",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Abraham de Vriendt (bapt. 14 Sep 1769, buried Leiden 27 Jun 1836)",
+            "mother": "Maria Klaassen (bapt. Leiden 30 Jan 1768, d. Leiden 11 Feb 1829)",
+            "confidence": "Probable",
+            "basis": "m. Leiden 8 Aug 1795; sister Maria bapt. 15 Jun 1802 inv.303 is this couple's daughter, not first wife Elisabeth Aalbertse buried 1793"
+          }
+        },
+        {
+          "id": "elisabeth-clavan",
+          "birth": {
+            "date": "bapt. 1805-04-29",
+            "place": "Leiden RK St-Jorissteeg",
+            "confidence": "Probable",
+            "ref": "ELO archief 1004 inv.297, dau. Jacobus Clavant x Jannetje Aardrijk; baptism not birth"
+          },
+          "death": {
+            "date": "1864-05-17",
+            "place": "Leiden",
+            "confidence": "Probable",
+            "ref": "akte 532, wife of Abraham de Vriend (compiled/register-cited)"
+          },
+          "occupation": {
+            "value": "spinster (1829)",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Jacobus Clavant (bapt. Leiden 18 Jan 1769 ELO 1004 inv.300, d. Leiden 2 Jan 1834 ELO 0516/4955 akte 6)",
+            "mother": "Jannetje/Joanna Aardrijk (bapt. Leiden 23 Apr 1766 ELO 1004 inv.296, d. Leiden 8 Nov 1832 ELO 0516/4953 akte 1248)",
+            "confidence": "Probable",
+            "basis": "m. Leiden 25 Jun 1791, ELO 1004/210 f.O-124 and 1004/295 f.515; Jannetje's mother Maria Smit, not Sjardijn"
+          }
+        }
+      ],
+      "children_mother_indexed": [
+        {
+          "birth": "1830-03-10 Leiden",
+          "name": "Maria",
+          "url": "https://www.openarchieven.nl/elo:d3e4891c-992e-682c-6104-d2ef6a2cae07"
+        },
+        {
+          "birth": "1836-04-03 Leiden",
+          "name": "Elisabeth",
+          "url": "https://www.openarchieven.nl/elo:c21adf7b-f188-b8d5-0b20-e272b607d7a5"
+        },
+        {
+          "birth": "1838-10-24 Leiden",
+          "name": "Abraham",
+          "url": "https://www.openarchieven.nl/elo:a92c12e4-08f0-b69d-03c2-d9a840e82aaf"
+        },
+        {
+          "birth": "1841-07-05 Leiden",
+          "name": "Wilhelmus",
+          "url": "https://www.openarchieven.nl/elo:d9baca01-d16b-b608-a931-b7405648ba14"
+        }
+      ],
+      "conflicts": [
+        "Do-not-merge: Elisabeth Clavan bapt. Leiden 4 Nov 1789 (elo:971f8391-f641-c9c2-0af7-2f93ae567c19) and Leiden mother-of-child hits 1820/1822 predate this marriage: at least one older namesake"
+      ]
+    },
+    {
+      "couple": "Jacobus Filippus de Jong x Hendrika/Henrica Figelet",
+      "site_ids": [
+        "jacobus-filippus-de-jong",
+        "hendrika-figelet"
+      ],
+      "marriage": {
+        "date": "1823-09-18",
+        "place": "Leiden",
+        "confidence": "Probable-high (index)",
+        "ref": "ELO 0516 inv.4814 akte 169; duplicate rzh:532b8f04-7248-439c-bae6-70caca8b763e; his parents present/consenting, Philippus pot dealer Delft, Catharina Bees pot dealer Leiden; military consent 21 Aug 1823 class 1820 nr.482",
+        "url": "https://www.openarchieven.nl/elo:0a2029f6-65de-8a1f-b965-a66bce996549"
+      },
+      "persons": [
+        {
+          "id": "jacobus-filippus-de-jong",
+          "birth": {
+            "date": "bapt. 1801-07-26",
+            "place": "Amsterdam Mozes- en Aäronkerk",
+            "confidence": "Probable-high (index)",
+            "ref": "SAA archief 5001 inv.314 p.62 f.31v nr.4; sponsors Jacobus Merts, Anna Maria Kalf",
+            "url": "https://www.openarchieven.nl/saa:24e16aeb-23e2-48ed-8e67-44385b42a5bd",
+            "note": "baptism not birth; birth date Unknown"
+          },
+          "death": {
+            "date": "1842-12-10",
+            "place": "Leiden",
+            "confidence": "Probable-high (index)",
+            "ref": "ELO 0516/4963 akte 1167, metselaar",
+            "url": "https://www.openarchieven.nl/elo:8c695d55-c3d1-f749-8c6d-baed56d5dfce"
+          },
+          "occupation": {
+            "value": "koopman in potten (1823); metselaar (1842)",
+            "confidence": "Probable-high (index)"
+          },
+          "parents": {
+            "father": "Philippus de Jong",
+            "mother": "Catharina Bees",
+            "confidence": "Probable-high (index)",
+            "basis": "baptism/marriage/death indexes agree; their marriage/origins/deaths Unknown; OA census 'Catharina Bees' 13 hits, 3 ours; 'Bees' spelling Probable"
+          }
+        },
+        {
+          "id": "hendrika-figelet",
+          "birth": {
+            "date": "bapt. 1801-03-26 (index) / 1802-03-26 (marriage act)",
+            "place": "Leiden RK Bakkersteeg",
+            "confidence": "Probable (index, conflicted)",
+            "ref": "ELO archief 1004 inv.294; witnesses Franciscus Hermanus Figelet + Catharina Figelet",
+            "url": "https://www.openarchieven.nl/elo:bd1d3e37-b719-9f13-7771-725f87ff8762",
+            "note": "OA census 'Henrica Figelet' 3 hits only; no 1802 baptism indexed"
+          },
+          "death": {
+            "date": null,
+            "confidence": "Unknown"
+          },
+          "occupation": {
+            "value": "naaister",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Bartholomeus Friolet/Figelet (bapt. Leiden 8 Mar 1775, d. Leiderdorp 22 Feb 1846 akte 7)",
+            "mother": "Johanna Maria van der Laar (bapt. Leiden 8 Sep 1777)",
+            "confidence": "Probable",
+            "basis": "marriage act + Friolet reconstruction without archival refs; m. Leiden 10 Feb 1798, ondertrouw 19 Jan 1798"
+          }
+        }
+      ],
+      "conflicts": [
+        "His date: baptism 26 Jul 1801 vs marriage act 26 Aug 1801",
+        "Her year: baptism index 26 Mar 1801 vs marriage act 26 Mar 1802 vs brother Hermanus bapt. 8 May 1801 (impossible full sibling if 1801); reading ELO 1004 inv.294 decides"
+      ]
+    },
+    {
+      "couple": "Klaas (Nicolaas) Noordholland x Elisabeth(a) van Leeuwen",
+      "site_ids": [
+        "klaas-noordholland",
+        "elisabeth-van-leeuwen"
+      ],
+      "marriage": {
+        "date": "1834-05-09",
+        "place": "Mijdrecht",
+        "confidence": "Probable-high (index)",
+        "ref": "HUA archief 481 inv.901-06 akte 11; Klaas 31 b. Noorden, Elisabetha 30 b. Aalsmeer, both parent pairs named",
+        "url": "https://www.openarchieven.nl/hua:D34B8CD6-E247-4352-A7C2-04F145858A91"
+      },
+      "persons": [
+        {
+          "id": "klaas-noordholland",
+          "birth": {
+            "date": "c.1802/03; claimed bapt. Noorden 1802-12-29 unverified",
+            "confidence": "Probable (year) / Possible (exact day)",
+            "basis": "ages at marriage/death; no baptism index hit; volume NA 3.04.16.095 Noorden RK doopboek 31.II 1782-1811"
+          },
+          "death": {
+            "date": "1874-04-26",
+            "place": "Uithoorn",
+            "confidence": "Probable-high (index)",
+            "ref": "NHA 358.124 inv.31874 akte 17, age 71 b. Noorden, partner Elisabeth van Leeuwen",
+            "url": "https://www.openarchieven.nl/nha:F9A1D792-9928-410F-9B26-38D0C8E453B4"
+          },
+          "occupation": {
+            "value": "boerenarbeider (compiled); workman as informant 1847",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Cornelis Dirkse Noordholland",
+            "mother": "Jacoba van der Wanssem",
+            "confidence": "Probable-high (index)",
+            "basis": "1834 marriage index; mother also Joanna Jacoba/Anna van der Wans in brothers' acts, one woman vs remarriage Unknown"
+          }
+        },
+        {
+          "id": "elisabeth-van-leeuwen",
+          "birth": {
+            "date": "c.1803/04; claimed bapt. Aalsmeer 1804-05-07 unverified",
+            "confidence": "Probable (year) / Possible (exact day)",
+            "basis": "ages; OA census 'Elisabetha van Leeuwen' 42 hits, ours only 1834 marriage; volume Aalsmeer Oud-Katholiek doopboek inv.10 1730-1811"
+          },
+          "death": {
+            "date": "1863-02-11",
+            "place": "Uithoorn",
+            "confidence": "Probable-high (index)",
+            "ref": "partner Nicolaas Noordholland",
+            "url": "https://www.openarchieven.nl/nha:569E974C-90E4-4AE7-A6E6-DA9D58187D5C"
+          },
+          "occupation": {
+            "value": "boerenmeid (compiled)",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Cornelis van Leeuwen (recorded b.13 Nov 1772, d. Leimuiden 14 Oct 1857 age 84, ELO 123.1.16 deel 62 akte 38, parents Thomas van Leeuwen x Lijsje Bitter)",
+            "mother": "Aaltje Blom (alive 20 May 1849 age 76 Kalslagen, dead by Oct 1857)",
+            "confidence": "Probable-high (index)",
+            "basis": "1834 marriage index + brother Adrianus death act ELO 122.1.01 deel 3 akte 3 (Klaas informant, aangehuwd broer)"
+          }
+        }
+      ],
+      "children_indexed": [
+        {
+          "birth": "1835-11-14 Mijdrecht",
+          "url": "https://www.openarchieven.nl/hua:1EFB1081-680D-4E8B-82B2-56CB763704B9",
+          "note": "name not in API excerpt"
+        },
+        {
+          "birth": "1838-08-30 Uithoorn",
+          "url": "https://www.openarchieven.nl/nha:C3B3E038-9A09-449A-83A8-09A789C6E49D",
+          "note": "name not in API excerpt"
+        },
+        {
+          "birth": "1840-08-01 Uithoorn",
+          "name": "Cornelis",
+          "url": "https://www.openarchieven.nl/nha:7C237BCD-8E45-4172-A9BC-59238BF8E99D"
+        },
+        {
+          "birth": "1843-08-16 Uithoorn",
+          "url": "https://www.openarchieven.nl/nha:EFA1DA03-32CA-4B9D-9ECE-6E752D956A91",
+          "note": "name not in API excerpt"
+        },
+        {
+          "birth": "1849-08-15 Uithoorn",
+          "name": "Adri (Adrien)",
+          "basis": "family/Zouavenmuseum; no indexed birth act isolated"
+        },
+        {
+          "death": "1838-06-06 Uithoorn",
+          "url": "https://www.openarchieven.nl/nha:1C015C4F-9E2E-4F00-A555-C193276D26C9"
+        },
+        {
+          "death": "1854-02-27 Uithoorn",
+          "url": "https://www.openarchieven.nl/nha:8A5063BF-0DA6-4294-98A2-5C6C164F1BD5"
+        },
+        {
+          "death": "1874-04-09 Uithoorn",
+          "url": "https://www.openarchieven.nl/nha:911D20C1-1C06-40FF-801E-12C104840C19"
+        }
+      ],
+      "conflicts": [
+        "Site sibship Cornelis + Adri is incomplete: indexed births 1835/1838/1843 exist, names outstanding",
+        "Do-not-merge Klaas b. Nieuwkoop 27 May 1816 (Cornelis veerschipper x Dirkje Samsom); brothers Dirk m. Mijdrecht 14 Apr 1830 HUA 481 inv.901-02 akte 4, Jacobus m.1 9 Nov 1831 inv.901-03 akte 15, m.2 Haarlem 3 Jun 1857 NHA 358.46 inv.21857 akte 51v"
+      ]
+    },
+    {
+      "couple": "Cornelis Noordholland x Dorothea Heiligers",
+      "site_ids": [
+        "cornelis-noordholland-1840",
+        "dorothea-heiligers"
+      ],
+      "marriage": {
+        "date": "1874-08-19",
+        "place": "Haarlem",
+        "confidence": "Probable-high (index)",
+        "ref": "NHA archief 358.46 inv.21874 akte 217; groom parents Klaas Noordholland x Elizabeth van Leeuwen, bride mother Anna Maria Heiligers, no bride father; ages/beroepen/witnesses compiled from act",
+        "url": "https://www.openarchieven.nl/nha:0A3C7A7C-00AC-41EE-B173-A65826FB3A39",
+        "note": "Huwelijksbijlagen 1874 bijlage 217 uninspected"
+      },
+      "persons": [
+        {
+          "id": "cornelis-noordholland-1840",
+          "birth": {
+            "date": "1840-08-01",
+            "place": "Uithoorn",
+            "confidence": "Probable-high (index)",
+            "ref": "father Klaas Noordholland; akte number unknown, NHA 358.124 inv.11840 deduced",
+            "url": "https://www.openarchieven.nl/nha:7C237BCD-8E45-4172-A9BC-59238BF8E99D",
+            "extra": "Breukelen-Nijenrode bevolkingsregister 1849-1860 RHC Vecht en Venen 1202 inv.72 vev:1780D927-0447-4934-8853-84C921560680"
+          },
+          "death": {
+            "date": "1899-11-17",
+            "place": "Amsterdam",
+            "confidence": "Probable",
+            "basis": "Van 't Schip/Wijers compiled; OA census 'Cornelis Noordholland' 61 hits, no Amsterdam death hit"
+          },
+          "occupation": {
+            "value": "wagenmaker (also timmerman 1875, werkman 1883); Papal Zouave",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": "Klaas Noordholland",
+            "mother": "Elisabeth van Leeuwen",
+            "confidence": "Probable-high (index)",
+            "basis": "1874 marriage index + 1840 birth index (father)"
+          }
+        },
+        {
+          "id": "dorothea-heiligers",
+          "birth": {
+            "date": "1849-07-27",
+            "place": "Haarlem",
+            "confidence": "Probable (index)",
+            "ref": "NHA 358.46 inv.11849, mother Anna Maria Heiligers, maternal acknowledgment 7 Aug 1874, no father named",
+            "url": "https://www.openarchieven.nl/nha:8198236F-C804-4BC6-A9E5-63E9440CAE4A",
+            "extra": "SAA bevolkingsregister 5000/338 blad 310 consecutive lines Anna Maria b.1821 / Dorothea b.27 Jul 1849 (scan inspected in prior github research)"
+          },
+          "death": {
+            "date": "1923-11-20",
+            "place": "Amsterdam",
+            "confidence": "Probable",
+            "basis": "compiled; OA census 'Dorothea Heiligers' 66 hits, no Amsterdam death hit"
+          },
+          "occupation": {
+            "value": "dienstbode (1874)",
+            "confidence": "Probable"
+          },
+          "parents": {
+            "father": null,
+            "mother": "Anna Maria Heiligers (b. Haarlem 8 Oct 1821 NHA 358.46/11821, dau. Jan Heiligers kleermaker d. Haarlem 22 Mar 1832 age 56 NHA 358.46/31832 x Wilhelmina Wageman)",
+            "confidence": "Probable-high (index) for mother; father Unknown",
+            "note": "Joost Tit's wife Anna Maria Heiligers is probably a younger namesake (dau. Johannes Thomas Heiligers x Alida Boogaard): do not merge. Possible elder sister Anna Maria junior Amsterdam c.1845; probable younger brother Johannes Cornelis Haarlem 24/25 Aug 1856 erkend 12 Sep 1856."
+          }
+        }
+      ],
+      "conflicts": [
+        "Both Amsterdam deaths compiled only, not index-verified",
+        "Jan Heiligers parents Martinus x Willemijntje Kruijt Possible/Probable, unsettled"
+      ]
+    }
+  ],
+  "site_corrections_implied_not_applied": [
+    "augusta-herreur birth 1864 -> 1864-01-26 Amsterdam; mother merge allegonda-herreur into Hillegonda Herruer 1838-1910, parents Pieter Herour x Catharina Kramp; father stays null",
+    "jacobus-cornelis-de-jong-1862 birth 1862 -> c.1861/62 flagged; parentage compiled, 1887 act full text outstanding",
+    "lambertus-de-jong-1835 death place Leiderdorp stands (index); birth/remarriage compiled-only flags",
+    "elisabeth-clavan spelling split Clavan/Clavant; 1789 namesake do-not-merge",
+    "jacobus-filippus-de-jong / hendrika-figelet keep both date conflicts visible",
+    "klaas-noordholland / elisabeth-van-leeuwen baptism dates flagged unverified; indexed children 1835/1838/1843 need acts for names before adding",
+    "cornelis-van-leeuwen fill recorded b.13 Nov 1772, d. Leimuiden 14 Oct 1857, parents Thomas van Leeuwen x Lijsje Bitter (Probable)",
+    "cornelis-noordholland-1840 / dorothea-heiligers deaths flagged compiled-only; Dorothea father stays null; Anna Maria is not Tit wife"
+  ],
+  "next_steps_ranked": [
+    "Live browser ELO Personen full acts: Leiden huwelijk 1887 akte 218 (groom parents), 1858 marriage, 1829 akte 234, 1823 akte 169 stated ages; SAA Indexen gezinskaarten/archiefkaarten three Amsterdam households; WieWasWie person pages",
+    "NHA scans: Haarlem bijlagen 1874 bijlage 217; Uithoorn births 1835/1838/1840/1843/1849; Amsterdam bijlagen 1926 reg.8F",
+    "DTB volumes: NA 3.04.16.095 Noorden RK 31.II Dec 1802; Aalsmeer OK inv.10 May 1804; ELO 1004 inv.294 Henrica+Hermanus; inv.303 Abraham 1805",
+    "SAA 5009 tafels: Augusta birth 1864 inv.600, Alida birth 1892, Cornelia birth 1887 inv.820, Amsterdam deaths 1899/1923",
+    "CBG persoonskaarten order 169127 already placed: fold in on arrival; no new paid orders without instruction"
+  ]
+}
