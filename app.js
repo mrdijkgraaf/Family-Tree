@@ -2,7 +2,6 @@
 /* Family Tree standalone app. Data lives in data.js (window.FAMILY_DATA).
    Passcode gate: SHA-256 hash only. This is a polite lock, not security —
    see README.md. Use Cloudflare Access for real protection. */
-const PASS_HASH='1cd19bc29c259f99521f1a3413fa6d733ff6673d39a68f0a329370f1c4eb6210';
 const D=window.FAMILY_DATA;
 const byId=new Map(D.people.map(p=>[p.id,p]));
 const homeId='matthijs-dijkgraaf';
@@ -864,22 +863,4 @@ function runSearch(){const q=$('#search').value.toLowerCase().trim();const box=$
   box.querySelectorAll('button[data-id]').forEach(b=>b.onclick=()=>{box.innerHTML='';openPerson(b.dataset.id);});}
 $('#search').oninput=runSearch;
 document.addEventListener('change',e=>{if(e.target.id==='occ-search-filter')runSearch();});
-/* ---------- Passcode gate ---------- */
-async function sha256(s){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));
-  return[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');}
-function coverLanguage(){
-  const nl=lang==='nl';
-  document.documentElement.lang=lang;
-  $('#toggle').textContent=nl?'EN':'NL';
-  $('#edition').textContent=nl?'Familiearchief':'Family archive';
-  $('#gate-text').textContent=nl?'Voer het familiewachtwoord in om de stamboom te bekijken.':'Enter the family password to explore the tree.';
-  $('#gate-form button[type=submit]').textContent=nl?'Open de stamboom  →':'Explore the tree  →';
-}
-$('#toggle').onclick=()=>{lang=lang==='nl'?'en':'nl';coverLanguage()};
-coverLanguage();
-function unlock(){$('#gate').hidden=true;$('#app').hidden=false;render();}
-if(sessionStorage.getItem('ft-unlocked')==='1')unlock();
-$('#gate-form').onsubmit=async e=>{e.preventDefault();
-  const v=$('#gate-input').value.trim();
-  if(await sha256(v)===PASS_HASH){sessionStorage.setItem('ft-unlocked','1');unlock();}
-  else{const err=$('#gate-error');err.hidden=false;err.textContent='Onjuist wachtwoord / Wrong passcode.';}};
+render();
