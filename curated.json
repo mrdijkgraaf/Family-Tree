@@ -458,6 +458,14 @@
    "en": "R. de Hek, additions and corrections, vol.6 Sep 1992 no.3, nos.1136-1139, 2272-2273, 4546-4547, 9094-9095, 18190, 36380. Printed kwartierstaat, no akte citations in excerpt; Probable. Original: 1340 Feb/Apr 1991, additions Mar 1992.",
    "confidence": "Probable",
    "url": "https://ngv-rotterdam.nl/wp-content/uploads/2022/05/1340-1992-3.pdf"
+  },
+  {
+   "titleNL": "dijkgraaf.org boom 8 — diff vroeg/modern/partners",
+   "titleEN": "dijkgraaf.org tree 8 diff (early/modern/spouses)",
+   "nl": "Zuid-Hollandse boom (tree_id=8, 3.557 personen, bijgewerkt 19 mrt 2025) pagina voor pagina vergeleken 26 dec 2026: 13 vroege nieuwe personen, exacte data voor neven/nichten, Berkhout/Voogt-verwanten; geen aktecitaten op de pagina’s, dus samengesteld/Waarschijnlijk (vóór 1650 Mogelijk). Privacy-afgeschermde kinderen alleen als aantal genoteerd. SVP-leads: Brielle huwelijksakte 1846 nr.29, huwelijksakte 1888 akte 33, geboorteakte 1858 nr.110 (toegang 358 inv.62).",
+   "en": "South Holland tree (tree_id=8, 3,557 people, updated 19 Mar 2025) compared page by page 26 Dec 2026: 13 early new people, exact dates for cousins, Berkhout/Voogt collaterals; no akte citations on the pages, so compiled/Probable (pre-1650 Possible). Privacy-withheld children noted as counts only. SVP leads: Brielle marriage akte 1846 no.29, marriage akte 1888 akte 33, birth akte 1858 no.110 (toegang 358 inv.62).",
+   "confidence": "Probable",
+   "url": "https://www.dijkgraaf.org/humo-gen/tree_index/8/"
   }
  ],
  "stories": [
@@ -1944,6 +1952,22 @@
     "sandrijntje-pieters"
    ],
    "person": "krijn-ariens-dijkgraeff"
+  },
+  {
+   "titleNL": "De Zuid-Hollandse boom, vergeleken",
+   "titleEN": "The South Holland tree, compared",
+   "nl": "De Zuid-Hollandse boom op dijkgraaf.org bevestigt onze lijn van Crijn (ca.1560) via Teunis (1815) tot Jaap (1930) en vult broers, zussen en neven aan met exacte data en begraafplaatsen; verborgen nummering verraadt nog enkele kinderen die de privacyfilter afschermt, en Jaaps geboortedatum blijft betwist: familie 3 april, samengesteld 13 april 1930.",
+   "en": "The South Holland tree on dijkgraaf.org confirms our line from Crijn (c.1560) through Teunis (1815) to Jaap (1930) and fills in siblings and cousins with exact dates and burials; hidden numbering betrays a few more children behind the privacy filter, and Jaap’s birth date stays disputed: family 3 April, compiled 13 April 1930.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf"
+   ],
+   "people": [
+    "crijn-leenderts-dijckgraaf",
+    "jacob-jaap-dijkgraaf-1930",
+    "hadewie-arens-koms"
+   ],
+   "person": "crijn-leenderts-dijckgraaf"
   }
  ]
 }

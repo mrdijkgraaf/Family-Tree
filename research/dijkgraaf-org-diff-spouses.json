@@ -1,0 +1,324 @@
+{
+  "source": "dijkgraaf.org HuMo-gen tree_id=8 Zuid-Holland Dijkgraaf (3557 individuals, updated 19 Mar 2025)",
+  "date": "2026-12-26",
+  "confidence": "Probable compiled; HuMo pages show no akte citations",
+  "method": "surname index/list + family pages at normal pace; no publish/contact/bulk; Teunis Meeldijk family page 429 not retried, list row used",
+  "ours_direct_ancestors_incl_self": 309,
+  "surnames": [
+    {
+      "surname": "Koert",
+      "theirs_count": 2,
+      "ours_direct": 3,
+      "present": [
+        "Aartje Koert 1893-1979",
+        "Cornelis Koert 1848-1897"
+      ],
+      "absent_direct": [
+        "Willem Koert"
+      ],
+      "absent_other": [
+        "Johanna Maria Koert 1880-1918"
+      ],
+      "new": [],
+      "conflicts": [],
+      "families": [
+        "F148",
+        "F154"
+      ]
+    },
+    {
+      "surname": "van Dijk",
+      "theirs_count": 17,
+      "ours_direct": 7,
+      "present": [
+        "Jobje van Dijk 1864-1952",
+        "Pieter van Dijk 1836-1910"
+      ],
+      "absent_direct": [
+        "Jan Pietersz van Dijk 1782-1865",
+        "Jan Jansz van Dijk 1806-1873",
+        "Pieter Jansz van Dijk",
+        "Maartje Pieters van Dijk",
+        "Sara van Dijk"
+      ],
+      "new": [
+        {
+          "person": "Pieter van Dijk",
+          "field": "death",
+          "value": "1910-11-05 Rotterdam",
+          "ours": "1910, no place"
+        },
+        {
+          "person": "Pieter van Dijk",
+          "field": "occupation",
+          "value": "winkelier/bouwman",
+          "ours": "arbeider",
+          "type": "conflict/addition"
+        },
+        {
+          "person": "Pieter van Dijk x Adriana Pietertje Moerman",
+          "field": "marriage",
+          "value": "1858-05-25 Oostvoorne"
+        }
+      ],
+      "conflicts": [
+        "Pieter occupation winkelier/bouwman vs arbeider",
+        "Elizabeth Jacoba 1858 infant omitted; Jobje only child in theirs"
+      ],
+      "families": [
+        "F13",
+        "F45"
+      ]
+    },
+    {
+      "surname": "van Toledo",
+      "theirs_count": 4,
+      "ours_direct": 7,
+      "present": [
+        "Cornelia van Toledo 1819-1902",
+        "Jacob van Toledo 1791-1852"
+      ],
+      "absent_direct": [
+        "Dirk Corneliszn van Toledo 1758-1821",
+        "Cornelis Adrianusz van Toledo 1730",
+        "Adrianus Adamszn van Toledo 1692-1734",
+        "Adam Jorisz van Toledo 1644-1712",
+        "Joris Florisz van Toledo 1620"
+      ],
+      "new": [
+        {
+          "person": "Jacob van Toledo",
+          "field": "baptism",
+          "value": "1791-10-02 Brielle Kleine Kerk; m.1815-05-09 Brielle Sara Tempelaar; arbeider",
+          "ours": "birth 1791-10-02"
+        }
+      ],
+      "conflicts": [],
+      "families": [
+        "F175",
+        "F42"
+      ],
+      "unlinked_other": [
+        "Pietertje van Toledo 1831-1904 x Hendrik Vermeulen",
+        "Cornelia van Toledo x Pieter de Bruin, no dates"
+      ]
+    },
+    {
+      "surname": "Meeldijk",
+      "theirs_count": 2,
+      "ours_direct": 6,
+      "present": [
+        "Magcheltje Meeldijk 1780-1845",
+        "Teunis Ariens Meeldijk est.1749"
+      ],
+      "absent_direct": [
+        "Arie Teunisz Meeldijk 1713-1766",
+        "Teunis Dirks Meeldijk c.1650-after1724",
+        "Dirck Adriaensz Meeldijk 1607-1663",
+        "Adriaen Cornelis Meeldijk"
+      ],
+      "new": [
+        {
+          "person": "Magcheltje Meeldijk",
+          "field": "baptism",
+          "value": "1780-07-06 Nieuw-Beijerland",
+          "ours": "birth 1780; baptism conflict 27 Feb vs 6 Jul"
+        },
+        {
+          "person": "Magcheltje children",
+          "field": "exact dates",
+          "value": "Aaltje 1813-09-16/1813-10-04; Arij 1816-05/1816-08-28; Neeltje 1817-05-22/1817-10-11; Arie 1819-07-06/1819-10-08 Goudswaard/Piershil"
+        }
+      ],
+      "conflicts": [
+        "Teunis Ariens est.1749 Mijnsheerenland no death (theirs) vs 1739 Klaaswaal-1819-08-31 Nieuw-Beijerland boer (ours)"
+      ],
+      "families": [
+        "F9"
+      ]
+    },
+    {
+      "surname": "Groen",
+      "theirs_count": 4,
+      "theirs_groenendijk_count": 3,
+      "ours_direct": 6,
+      "present": [
+        "Arij Japikse Groen bapt.1697",
+        "Elisabeth Groen bapt.1740-1810"
+      ],
+      "absent_direct": [
+        "Jacob Ariens Groen 1667-1741",
+        "Aryen Dirxsen Groen",
+        "Jaapje Groenendijk 1737"
+      ],
+      "new": [
+        {
+          "person": "Elisabeth Groen",
+          "field": "marriage notice",
+          "value": "1764-03-30 Spijkenisse; m.1764-04-22"
+        }
+      ],
+      "conflicts": [
+        "Arij Groen no death in theirs vs d.1776-02-02 ours",
+        "Neeltje Dijkgraaf 1769 d.1811-06-24 theirs vs 1811-04-26 ours"
+      ],
+      "families": [
+        "F6"
+      ]
+    },
+    {
+      "surname": "Warbout",
+      "theirs_count": 0,
+      "ours_direct": 3,
+      "present": [],
+      "absent_direct": [
+        "Jobje Warbout 1805-1870",
+        "Maarten Dirks Warbout 1778-1837",
+        "Dirk Pietersz Warbout"
+      ],
+      "new": [],
+      "conflicts": [],
+      "families": []
+    },
+    {
+      "surname": "Moerman",
+      "theirs_count": 4,
+      "ours_direct": 6,
+      "present": [
+        "Adriana Pietertje Moerman 1835-1874"
+      ],
+      "absent_direct": [
+        "Johan Jorrich Moerman 1801-1896",
+        "Arij Corneliszn Moerman 1776-1846",
+        "Cornelis Ariensz Moerman",
+        "Leuntje Jacobsdr Moerman 1767-1810",
+        "Jacob Moerman"
+      ],
+      "new": [],
+      "conflicts": [],
+      "families": [
+        "F13"
+      ]
+    },
+    {
+      "surname": "Voogt",
+      "theirs_count": 2,
+      "ours_direct": 3,
+      "present": [],
+      "absent_direct": [
+        "Ariaantje Pietersdr Voogt 1806-1876",
+        "Pieter Willemsz Voogt 1766-1847",
+        "Willem Arendsz Voogt"
+      ],
+      "new": [
+        {
+          "person": "Willemtje Voogt (collateral)",
+          "field": "birth/death/parents",
+          "value": "1847-08-14 Rozenburg / 1908-10-23 Brielle; parents Kors Voogt 1795-1860 bouwman x Pleuntje Verboom 1812-1860",
+          "ours": "no birth, d.c.1908, no parents"
+        }
+      ],
+      "conflicts": [],
+      "possible_lead": "Kors Voogt 1795 Rozenburg bouwman possibly son of Pieter Willemsz Voogt x Leuntje Moerman, brother of Ariaantje; no parents in theirs, do not merge",
+      "families": [
+        "F423"
+      ]
+    },
+    {
+      "surname": "Tempelaar",
+      "theirs_count": 1,
+      "ours_direct": 5,
+      "present": [
+        "Sara Tempelaar bapt.1792-1859"
+      ],
+      "absent_direct": [
+        "Leendert Pietersz Tempelaar 1745-1799",
+        "Pieter Gillesz Tempelaar c.1706/1709",
+        "Gillis Pietersz Tempelaar c.1679-1724",
+        "Pieter Simons Tempelaar"
+      ],
+      "new": [
+        {
+          "person": "Sara Tempelaar",
+          "field": "baptism",
+          "value": "1792-01-01 Poortugaal",
+          "ours": "birth 1792-01-01"
+        }
+      ],
+      "conflicts": [],
+      "families": [
+        "F175"
+      ]
+    },
+    {
+      "surname": "Berkhout",
+      "theirs_count": 6,
+      "ours_direct": 0,
+      "note": "step/collateral: Catharina Dirks first wife of Pieter Dijkgraaf 1776; direct via Magcheltje Meeldijk",
+      "present": [
+        "Catharina Dirks Berkhout bapt.1777-1811",
+        "Dirk Cornelisz Berkhout 1727-1803",
+        "Jan Berkhout 1722-",
+        "Lijntje Berkhout 1759-1830",
+        "Janna Berkhout 1813-1868",
+        "Catharina Berkhout 1724- (not in ours)"
+      ],
+      "absent_other": [
+        "Cornelis Ariensz Berkhout 1686",
+        "Arent Cornelisz Berkhout"
+      ],
+      "new": [
+        {
+          "person": "Dirk Berkhout",
+          "field": "birth/baptism",
+          "value": "b.1727-06-12, bapt.1727-06-22 Spijkenisse",
+          "ours": "1727-06-22 as birth"
+        },
+        {
+          "person": "Jacomijntje van der Waal",
+          "field": "birth/baptism",
+          "value": "b.1738-05-23, bapt.1738-05-25 Geervliet, d.1829-12-30",
+          "ours": "1738-05-25 as birth"
+        },
+        {
+          "person": "Jan Berkhout",
+          "field": "birth/marriage",
+          "value": "b.1722-02-22 Spijkenisse; m.1748-05-18 Spijkenisse Geertrui Bockhove",
+          "ours": "no dates"
+        },
+        {
+          "person": "Catharina Berkhout",
+          "field": "new person",
+          "value": "b.1724-03-05 Spijkenisse, m.1742-10-27 Jan Vermeulen, dau. Leentje Vermeulen 1763-1828"
+        },
+        {
+          "person": "Janna Berkhout",
+          "field": "dates/occupation/marriage",
+          "value": "1813-04-17 Brielle - 1868-11-19 Brielle, werkster, m.1837-06-09 Brielle Arij Kruijne bapt.1810-04-04 d.1865-09-11",
+          "ours": "no dates/occupation"
+        },
+        {
+          "person": "Adrianus Kruijne",
+          "field": "dates/occupation/parents",
+          "value": "1842-09-11 Brielle - 1922-04-11 Brielle, bezemmaker, son of Arij Kruijne x Janna Berkhout",
+          "ours": "no dates/parents"
+        }
+      ],
+      "conflicts": [
+        "Catharina Dirks bapt.1777-06-29 theirs vs b.1777-01-29 ours",
+        "Dirk Berkhout d.1803-09-13 theirs vs 1808-09-13 ours"
+      ],
+      "possible_lead": "Jan 1722 / Catharina 1724 / Dirk 1727 Spijkenisse possible siblings under Cornelis Ariensz x Grietje Smitkam; not linked in theirs, do not merge on name alone",
+      "families": [
+        "F8",
+        "F7",
+        "F483",
+        "F584",
+        "F177"
+      ]
+    }
+  ],
+  "new_direct_ancestor_parents": [],
+  "citations_new": [],
+  "citations_note": "No akte citations on HuMo pages read; Rolffs Genlias/SVP citations already in research-dijkgraaf-org.md remain only akte-level leads; corroboration not independent (same GEDCOM family)"
+}
