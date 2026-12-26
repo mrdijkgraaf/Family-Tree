@@ -28265,6 +28265,14 @@ window.FAMILY_DATA = {
    "en": "Four research files 26 December 2026 (research-round5-a/b/c/d: siblings and collaterals, occupations, migration and stories, remaining gaps); compiled/index level, no original scan read unless stated, conflicts preserved. Probable links structural, possible candidates note-only.",
    "titleEN": "Research round 5",
    "titleNL": "Onderzoek ronde 5"
+  },
+  {
+   "titleNL": "dijkgraaf.org — Surname Center",
+   "titleEN": "dijkgraaf.org — Surname Center",
+   "nl": "Vijf Dijkgraaf-bomen; de onze is Zuid-Holland (tree 8, 3.557 personen), Delft (tree 3) is een aparte katholieke familie vanaf ca.1764 Maasdam/Dordrecht. Samengesteld, indexniveau.",
+   "en": "Five Dijkgraaf trees; ours is South Holland (tree 8, 3,557 people), Delft (tree 3) is a separate Catholic family from c.1764 Maasdam/Dordrecht. Compiled, index grade.",
+   "confidence": "Probable",
+   "url": "https://www.dijkgraaf.org/origins.php"
   }
  ],
  "stories": [
@@ -29720,6 +29728,21 @@ window.FAMILY_DATA = {
     "koos-noordholland-de-jong"
    ],
    "person": "theo-noordholland-de-jong"
+  },
+  {
+   "titleNL": "Vijf Dijkgraaf-stambomen",
+   "titleEN": "Five Dijkgraaf family trees",
+   "nl": "Er zijn minstens vijf Dijkgraaf-stambomen. De onze is de Zuid-Hollandse van Voorne-Putten; de Delftse begint pas rond 1764 in Maasdam/Dordrecht en is katholiek. Dezelfde beroepsnaam, meer dan één familie — en geen van de twee wapens op dijkgraaf.org is van ons.",
+   "en": "There are at least five Dijkgraaf family trees. Ours is the South Holland one from Voorne-Putten; the Delft one only starts around 1764 in Maasdam/Dordrecht and is Catholic. Same occupational surname, more than one family — and neither coat of arms on dijkgraaf.org is ours.",
+   "confidence": "Probable",
+   "branches": [
+    "dijkgraaf"
+   ],
+   "people": [
+    "krijn-ariens-dijkgraeff",
+    "aryaentge-crijns"
+   ],
+   "person": "krijn-ariens-dijkgraeff"
   }
  ]
 };
