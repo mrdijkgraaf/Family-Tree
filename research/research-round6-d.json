@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "round": "6d",
+    "date": "2026-12-26",
+    "scopeNL": "Beroepen via geïndexeerde bevolkingsregisterroutes + primaire verificatie van Probable-voorouders; 27 directe voorouders geboren ≥1800 met onbekend beroep als doelgroep.",
+    "scopeEN": "Professions via indexed population-register routes + primary verification of Probable ancestors; 27 direct ancestors born ≥1800 with unknown occupation as target set.",
+    "baseline": {
+      "people": 1275,
+      "directAncestors": 308,
+      "withOccupation": 261,
+      "ancestorsWithOccupation": 94,
+      "targets": 27,
+      "resolved": 1,
+      "stillUnknown": 26
+    },
+    "constraintsNL": "Web alleen; geen betaalde diensten, niemand gecontacteerd, OpenArchieven-API niet gebruikt (eerdere HTTP 429 = harde stop), niets gepusht. Geen originele scans gelezen; nieuwe gegevens zijn geïndexeerde uittreksels/transcripties, dus maximaal Probable.",
+    "constraintsEN": "Web only; no paid services, nobody contacted, OpenArchieven API not used (prior HTTP 429 = hard stop), nothing pushed. No original scans read; new data are indexed extracts/transcriptions, so Probable at most."
+  },
+  "updates": [
+    {
+      "id": "elisabeth-de-vrind",
+      "action": "update-occupation",
+      "occNL": "zonder beroep (1854–1861)",
+      "occEN": "no occupation recorded (1854–1861)",
+      "occCategory": "none",
+      "occConfidence": "Probable",
+      "confidence": "Probable",
+      "source": "Erfgoed Leiden en omstreken, Stadsarchief van Leiden (SA III) 1816–1929, archief 0516, inv. 1148, Bevolkingsregister van Leiden, Gebuurte 14, folio 263, periode 1854–1861; geïndexeerd uittreksel: geboren 3 apr 1836 Leiden, Rooms Katholiek, geen beroep. https://www.erfgoedleiden.nl/collecties/personen/zoek-op-personen/deeds/dcffb65d-179b-ec04-d9c6-fab7d04ca9a2",
+      "noteNL": "Bevestigt geboortedatum/-plaats en katholieke religie; bewijst geen ouders of huwelijksdetails. Huwelijksakte Leiden 1 dec 1858 (beroep bruid) blijft de scan ter bevestiging.",
+      "noteEN": "Corroborates birth date/place and Catholic religion; does not prove parentage or marriage details. Leiden marriage act 1 Dec 1858 (bride's occupation) remains the confirming scan."
+    },
+    {
+      "id": "catharina-kramp-sr",
+      "action": "update-occupation-and-death",
+      "occNL": "spinster (1810), werkster (1832); zonder beroep bij volkstelling 1829",
+      "occEN": "spinner (1810), charwoman (1832); no occupation at the 1829 census",
+      "occCategory": "labour",
+      "occConfidence": "Probable",
+      "confidence": "Probable",
+      "death": "1849-07-19",
+      "source": "NGV Rijnland nr. 81 (jan 2023), Piet de Baar, 'Het zullen je voormoeders maar wezen' deel 4, pp. 24–29. https://www.ngv-afdelingen.nl/ryn/wp-content/uploads/2023/06/Medblad-NGV-Rijnland-81-2023-jan.pdf",
+      "noteNL": "Gedoopt 26 jan 1771 Bakkersteeg, dochter van Joannis Kramp × Elizabeth Brugman; gehuwd (1) Hendrik Swaan 28 okt 1797, (2) Roelof Dreef 10 nov 1810; spinster 25 okt 1810 (Weeskamer); volkstelling 1829 Houtmarkt Wijk 5 nr. 426 zonder beroep; werkster 17 nov 1832; overleden 19 jul 1849 (cholera). Dubbele node catharina-kramp-senior samenvoegen in catharina-kramp-sr; catharina-kramp-hubertus.mother wijst nu naar de lege node.",
+      "noteEN": "Baptised 26 Jan 1771 Bakkersteeg, daughter of Joannis Kramp × Elizabeth Brugman; married (1) Hendrik Swaan 28 Oct 1797, (2) Roelof Dreef 10 Nov 1810; spinner 25 Oct 1810 (Orphans' Chamber); 1829 census Houtmarkt Wijk 5 no. 426 no occupation; charwoman 17 Nov 1832; died 19 July 1849 (cholera). Merge duplicate node catharina-kramp-senior into catharina-kramp-sr; catharina-kramp-hubertus.mother currently points at the empty node."
+    },
+    {
+      "id": "catharina-kramp-hubertus",
+      "action": "flag-note-only",
+      "confidence": "Probable",
+      "fatherLead": {
+        "name": "Jan Bettes",
+        "confidence": "Possible",
+        "link": false
+      },
+      "source": "NGV Rijnland nr. 81 (jan 2023) deel 4 p. 24: geboren 1805 als dochter van Jan Bettes en Catharina Kramp senior; p. 27 'Catharina (Bikkes) Kramp'. Delen 1–3 (nrs. 78–80) met de onderbouwing zijn niet gelezen.",
+      "noteNL": "Jan Bettes blijft Possible, alleen notitie; niet als vader koppelen vóór delen 1–3 gelezen zijn. Beroep werkster (1828, nog 1858) ongewijzigd. Voorkind Willem Zwaan geb. 19 jan 1826 Leiden is collateraal, alleen notitie.",
+      "noteEN": "Jan Bettes stays Possible, note only; do not link as father before delen 1–3 are read. Occupation werkster (1828, still 1858) unchanged. Pre-marital son Willem Zwaan b. 19 Jan 1826 Leiden is collateral, note only."
+    },
+    {
+      "id": "hillegonda-heruer",
+      "action": "downgrade-occupation",
+      "occNL": null,
+      "occEN": null,
+      "occCategory": null,
+      "occConfidence": "Unknown",
+      "confidence": "Probable",
+      "source": "Bestaande occSource stelt zelf dat geen beroep gevonden is (onderzoek t/m 25 dec 2026); deze ronde evenmin geïndexeerde bevolkingsregister-/gezinskaarthit. Geboorte 11 mrt 1838 Leiden bevestigd door kinderlijst in NGV Rijnland nr. 81 deel 4.",
+      "noteNL": "'dienstbode' verwijderen: geen bron, interne tegenspraak. Breker: burgerlijke huwelijks-/overlijdensakte of bevolkingsregisterscan (beroepkolom niet geïndexeerd).",
+      "noteEN": "Remove 'dienstbode': no source, internal contradiction. Breaker: civil marriage/death act or population-register scan (occupation column not indexed)."
+    },
+    {
+      "id": "cornelia-van-toledo",
+      "action": "downgrade-confidence",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Alleen samengestelde aktefragmenten gelezen (Rolffs/dijkgraaf.org; GenealogieOnline Ter Aar); swarm-verificatie vond geen exacte indexhit. Geboorteconflict: 2 jan 1819 (bevolking Brielle 1877–1885, SVP archief 084, register 367, document 132) vs 3 jan 1819 (huwelijksindex/IGI/boom). Huwelijk 5 nov 1846 Brielle akte 029; overlijden 12 feb 1902 Brielle.",
+      "noteNL": "Confirmed is niet gedekt door gelezen bewijs. Geen beroep; niet huisvrouw noemen omdat haar moeder zo beschreven werd. Gelijknamige Cornelia van Toledo Oostvoorne c.1853–1889 is een andere vrouw.",
+      "noteEN": "Confirmed is not supported by evidence actually read. No occupation; do not call her huisvrouw because her mother was so described. Same-name Cornelia van Toledo of Oostvoorne c.1853–1889 is a different woman."
+    },
+    {
+      "id": "tannetje-menheer",
+      "action": "downgrade-confidence",
+      "confidence": "Possible",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Eigen boomnotitie: geboorte Dirksland 11 jul 1810 en ouders Cornelis Menheer × Lena Dekker uit één ongesourcete boom; doopboek Dirksland 1794–1812 bevat haar niet (wel Teuntje 1809).",
+      "noteNL": "Probable → Possible tot huwelijksakte Oude-Tonge 2 mei 1845 met bijlagen gelezen is. Beroep onbekend.",
+      "noteEN": "Probable → Possible until the Oude-Tonge marriage act 2 May 1845 with supplements is read. Occupation unknown."
+    },
+    {
+      "id": "veronica-rusting",
+      "action": "verify-wording",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Tweelinghypothese: Gerardus Antonius Rusting geb. Medemblik 17 feb 1893 (NHA Medemblik 1893 akte 9), overl. Medemblik 27 mei 1893 akte 42. Huwelijk Hoorn 27 jun 1918 akte 39: vader Teunis Rusting besteller Hollandsche Spoor, bruidegom Bernardus Florijn beambte Hollandsche Spoor — geen beroep voor haar.",
+      "noteNL": "Persoon/paar Probable, tweelingschap Possible; geboorteakte 9 beslist. Brekers beroep: huwelijksakte Hoorn akte 39 volledige tekst, gezinskaart.",
+      "noteEN": "Person/couple Probable, twinship Possible; birth act 9 decides. Occupation breakers: Hoorn marriage act 39 full text, family card."
+    },
+    {
+      "id": "joannes-bek",
+      "action": "verify",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "RK trouwboek Tiel 1788–1837, transcriptie NGV Betuwe/Bommelerwaard, bestandsnr. BETU0057.TB: huwelijk Tiel 31 dec 1829 Joannes Bek × Willemina van Ham, getuigen Anna Tijnnagel en Maria van Ham, pastoor P. Hermans. https://www.ngv-afdelingen.nl/bet/wp-content/uploads/2023/01/57-RK-Trouwboek-Tiel-1788-1837.pdf",
+      "noteNL": "Ondersteunt paar/huwelijk (burgerlijk Echteld 30 dec 1829 staat al in boom). Geen beroep, geboortedata of ouders bewezen. Breker: burgerlijke huwelijksakte volledige tekst; gezinskaart Tiel RAR 0605 inv.184; patentregisters.",
+      "noteEN": "Supports couple/marriage (civil Echteld 30 Dec 1829 already in tree). No occupation, birth dates or parents proven. Breaker: civil marriage act full text; Tiel family card RAR 0605 inv.184; patent registers."
+    },
+    {
+      "id": "wilhelmina-van-ham",
+      "action": "verify",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Zelfde RK trouwboek Tiel 31 dec 1829 (BETU0057.TB); als meter Wilhelmina van Ham bij doop Joannes Jacobus Heijster 12 sep 1868.",
+      "noteNL": "Geen beroep gevonden. Breker: burgerlijke huwelijksakte volledige tekst; gezinskaart Tiel.",
+      "noteEN": "No occupation found. Breaker: civil marriage act full text; Tiel family card."
+    },
+    {
+      "id": "martinus-heijster",
+      "action": "verify",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "RK doopboek Tiel 1867–1889 transcriptie: Joannes Jacobus geb./ged. 12 sep 1868, zoon van Martinus Heyster × Helena Bek, peetouders Joannes Bek en Wilhelmina van Ham; Wilhelmus 9 mei 1868, peetouders Martinus Heijster en Helena Beks.",
+      "noteNL": "Paar en kinddatum Probable. Geen beroep; familievak meubelmaker niet toekennen zonder akte. Brekers: burgerlijke huwelijksakte Tiel, bevolkingsblad, RAR-patenttranscriptie.",
+      "noteEN": "Couple and child's date Probable. No occupation; do not assign the family trade meubelmaker without a record. Breakers: Tiel civil marriage act, population sheet, RAR patent transcription."
+    },
+    {
+      "id": "helena-bek",
+      "action": "verify",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Zelfde RK doopboek Tiel 1867–1889 (12 sep 1868; 9 mei 1868 als Helena Beks).",
+      "noteNL": "Geen beroep. Brekers: burgerlijke huwelijksakte Tiel volledige tekst, overlijdensakte Tiel 1920, bevolkingsblad.",
+      "noteEN": "No occupation. Breakers: Tiel civil marriage act full text, Tiel death act 1920, population sheet."
+    },
+    {
+      "id": "elisabeth-peeters",
+      "action": "verify",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Overlijden Tiel 6 jun 1864: Gelders Archief, BS Overlijden, Burgerlijke stand Gelderland dubbelen, Tiel, archief 207, inv. 1487, akte 114 (samengestelde citatie). Echtgenoot Johannes Gerardus Heijster overl. Tiel 19 mrt 1867, GA 207/1487 akte 47, kleermaker — draagt niet over. Geboortejaarconflict 1803 vs bevolking 1802 blijft.",
+      "noteNL": "Geen eigen beroep. Gelijknamige Elisabeth Peeters-records (o.a. landbouwster 1817–1892 Gierle/Lille) zijn vallen. Brekers: huwelijksakte, gezinskaart Tiel RAR 0605 inv.184.",
+      "noteEN": "No occupation of her own. Same-name Elisabeth Peeters records (incl. landbouwster 1817–1892 Gierle/Lille) are traps. Breakers: marriage act, Tiel family card RAR 0605 inv.184."
+    },
+    {
+      "id": "anna-maria-heiligers-1821",
+      "action": "flag-traps",
+      "confidence": "Probable",
+      "occNL": null,
+      "occConfidence": "Unknown",
+      "source": "Vallen: vrouw van Joost Tit 'buiten beroep' (NHA toegang 1972, inv. 130, pp. 91/93) is vermoedelijk jongere naamgenote; Amsterdamse Anna Maria Heiligers naaister 1863 (SAA 5009 inv. 1377 p. 62) / winkelierster 1886 (SAA 5009 inv. 1814 p. 13), geb. c.1845, natuurlijke dochter van overleden/afwezige Anna Maria Heiligers; Anna Maria Heiligers geb. 23 sep 1804 Bergen winkelierster overl. 1879 Wanssum.",
+      "noteNL": "Geen van buiten beroep/naaister/winkelierster toekennen aan de vrouw van 1821. Brekers: Haarlemse bevolking/gezinskaartscan, huwelijksbijlagen Dorothea 1874.",
+      "noteEN": "Assign none of buiten beroep/naaister/winkelierster to the 1821 woman. Breakers: Haarlem population/family-card scan, Dorothea's 1874 marriage supplements."
+    }
+  ],
+  "stillUnknown": [
+    {
+      "id": "aartje-koert",
+      "breakerNL": "SVP-huwelijksindex veld Profession, Brielle 11 jun 1914; CBG-persoonskaart (order 169127)",
+      "breakerEN": "SVP marriage-index Profession field, Brielle 11 Jun 1914; CBG personal card (order 169127)"
+    },
+    {
+      "id": "veronica-rusting",
+      "breakerNL": "Huwelijksakte Hoorn 27 jun 1918 akte 39 volledige tekst; gezinskaart",
+      "breakerEN": "Hoorn marriage act 27 Jun 1918 act 39 full text; family card"
+    },
+    {
+      "id": "alida-maria-noordholland",
+      "breakerNL": "Amsterdamse gezinskaart 1893–1939 / persoonskaart; CBG-kaart (order 169127)",
+      "breakerEN": "Amsterdam family card 1893–1939 / personal card; CBG card (order 169127)"
+    },
+    {
+      "id": "regina-ruijs",
+      "breakerNL": "Huwelijksakte met Johannes Jacobus Heijster volledige tekst; overlijdensakte Tiel 1935",
+      "breakerEN": "Marriage act to Johannes Jacobus Heijster full text; Tiel death act 1935"
+    },
+    {
+      "id": "jacoba-johanna-koppies",
+      "breakerNL": "Huwelijksakte Hoorn 19 sep 1884 volledige tekst (bevestigt ook ouders)",
+      "breakerEN": "Hoorn marriage act 19 Sep 1884 full text (also confirms parents)"
+    },
+    {
+      "id": "aafje-koppes",
+      "breakerNL": "Huwelijksakte Spanbroek 4 apr 1883 akte 1 volledige tekst; overlijdensakte Medemblik 1899 akte 20. Geboorte 12 okt 1856 blijft staan",
+      "breakerEN": "Spanbroek marriage act 4 Apr 1883 act 1 full text; Medemblik death act 1899 act 20. Birth 12 Oct 1856 stands"
+    },
+    {
+      "id": "hester-romijn",
+      "breakerNL": "Huwelijksscan Stad aan 't Haringvliet 4 dec 1873, SGO 1123/1059/14",
+      "breakerEN": "Marriage scan Stad aan 't Haringvliet 4 Dec 1873, SGO 1123/1059/14"
+    },
+    {
+      "id": "cornelis-koert",
+      "breakerNL": "Zelfde huwelijksscan 1873; overlijdensakte Middelharnis 1897. Registres Civiques-naamgenoot (NA 3.02.10.01 inv.48 fol.2244) is 1811, niet hij",
+      "breakerEN": "Same 1873 marriage scan; Middelharnis death act 1897. Registres Civiques namesake (NA 3.02.10.01 inv.48 fol.2244) is 1811, not him"
+    },
+    {
+      "id": "petronella-hermans",
+      "breakerNL": "Huwelijksakte met Francis Ruijs (omgeving Escharen) volledige tekst",
+      "breakerEN": "Marriage act to Francis Ruijs (Escharen area) full text"
+    },
+    {
+      "id": "helena-bek",
+      "breakerNL": "Burgerlijke huwelijksakte Tiel; overlijdensakte Tiel 1920; bevolkingsblad",
+      "breakerEN": "Tiel civil marriage act; Tiel death act 1920; population sheet"
+    },
+    {
+      "id": "martinus-heijster",
+      "breakerNL": "Burgerlijke huwelijksakte Tiel; bevolkingsblad; RAR-patenttranscriptie",
+      "breakerEN": "Tiel civil marriage act; population sheet; RAR patent transcription"
+    },
+    {
+      "id": "adriana-tool",
+      "breakerNL": "Huwelijksakte Medemblik 29 jan 1854 volledige tekst; bevolkingsscan",
+      "breakerEN": "Medemblik marriage act 29 Jan 1854 full text; population scan"
+    },
+    {
+      "id": "aafje-van-der-veer",
+      "breakerNL": "Huwelijksakten Avenhorn 24 apr 1853 / Akersloot 23 feb 1862 akte 1; overlijdensakte 1898 akte 28 (5 dec is vermoedelijk aangiftedatum, boom 4 dec niet overschrijven)",
+      "breakerEN": "Marriage acts Avenhorn 24 Apr 1853 / Akersloot 23 Feb 1862 act 1; death act 1898 act 28 (5 Dec likely declaration date; do not overwrite tree's 4 Dec)"
+    },
+    {
+      "id": "elisabeth-talboom",
+      "breakerNL": "Huwelijksakte Hontenisse/Hengstdijk; overlijdensakte Hengstdijk 1866. Dochter dagloonster draagt niet over",
+      "breakerEN": "Hontenisse/Hengstdijk marriage act; Hengstdijk death act 1866. Daughter's dagloonster does not transfer"
+    },
+    {
+      "id": "anna-maria-heiligers-1821",
+      "breakerNL": "Haarlemse bevolking/gezinskaartscan; huwelijksbijlagen Dorothea 1874",
+      "breakerEN": "Haarlem population/family-card scan; Dorothea's 1874 marriage supplements"
+    },
+    {
+      "id": "cornelia-van-toledo",
+      "breakerNL": "Huwelijksakte Brielle 5 nov 1846 akte 029; bevolkingsscan SVP 084/367/132",
+      "breakerEN": "Brielle marriage act 5 Nov 1846 act 029; population scan SVP 084/367/132"
+    },
+    {
+      "id": "aaltje-arensman",
+      "breakerNL": "Huwelijksakte 30 mrt 1839 Stad aan 't Haringvliet; overlijdensakte 1881",
+      "breakerEN": "Marriage act 30 Mar 1839 Stad aan 't Haringvliet; death act 1881"
+    },
+    {
+      "id": "arij-romeijn",
+      "breakerNL": "Zelfde huwelijksakte 1839 volledige tekst. Registres Civiques-naamgenoot fol.2298 identificeert hem niet",
+      "breakerEN": "Same 1839 marriage act full text. Registres Civiques namesake fol.2298 does not identify him"
+    },
+    {
+      "id": "tannetje-menheer",
+      "breakerNL": "Huwelijksakte Oude-Tonge 2 mei 1845 met bijlagen",
+      "breakerEN": "Oude-Tonge marriage act 2 May 1845 with supplements"
+    },
+    {
+      "id": "anne-maria-van-der-linden",
+      "breakerNL": "Huwelijksakte Escharen 1 aug 1842 volledige tekst",
+      "breakerEN": "Escharen marriage act 1 Aug 1842 full text"
+    },
+    {
+      "id": "vrouwtje-hogendijk",
+      "breakerNL": "Huwelijksakte Medemblik 16 jul 1826; overlijdensakte 1871; bevolkingsscan. Geboortejaarvariant 1807/1809 blijft",
+      "breakerEN": "Medemblik marriage act 16 Jul 1826; death act 1871; population scan. Birth-year variant 1807/1809 stands"
+    },
+    {
+      "id": "joannes-bek",
+      "breakerNL": "Burgerlijke huwelijksakte Echteld 30 dec 1829 volledige tekst; gezinskaart Tiel RAR 0605 inv.184; patent",
+      "breakerEN": "Civil marriage act Echteld 30 Dec 1829 full text; Tiel family card RAR 0605 inv.184; patent"
+    },
+    {
+      "id": "wilhelmina-van-ham",
+      "breakerNL": "Zelfde burgerlijke huwelijksakte; gezinskaart Tiel",
+      "breakerEN": "Same civil marriage act; Tiel family card"
+    },
+    {
+      "id": "elisabeth-peeters",
+      "breakerNL": "Huwelijksakte met Johannes Gerardus Heijster; gezinskaart Tiel RAR 0605 inv.184",
+      "breakerEN": "Marriage act to Johannes Gerardus Heijster; Tiel family card RAR 0605 inv.184"
+    },
+    {
+      "id": "roelof-ruijs",
+      "breakerNL": "Huwelijksakte omgeving Escharen/Tiel; RAR-patentscan/transcriptie",
+      "breakerEN": "Escharen/Tiel-area marriage act; RAR patent scan/transcription"
+    },
+    {
+      "id": "johanna-de-laat",
+      "breakerNL": "Zelfde huwelijksakte volledige tekst",
+      "breakerEN": "Same marriage act full text"
+    }
+  ],
+  "routeAssessmentNL": "Bevolkingsregister-/gezinskaartindexen strippen beroep (Erfgoed Leiden is de gevonden uitzondering); huwelijkindexen verschillen per archief (SVP heeft Profession, SGO/HGA niet); patentregisters zijn niet op naam geïndexeerd (RAR-transcriptie winter 2025 ~55 records; vrijstellingen: afwezigheid ≠ geen beroep); Delpher/WieWasWie/FamilySearch gaven geen bruikbare persoonsrecords voor de doelgroep. Negatieven gelden alleen voor het geïndexeerde open web, niet voor formulierdatabases, scans of CBG-kaarten.",
+  "routeAssessmentEN": "Population-register/family-card indexes strip occupation (Erfgoed Leiden is the exception found); marriage indexes vary by archive (SVP has Profession, SGO/HGA do not); patent registers are not name-indexed (RAR transcription winter 2025 ~55 records; exemptions: absence ≠ no occupation); Delpher/WieWasWie/FamilySearch gave no usable person records for the target set. Negatives cover only the indexed open web, not form databases, scans, or CBG cards.",
+  "dataHygieneNL": [
+    "catharina-kramp-senior samenvoegen in catharina-kramp-sr",
+    "confidence-waarden met kleine letters normaliseren (probable/confirmed/family-stated)",
+    "gedateerd 'zonder beroep' categorie none (Jobje van Dijk staat op domestic)",
+    "dagloner van Jan Francies Florijn Jr is inferentie-Possible, niet geverifieerd"
+  ],
+  "dataHygieneEN": [
+    "merge catharina-kramp-senior into catharina-kramp-sr",
+    "normalise lowercase confidence values (probable/confirmed/family-stated)",
+    "dated 'zonder beroep' category none (Jobje van Dijk currently domestic)",
+    "Jan Francies Florijn Jr dagloner is inference-based Possible, not verified"
+  ]
+}

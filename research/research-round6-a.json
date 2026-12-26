@@ -1,0 +1,117 @@
+{
+  "round": "6a",
+  "date": "2026-12-26",
+  "targets": [
+    "Hontenisse marriage 27 Apr 1822 Talboom/de Vijlder + bijlagen",
+    "Oude-Tonge marriage 2 May 1845 Koert/Menheer"
+  ],
+  "method": "Web search/open only; no paid/contact/login; Open Archieven API not used (429 hard stop, not circumvented); no original scan inspected, nothing Confirmed",
+  "headlineCorrections": [
+    {
+      "claim": "Hontenisse huwelijksbijlagen 1811-1877 lost in 1877 (Genver: 'in 1877 verloren gegaan door menselijk falen'); Zeeuws Archief: Oost-Zeeuws-Vlaanderen bijlagen pre-1877 destroyed. Rounds 3d/4d/5d wrongly expected 1822 bijlagen on DGS 6580724; marriage act survives and suffices.",
+      "confidence": "Probable",
+      "sources": [
+        "https://genver.nl/nederland/zeeland/hontenisse/",
+        "https://www.zeeuwsarchief.nl/huwelijksbijlagen-online/?mc_cid=9165d2da1e&mc_eid=5f8d2eb3d9"
+      ]
+    },
+    {
+      "claim": "RHC VPGO toegang 1131 Huwelijksakten Oude-Tonge 1845 inv.1035 derived, now bracketed: 1839=1029, 1846=1036 (WieWasWie indexed), 1861=1051. Akte number unknown, do not guess.",
+      "confidence": "Probable",
+      "sources": [
+        "https://www.wiewaswie.nl/nl/persoon/ark:37283/bbcvksxb",
+        "https://genver.nl/zh/bs1143.htm"
+      ]
+    }
+  ],
+  "updates": {
+    "anne-marie-de-vijlder": {
+      "confidence": "Probable",
+      "father": "cornelis-de-vijlder-1742",
+      "mother": "agneta-gillion-1760",
+      "noteAppendNL": "Ronde 6 (26 dec 2026): Ouders blijven waarschijnlijk (alleen GeneaNet dewaalj, geen akte gelezen). Huwelijksbijlagen Hontenisse 1811-1877 in 1877 verloren; huwelijksakte 27-4-1822 Zeeuws Archief toegang 25 HON-H-1822 (akte nr onbekend), geboorte HON-G-1797/DGS 6580687, 2e huwelijk 1836 HON-H-1836/DGS 6580725, overlijden HON-O-1852/DGS 6580741 moeten bevestigen.",
+      "noteAppendEN": "Round 6 (26 Dec 2026): Parents remain Probable (GeneaNet dewaalj only, no act read). Hontenisse marriage supplements 1811-1877 lost in 1877; marriage act 27 Apr 1822 Zeeuws Archief access 25 HON-H-1822 (act no. unknown), birth HON-G-1797/DGS 6580687, 2nd marriage 1836 HON-H-1836/DGS 6580725, death HON-O-1852/DGS 6580741 must confirm."
+    },
+    "anthonij-talboom": {
+      "confidence": "Probable",
+      "identityConflict": "1786-1829 (Sanders Ruifrok) vs 1791-1834 (GeneaNet/tree) vs c.1764-1834 (Beumer/Ridder unsourced); father Bonifacius vs Jean unresolved",
+      "noteAppendNL": "Ronde 6: Identiteit nog onopgelost; geen geindexeerde transcriptie van huwelijk 1822 of overlijden 15-4-1834 gevonden. Beslissend: HON-H-1822, overlijden HON-O-1834/DGS 6580740, afkondigingen DGS 6580734, bevolking 1825-1850 MMBC-BW3. Bijlagen verloren 1877.",
+      "noteAppendEN": "Round 6: Identity still unresolved; no indexed transcription of 1822 marriage or 15 Apr 1834 death found. Deciding: HON-H-1822, death HON-O-1834/DGS 6580740, banns DGS 6580734, population register 1825-1850 MMBC-BW3. Supplements lost 1877."
+    },
+    "tannetje-menheer": {
+      "confidence": "Possible",
+      "confidenceChange": "Probable -> Possible (parentage/birth Possible only after Dirksland negative; keep father/mother links with note, or unlink if coordinator applies note-only Possible)",
+      "father": "cornelis-menheer",
+      "mother": "lena-dekker",
+      "noteAppendNL": "Ronde 6: Ouders/geboorte slechts mogelijk; huwelijksakte Oude-Tonge 2-5-1845 RHC VPGO toegang 1131 inv.1035 (afgeleid, begrensd door 1846=1036) + bijlagen DGS 6581242 beslissen (Tannetje=Teuntje 1809, jongere zus elders, of verkeerde ouders).",
+      "noteAppendEN": "Round 6: Parents/birth Possible only; marriage act Oude-Tonge 2 May 1845 RHC VPGO access 1131 inv.1035 (derived, bracketed by 1846=1036) + supplements DGS 6581242 decide (Tannetje=Teuntje 1809, younger sister elsewhere, or wrong parents)."
+    },
+    "willem-koert": {
+      "confidence": "Possible",
+      "identity": "Unknown (age/birthplace/parents/occupation unknown; not Willem Koert bapt.1751 d.1837)",
+      "noteAppendNL": "Ronde 6: Herkomst onbekend; oudere Oude-Tonge Koert-cluster slechts mogelijke verwantschap, niet samenvoegen. Akte 1845 inv.1035 + bijlagen DGS 6581242 (militiebewijs) beslissen.",
+      "noteAppendEN": "Round 6: Origin unknown; older Oude-Tonge Koert cluster Possible kin only, do not merge. 1845 act inv.1035 + supplements DGS 6581242 (militia proof) decide."
+    },
+    "cornelis-koert": {
+      "confidence": "Probable",
+      "noteAppendNL": "Ronde 6: Geboorteakte 2-1-1848 Oude-Tonge RHC 1131 inv.37 (afgeleid: 1845=34, 1849=38), DGS 6427170; beroep vader daar te lezen.",
+      "noteAppendEN": "Round 6: Birth act 2 Jan 1848 Oude-Tonge RHC 1131 inv.37 (derived: 1845=34, 1849=38), DGS 6427170; father's occupation there."
+    },
+    "elisabeth-talboom": {
+      "confidence": "Probable",
+      "noteAppendNL": "Ronde 6: Geboorteakte Hontenisse 20-3-1823 toegang 25 HON-G-1823 (patroon), DGS 6580691.",
+      "noteAppendEN": "Round 6: Birth act Hontenisse 20 Mar 1823 access 25 HON-G-1823 (pattern), DGS 6580691."
+    }
+  },
+  "newPeople": [],
+  "doNotMerge": [
+    "Judoca Schelfhout (1758-19 May 1802) vs Johanna/Johanna Judoca Schelfhoudt (1767-28 Sep 1802)",
+    "Willem Koert groom 1845 vs Willem Koert bapt.5 Apr 1751 d.7 Sep 1837",
+    "Pieter Koert b.17 Oct 1842 Oude-Tonge (son of Jacob Koert x Willemtje Kasteleijn, unsourced tree) is not a child/sibling lead for Willem x Tannetje",
+    "Tannetje Menheer vs Teuntje Menheer b.28 May 1809 until 1845 act/bijlagen read"
+  ],
+  "archiveRefs": [
+    {
+      "record": "Huwelijk Talboom x de Vijlder 27 Apr 1822",
+      "ref": "Zeeuws Archief toegang 25 inv. HON-H-1822, akte unknown (akte 39=27 Aug 1822 attested same register)",
+      "dgs": "6580724 (marriages; bijlagen lost 1877)"
+    },
+    {
+      "record": "Geboorte Anne Marie de Vijlder 29 Nov 1797",
+      "ref": "Zeeuws Archief toegang 25 HON-G-1797 (pattern; verify Republican-year label)",
+      "dgs": "6580687"
+    },
+    {
+      "record": "Overlijden Anthonij Talboom 15 Apr 1834",
+      "ref": "Zeeuws Archief toegang 25 HON-O-1834 (pattern)",
+      "dgs": "6580740"
+    },
+    {
+      "record": "Huwelijk Anne Marie x Jacobus de Bakker 1836",
+      "ref": "Zeeuws Archief toegang 25 HON-H-1836 (pattern)",
+      "dgs": "6580725"
+    },
+    {
+      "record": "Overlijden Anne Marie 28 Jan 1852",
+      "ref": "Zeeuws Archief toegang 25 HON-O-1852 (pattern)",
+      "dgs": "6580741"
+    },
+    {
+      "record": "Huwelijk Koert x Menheer 2 May 1845",
+      "ref": "RHC VPGO toegang 1131 inv.1035 derived/bracketed, akte unknown; NA dubbelen 3.214.02, afkondigingen 3.214.05",
+      "dgs": "6427177 huwelijk; 6581242 bijlagen 1844-1851; 6581239 aangiften/afkondigingen"
+    },
+    {
+      "record": "Geboorte Cornelis Koert 2 Jan 1848",
+      "ref": "RHC VPGO toegang 1131 inv.37 derived",
+      "dgs": "6427170"
+    }
+  ],
+  "negativeScope": "Indexed open web only 26 Dec 2026 (exact-name/place/year, site:wiewaswie.nl, HON- refs); no indexed transcription naming either couple's parents retrieved. Not covered: Zeeuwen Gezocht/WieWasWie form name search (direct WieWasWie open = bot check), FamilySearch image browse by DGS, RHC catalogue, unindexed scans. Not proof acts are unindexed.",
+  "nextStepsBrowserRequired": [
+    "Zeeuwen Gezocht/WieWasWie name search Talboom x de Vijlder 1822 -> scan HON-H-1822; do not seek bijlagen (lost)",
+    "Same sitting HON-G-1797, HON-O-1834, HON-H-1836, HON-O-1852, HON-G-1823",
+    "WieWasWie Koert x Menheer 1845 -> verify inv.1035 in RHC catalogue, scan act + bijlagen DGS 6581242",
+    "Cornelis Koert birth act inv.37/DGS 6427170; Oude-Tonge bevolking c.1845-1861"
+  ]
+}

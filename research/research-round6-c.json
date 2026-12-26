@@ -1,0 +1,227 @@
+{
+  "round": "6C",
+  "date": "2026-12-26",
+  "batch": "round6 batch3",
+  "method": "Web search/text-fetch only; no live browser, no paid, no contact, no Open Archieven API call (429 not triggered). No original scan inspected; nothing new Confirmed.",
+  "confidence_scale": {
+    "Confirmed": "original inspected",
+    "Probable": "archive index/converging",
+    "Possible": "hypothesis/compiled lead",
+    "Unknown": "not found"
+  },
+  "read_first": [
+    "merge-audit/output/research/merge-audit-2026-12-26.md",
+    "research-round2-a.md",
+    "research-round2-d.md §5",
+    "research-round3-a.md §1",
+    "research-round3-d.md §3",
+    "research-round4-a.md §1",
+    "research-round5-d.md §§3.4-3.6",
+    "github-research/new-dorothea.md",
+    "github-research/Dorothea-Heiligers.md",
+    "github-research/new-gaps-dejong.md"
+  ],
+  "targets": [
+    {
+      "id": "philippus-de-jong-x-catharina-bees",
+      "persons": [
+        "philippus-de-jong-potdealer",
+        "catharina-bees",
+        "jacobus-filippus-de-jong"
+      ],
+      "verdict": {
+        "parents_occupations_residences_1823": "Probable",
+        "ondertrouw": "Unknown",
+        "marriage": "Unknown",
+        "origins_baptisms_deaths": "Unknown"
+      },
+      "facts": [
+        "Jacobus Filippus bapt Amsterdam Mozes- en Aäronkerk 26 Jul 1801, SAA 5001 inv.314 p.62, sponsors Jacobus Merts + Anna Maria Kalf",
+        "Leiden marriage 18 Sep 1823 ELO 0516/4814 akte 169: Philippus pot dealer Delft, Catharina pot dealer Leiden, both present/consenting; act gives son 26 Aug 1801 (conflict preserved)",
+        "Jacobus d Leiden 10 Dec 1842 ELO 0516/4963 akte 1167"
+      ],
+      "refs": [
+        "https://www.openarchieven.nl/saa:24e16aeb-23e2-48ed-8e67-44385b42a5bd",
+        "https://www.openarchieven.nl/elo:0a2029f6-65de-8a1f-b965-a66bce996549",
+        "https://beta.archief.amsterdam/bronnen/dtb-voor-1811",
+        "https://beta.archief.amsterdam/bronnen/45-ondertrouwregisters-1565-1811",
+        "https://middleware.erfgoeddelft.nl/assets/f3cb80f0-5f11-4240-82c9-f179ac98fd0c.pdf"
+      ],
+      "negative_scope": "Exact couple + Beets/Beest variant web searches: guides/noise only. Round-3 OA census Catharina Bees=13 (3 ours, no ondertrouw) stands unretested.",
+      "do_not_merge": [
+        "Poeldijk Philippus bapt 1780/1783"
+      ],
+      "unopened_leads": [
+        "Alkmaar notarial Catharina Bees 16 Apr 1814 raa:58944bb4-a048-d807-de2d-6262b9e02cdf",
+        "Johanna Catharina Elisabet Bees witness Amsterdam baptism 25 Jun 1810 saa:2b7d26d8"
+      ],
+      "live_session_spec": [
+        "SAA Indexen Ondertrouwregisters (5001 inv.640-660, Jun1795-Feb1811): Philippus de Jong x Bees/Beets/Beest/Baes/de Bees/Beek 1790-1805; bride-only, groom-only, witness Merts/Kalf passes",
+        "ELO Personen Leiden same variants; ELO 1004 inv.211/212, RK Bakkersteeg inv.294; check Leiden huwelijksbijlagen 1823 akte 169 survival",
+        "Erfgoed Delft Collectie ondertrouw archief 14 inv.115,116,123-145,20-32,68-89",
+        "RA Alkmaar Catharina Bees 1814 elimination"
+      ],
+      "data_flag": "jacobus-filippus-de-jong birth=1801-07-26 is baptism date; note says birth unknown. Recommend birth null/baptism field.",
+      "noteNL": "Waarschijnlijk/Onbekend — Philippus de Jong, pottenkoopman te Delft, en Catharina Bees, pottenkoopvrouw te Leiden, waren de ouders van Jacobus Filippus (gedoopt Amsterdam 26 juli 1801); hun ondertrouw, huwelijk en herkomst zijn nog niet gevonden.",
+      "noteEN": "Probable/Unknown — Philippus de Jong, pot dealer at Delft, and Catharina Bees, pot dealer at Leiden, were the parents of Jacobus Filippus (baptised Amsterdam 26 July 1801); their banns, marriage and origins have not yet been found."
+    },
+    {
+      "id": "veronica-rusting-medemblik-akte9-1893",
+      "persons": [
+        "veronica-rusting",
+        "gerardus-antonius-rusting"
+      ],
+      "verdict": {
+        "twin_17feb1893_medemblik": "Probable",
+        "death": "Unknown",
+        "birth_act_number_veronica": "Unknown"
+      },
+      "correction": "Round5D 'akte 9 names both children' too narrow: two WFA entries same day/parents; each twin normally separate numbered act. Test = akten 8+9+10 together, not akte 9 alone.",
+      "facts": [
+        "Gerardus Antonius b Medemblik 17 Feb 1893 akte 9 (compiled), d 27 May 1893 akte 42 NHA 358.76 inv.31893",
+        "Two WFA 1709-15 inv.1893g entries same day/parents Teunis Rusting x Aafje Koppes",
+        "Veronica m Bernardus Florijn Hoorn 27 Jun 1918 akte 39 NHA 358.59 inv.21918"
+      ],
+      "new_refs": {
+        "familysearch_film_geboorten_1893_1902": "10725236",
+        "images_1893": "2/26",
+        "film_tafels_1883_1902": "10725283",
+        "tafels_geboorten_1893_1902_images": "66/97",
+        "film_overlijden_1893_1902": "10725273",
+        "genver": "https://genver.nl/nederland/noord-holland/medemblik/",
+        "genver_caveat": "taken-over data, not re-checked; film numbers Probable until viewer confirms"
+      },
+      "refs": [
+        "wfa:0336DA16-1A88-4198-B019-7BDC312F295A",
+        "nha:DAF15BC0-039C-4BEF-82BB-C7ABCD8AA135"
+      ],
+      "negative_scope": "Exact twin/akte + death web searches: no person-level hit.",
+      "live_session_spec": [
+        "FamilySearch film 10725236 images 2-10: transcribe Medemblik geboorten 1893 akten 8,9,10 full (times, declarant, witnesses, twin wording, margins)",
+        "If Veronica not akte 8/10: tafels film 10725283 images 66-97 letter R",
+        "Film 10725273 Gerardus overlijden akte 42",
+        "Hoorn huwelijk 1918 akte 39 full (bride age/birthplace/beroep)",
+        "Death index WieWasWie/NHA Hoorn+Amsterdam 1935-1970; CBG card permission/paid only"
+      ],
+      "data_flag": "veronica-rusting birth/birthPlace set with confidence Probable while note cautions against stating as fact; render as probable.",
+      "noteNL": "Waarschijnlijk/Onbekend — Veronica Catharina Rusting was vermoedelijk een tweelingzus van Gerardus Antonius (Medemblik 17 februari 1893, geboorteakte 9; overleden 27 mei 1893, akte 42); de akten 8–10 samen beslissen. Haar overlijden is onbekend.",
+      "noteEN": "Probable/Unknown — Veronica Catharina Rusting was probably a twin of Gerardus Antonius (Medemblik 17 February 1893, birth act 9; died 27 May 1893, act 42); acts 8–10 together decide. Her death is unknown."
+    },
+    {
+      "id": "dorothea-heiligers-haarlem-supplements",
+      "persons": [
+        "dorothea-heiligers",
+        "anna-maria-heiligers-1821"
+      ],
+      "verdict": {
+        "birth_1849-07-27_haarlem": "Probable",
+        "mother_anna_maria_1821": "Probable",
+        "father": "Unknown",
+        "recognition_1874-08-07": "Probable",
+        "supplements_inspected": false
+      },
+      "facts": [
+        "Birth NHA 358.46/11849 mother Anna Maria, recognition 7 Aug 1874 index/margin",
+        "Marriage Haarlem 19 Aug 1874 NHA 358.46/21874 akte 217 (register, NOT supplements), dienstbode age 25",
+        "Mother probably Anna Maria b Haarlem 8 Oct 1821, Jan Heiligers x Wilhelmina Wageman; Tit wife probably younger namesake (round2A)"
+      ],
+      "image_ranges_genver": {
+        "geboorten_1849": "457/689, index 690/698 (film 10716352)",
+        "huwelijken_1874": "170/335, index 336/350 (film 10716409)",
+        "bijlagen_1874_1_210": "627/1653",
+        "bijlagen_1874_211_324": "8/626 (film 10717078) — bijlage 217 near start",
+        "huwelijksaangiften_1874": "364/452",
+        "afkondigingen_1874": "134/278",
+        "source": "https://genver.nl/files/ndx4all.php-id-0392.html"
+      },
+      "refs": [
+        "https://www.openarchieven.nl/nha:8198236F-C804-4BC6-A9E5-63E9440CAE4A",
+        "https://www.openarchieven.nl/nha:0A3C7A7C-00AC-41EE-B173-A65826FB3A39",
+        "https://www.familysearch.org/nl/search/collection/2020117",
+        "https://www.genealogieonline.nl/en/van-t-schip-stamboom/I23430.php"
+      ],
+      "do_not_merge": [
+        "Dorothea Heiligers x Frederik Timmer (Heemstede 1856; Amsterdam 1880 SAA 5009 inv.1624 p.46)",
+        "Rotterdam Dorothea b 23 Sep 1858"
+      ],
+      "live_session_spec": [
+        "Film 10717078 images 8/626 forward to bijlage 217: transcribe all documents (birth extract father field/informant/address/margin, Anna Maria consent/recognition, father death extract or NN declaration)",
+        "Film 10716352 images 457-689: 27 Jul 1849 act + recognition margin",
+        "Film 10716409 images 170-335: akte 217 full, witnesses vs compiled Salman/Rooijers/Nijssen/Boom",
+        "Aangiften 1874 img 364/452; afkondigingen 134/278",
+        "Stop if film restricted; record restriction, no pay"
+      ],
+      "noteNL": "Waarschijnlijk/Onbekend — Dorothea Heiligers (Haarlem 27 juli 1849 – Amsterdam 20 november 1923) was vermoedelijk een dochter van Anna Maria Heiligers (Haarlem 8 oktober 1821), die haar op 7 augustus 1874 erkende; haar vader is onbekend. De Haarlemse huwelijksbijlagen 1874 (bijlage 217) zijn nog niet ingezien.",
+      "noteEN": "Probable/Unknown — Dorothea Heiligers (Haarlem 27 July 1849 – Amsterdam 20 November 1923) was probably a daughter of Anna Maria Heiligers (Haarlem 8 October 1821), who acknowledged her on 7 August 1874; her father is unknown. The Haarlem 1874 marriage supplements (bundle 217) have not yet been inspected."
+    },
+    {
+      "id": "augusta-herreur-saa5009-inv600",
+      "persons": [
+        "augusta-herreur",
+        "hillegonda-heruer"
+      ],
+      "verdict": {
+        "birth_1864-01-26_amsterdam": "Probable",
+        "mother_hillegonda": "Probable",
+        "father": "Unknown",
+        "death": "Unknown",
+        "inv600_deel1_1864": "Probable-high sequence deduction, not citation",
+        "birth_akte_number_page": "Unknown"
+      },
+      "facts": [
+        "Leiden marriage 31 Aug 1887 ELO 0516/4883 akte 218, father NN, mother Allegonda Herreur",
+        "Leiden 1887 bijlagen lost 1945 (round2A) — route closed",
+        "SAA 5009 no name index; eenjarige tafel gives aangiftedatum+deel+blad; tafel date = declaration date; BS fully Transkribus-searchable (HTR)"
+      ],
+      "refs": [
+        "https://www.openarchieven.nl/elo:1f129583-f02c-84a9-25e5-ceee7f8da0b0",
+        "https://beta.archief.amsterdam/bronnen/burgerlijke-stand",
+        "https://beta.archief.amsterdam/index.php/bronnen/burgerlijke-stand-beta"
+      ],
+      "live_session_spec": [
+        "SAA 5009 Geboorten Eenjarige tafels 1864 letter H: Herruer/Herreur/Heruer/Herour; record aangiftedatum/deel/blad+v",
+        "Transkribus variants parallel; tienjarige tafel 1863-1872 G-K fallback",
+        "Open deel 1 (expected inv.600) at blad: akte no, address, mother age/beroep, father field verbatim, declarant/witnesses, margin erkenning",
+        "Follow tafel over inv.600 deduction if conflict"
+      ],
+      "data_flag": "augusta-herreur confidence Confirmed stricter than birth evidence (act unpulled); recommend Probable or scope Confirmed to identity/marriage.",
+      "noteNL": "Waarschijnlijk/Onbekend — Augusta Maria Allegonda Herreur werd 26 januari 1864 te Amsterdam geboren als dochter van Hillegonda (Allegonda) Herruer; haar vader en overlijden zijn onbekend. Haar geboorteakte wordt via de eenjarige tafel 1864 gezocht in SAA 5009 (vermoedelijk inv.600, deel 1).",
+      "noteEN": "Probable/Unknown — Augusta Maria Allegonda Herreur was born at Amsterdam on 26 January 1864, daughter of Hillegonda (Allegonda) Herruer; her father and death are unknown. Her birth act is sought via the 1864 one-year index in SAA 5009 (probably inv.600, part 1)."
+    },
+    {
+      "id": "cornelia-jacoba-noordholland-saa5009-inv820",
+      "persons": [
+        "cornelia-jacoba-noordholland"
+      ],
+      "verdict": {
+        "birth_1887-02-03_amsterdam": "Probable-high (patient register)",
+        "civil_akte_number_page": "Unknown",
+        "inv820_deel1": "Probable expected volume"
+      },
+      "facts": [
+        "Binnengasthuis patient register SAA 5268 inv.2589 b Amsterdam 3 Feb 1887",
+        "m Hendrick Janus Winnipeg 13 Mar 1919 Manitoba index",
+        "inv.820 anchors HTR: p.131=7 Feb 1887 akte1519ff, p.139-140=9 Feb, p.144=11 Feb; 3 Feb birth declared 3-6 Feb falls before p.131 (inference, not fact)"
+      ],
+      "refs": [
+        "https://www.openarchieven.nl/transcripties/toon/NL-AsdSAA_1931865_131",
+        "https://beta.archief.amsterdam/bronnen/burgerlijke-stand"
+      ],
+      "live_session_spec": [
+        "SAA 5009 Geboorten Eenjarige tafels 1887 letter N: Noordholland/Noord-Holland/Noordhollands; aangiftedatum/deel/blad+v",
+        "Transkribus 'Cornelia Jacoba' + Noordholland/Hoortholland/Noordhollant (HTR garble documented 1879)",
+        "Open inv.820 at blad or browse backward from p.131: akte no, address, parents ages/beroepen, declarant, witnesses, margins",
+        "Follow tafel deel over inv.820 if conflict"
+      ],
+      "noteNL": "Waarschijnlijk — Cornelia Jacoba Noordholland werd vermoedelijk 3 februari 1887 te Amsterdam geboren (patiëntenregister Binnengasthuis); haar burgerlijke geboorteakte wordt via de eenjarige tafel 1887 gezocht in SAA 5009 inv.820 (deel 1, vóór p.131).",
+      "noteEN": "Probable — Cornelia Jacoba Noordholland was probably born at Amsterdam on 3 February 1887 (Binnengasthuis patient register); her civil birth act is sought via the 1887 one-year index in SAA 5009 inv.820 (part 1, before p.131)."
+    }
+  ],
+  "ranked_next": [
+    "FamilySearch 10725236 img2-10 Medemblik akten 8-10/1893",
+    "FamilySearch 10717078 bijlage217; 10716352; 10716409 akte217",
+    "SAA eenjarige tafels 1864 H + 1887 N, Transkribus variants",
+    "SAA Indexen ondertrouw Philippus x Bees variants; ELO; Delft; Alkmaar 1814",
+    "Permission/paid only: CBG persoonskaart Veronica Rusting"
+  ]
+}
