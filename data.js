@@ -23024,8 +23024,8 @@ window.FAMILY_DATA = {
    "spouse": "jacoba-johanna-koppies",
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "Polderwerker, later pakhuisknecht Hoorn; migreerde naar Noord-Holland, getr. 19 sep 1884 Hoorn. Verificatie 26 dec 2026: BS geboorte Ossenisse 12 feb 1855 (Zeeuws Archief zar:3F7A888D-DAEF-47A1-8DC5-BF4DF249F7EB); BS huwelijk Hoorn 19 sep 1884 (NHA nha:938EE317-7F3D-48F4-B1C4-69628AF1E5A5).",
-   "noteEN": "Polder worker, later warehouse servant at Hoorn; migrated to Noord-Holland, m. 19 Sep 1884 Hoorn. Verification 26 Dec 2026: BS birth Ossenisse 12 Feb 1855 (Zeeuws Archief zar:3F7A888D-DAEF-47A1-8DC5-BF4DF249F7EB); BS marriage Hoorn 19 Sep 1884 (NHA nha:938EE317-7F3D-48F4-B1C4-69628AF1E5A5).",
+   "noteNL": "Polderwerker, later pakhuisknecht Hoorn; migreerde naar Noord-Holland, getr. 19 sep 1884 Hoorn. Verificatie 26 dec 2026: BS geboorte Ossenisse 12 feb 1855 (Zeeuws Archief zar:3F7A888D-DAEF-47A1-8DC5-BF4DF249F7EB); BS huwelijk Hoorn 19 sep 1884 (NHA nha:938EE317-7F3D-48F4-B1C4-69628AF1E5A5). Bakkerijverhaal (familie, 26 dec 2026) onbewezen: geen bakker/bakkerij gevonden; pakhuisknecht nog in 1918.",
+   "noteEN": "Polder worker, later warehouse servant at Hoorn; migrated to Noord-Holland, m. 19 Sep 1884 Hoorn. Verification 26 Dec 2026: BS birth Ossenisse 12 Feb 1855 (Zeeuws Archief zar:3F7A888D-DAEF-47A1-8DC5-BF4DF249F7EB); BS marriage Hoorn 19 Sep 1884 (NHA nha:938EE317-7F3D-48F4-B1C4-69628AF1E5A5). Bakery story (family, 26 Dec 2026) unsupported: no baker/bakery found; warehouse hand still in 1918.",
    "occNL": "polderwerker, later pakhuisknecht (Hoorn)",
    "occEN": "polder labourer, later warehouse servant/hand (Hoorn)",
    "occCategory": "labour",
@@ -23096,8 +23096,8 @@ window.FAMILY_DATA = {
    "spouse": "aafje-koppes",
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "Getr. 4 apr 1883 Spanbroek Aafje Koppes. Verificatie 26 dec 2026: BS geboorte Spanbroek 22 dec 1856 (Westfries Archief wfa:3EA5773F-8875-446B-B400-4ED6137E19A2); BS huwelijk Spanbroek 4 apr 1883 (NHA nha:B7406CF1-B7D9-4E3A-B370-E4E5111ADEAB); NS-personeelsregisterindex Utrecht (HUA hua:66CE5D2E-C4E0-2D86-E053-4701000AC26F).",
-   "noteEN": "M. 4 Apr 1883 Spanbroek Aafje Koppes. Verification 26 Dec 2026: BS birth Spanbroek 22 Dec 1856 (Westfries Archief wfa:3EA5773F-8875-446B-B400-4ED6137E19A2); BS marriage Spanbroek 4 Apr 1883 (NHA nha:B7406CF1-B7D9-4E3A-B370-E4E5111ADEAB); NS personnel-register index Utrecht (HUA hua:66CE5D2E-C4E0-2D86-E053-4701000AC26F).",
+   "noteNL": "Getr. 4 apr 1883 Spanbroek Aafje Koppes. Verificatie 26 dec 2026: BS geboorte Spanbroek 22 dec 1856 (Westfries Archief wfa:3EA5773F-8875-446B-B400-4ED6137E19A2); BS huwelijk Spanbroek 4 apr 1883 (NHA nha:B7406CF1-B7D9-4E3A-B370-E4E5111ADEAB); NS-personeelsregisterindex Utrecht (HUA hua:66CE5D2E-C4E0-2D86-E053-4701000AC26F). Bakkerijonderzoek 26 dec 2026: broodbakker 1883 is enige bakkerijbewijs; eigen bakkerij of knecht, plaats en adres onbekend.",
+   "noteEN": "M. 4 Apr 1883 Spanbroek Aafje Koppes. Verification 26 Dec 2026: BS birth Spanbroek 22 Dec 1856 (Westfries Archief wfa:3EA5773F-8875-446B-B400-4ED6137E19A2); BS marriage Spanbroek 4 Apr 1883 (NHA nha:B7406CF1-B7D9-4E3A-B370-E4E5111ADEAB); NS personnel-register index Utrecht (HUA hua:66CE5D2E-C4E0-2D86-E053-4701000AC26F). Bakery research 26 Dec 2026: bread baker in 1883 is the only bakery evidence; own bakery or journeyman, town and address unknown.",
    "occNL": "broodbakker, later besteller aan de Hollandsche Spoor",
    "occEN": "bread baker, later Hollandsche Spoor railway deliveryman/messenger",
    "occCategory": "trade",
@@ -30634,6 +30634,13 @@ window.FAMILY_DATA = {
    "en": "Check 26 Dec 2026: Bernard Dykgraaf Watsonville obituary 2025; Lorenzo/Jacob Washington-Oregon; Boermeester Newton/Dartmouth/WWII Registry/Borelli 2025; Sucher South Bend minutes and SSA index. Living people named only where an obituary named them; no contact details. Report research/research-us-descendants.md.",
    "confidence": "Probable",
    "url": "https://www.avemariamemorialchapel.com/obituaries/bernard-dykgraaf"
+  },
+  {
+   "titleNL": "Bakkerijonderzoek 26 dec 2026",
+   "titleEN": "Bakery research 26 Dec 2026",
+   "nl": "research/research-bakery.md: Petrus als bakker onbewezen; Teunis broodbakker 1883 (transcriptie NHA 358 inv.119 akte 1), besteller 1918; geen winkel/adres gevonden.",
+   "en": "research/research-bakery.md: Petrus as baker unsupported; Teunis bread baker 1883 (transcription NHA 358 inv.119 akte 1), deliveryman 1918; no shop/address found.",
+   "confidence": "Probable"
   }
  ],
  "stories": [
@@ -32169,6 +32176,22 @@ window.FAMILY_DATA = {
     "john-martin-boermeester"
    ],
    "person": "bernard-dykgraaf-1943"
+  },
+  {
+   "titleNL": "Van wie was de bakkerij?",
+   "titleEN": "Whose bakery?",
+   "nl": "Het familieverhaal plaatst een bakkerij bij Petrus Augustinus Florijn, vader van Trees’ vader Bernardus — maar daarvoor is geen bewijs gevonden: Petrus was polderwerker, later pakhuisknecht te Hoorn, nog zo in 1918. De gedocumenteerde bakker zit aan de andere kant: Teunis Rusting, Trees’ grootvader van moederskant, was broodbakker bij zijn huwelijk te Spanbroek in 1883 en in 1918 besteller aan de Hollandsche Spoor. Of hij een eigen bakkerij had of bij een ander werkte, en in welke plaats, is nog onbekend; geen winkelnaam of adres gevonden.",
+   "en": "Family story puts a bakery with Petrus Augustinus Florijn, father of Trees's father Bernardus — but no evidence was found: Petrus was a polder labourer, later a warehouse hand at Hoorn, still so in 1918. The documented baker is on the other side: Teunis Rusting, Trees's maternal grandfather, was a bread baker at his Spanbroek marriage in 1883 and a Hollandsche Spoor deliveryman by 1918. Whether he had his own bakery or worked in someone else's, and in which town, is not yet known; no shop name or address found.",
+   "confidence": "Probable",
+   "branches": [
+    "florijn"
+   ],
+   "people": [
+    "petrus-augustinus-florijn",
+    "teunis-rusting",
+    "bernardus-florijn"
+   ],
+   "person": "teunis-rusting"
   }
  ]
 };

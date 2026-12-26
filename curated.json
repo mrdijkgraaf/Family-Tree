@@ -474,6 +474,13 @@
    "en": "Check 26 Dec 2026: Bernard Dykgraaf Watsonville obituary 2025; Lorenzo/Jacob Washington-Oregon; Boermeester Newton/Dartmouth/WWII Registry/Borelli 2025; Sucher South Bend minutes and SSA index. Living people named only where an obituary named them; no contact details. Report research/research-us-descendants.md.",
    "confidence": "Probable",
    "url": "https://www.avemariamemorialchapel.com/obituaries/bernard-dykgraaf"
+  },
+  {
+   "titleNL": "Bakkerijonderzoek 26 dec 2026",
+   "titleEN": "Bakery research 26 Dec 2026",
+   "nl": "research/research-bakery.md: Petrus als bakker onbewezen; Teunis broodbakker 1883 (transcriptie NHA 358 inv.119 akte 1), besteller 1918; geen winkel/adres gevonden.",
+   "en": "research/research-bakery.md: Petrus as baker unsupported; Teunis bread baker 1883 (transcription NHA 358 inv.119 akte 1), deliveryman 1918; no shop/address found.",
+   "confidence": "Probable"
   }
  ],
  "stories": [
@@ -2009,6 +2016,22 @@
     "john-martin-boermeester"
    ],
    "person": "bernard-dykgraaf-1943"
+  },
+  {
+   "titleNL": "Van wie was de bakkerij?",
+   "titleEN": "Whose bakery?",
+   "nl": "Het familieverhaal plaatst een bakkerij bij Petrus Augustinus Florijn, vader van Trees’ vader Bernardus — maar daarvoor is geen bewijs gevonden: Petrus was polderwerker, later pakhuisknecht te Hoorn, nog zo in 1918. De gedocumenteerde bakker zit aan de andere kant: Teunis Rusting, Trees’ grootvader van moederskant, was broodbakker bij zijn huwelijk te Spanbroek in 1883 en in 1918 besteller aan de Hollandsche Spoor. Of hij een eigen bakkerij had of bij een ander werkte, en in welke plaats, is nog onbekend; geen winkelnaam of adres gevonden.",
+   "en": "Family story puts a bakery with Petrus Augustinus Florijn, father of Trees's father Bernardus — but no evidence was found: Petrus was a polder labourer, later a warehouse hand at Hoorn, still so in 1918. The documented baker is on the other side: Teunis Rusting, Trees's maternal grandfather, was a bread baker at his Spanbroek marriage in 1883 and a Hollandsche Spoor deliveryman by 1918. Whether he had his own bakery or worked in someone else's, and in which town, is not yet known; no shop name or address found.",
+   "confidence": "Probable",
+   "branches": [
+    "florijn"
+   ],
+   "people": [
+    "petrus-augustinus-florijn",
+    "teunis-rusting",
+    "bernardus-florijn"
+   ],
+   "person": "teunis-rusting"
   }
  ]
 }
