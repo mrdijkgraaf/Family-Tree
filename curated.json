@@ -481,6 +481,15 @@
    "nl": "research/research-bakery.md: Petrus als bakker onbewezen; Teunis broodbakker 1883 (transcriptie NHA 358 inv.119 akte 1), besteller 1918; geen winkel/adres gevonden.",
    "en": "research/research-bakery.md: Petrus as baker unsupported; Teunis bread baker 1883 (transcription NHA 358 inv.119 akte 1), deliveryman 1918; no shop/address found.",
    "confidence": "Probable"
+  },
+  {
+   "titleNL": "Found + Cuth: privacy en methode",
+   "titleEN": "Found + Cuth: privacy and method",
+   "nl": "0xBreadguy/found (MIT) en Cuths genealogie-strategieën geëvalueerd 26 dec 2026: privacy-projectie, levenshorizon, zwakste schakel en muur-tickets overgenomen als concept, eigen implementatie.",
+   "en": "0xBreadguy/found (MIT) and Cuth's genealogy strategies evaluated 26 Dec 2026: privacy projection, lifespan horizon, weakest link and brick-wall tickets adopted as concepts, own implementation.",
+   "confidence": "Confirmed",
+   "url": "https://github.com/0xBreadguy/found",
+   "people": []
   }
  ],
  "stories": [
@@ -2032,6 +2041,155 @@
     "bernardus-florijn"
    ],
    "person": "teunis-rusting"
+  },
+  {
+   "titleNL": "Inkt is bewijs",
+   "titleEN": "Ink is evidence",
+   "nl": "Geleend van Found: inktsterkte toont zekerheid, blauw toont betekenis — nooit omgekeerd. Een beroemde voorouder met dun bewijs ziet er beroemd én dun uit. Plus: wie geen overlijden heeft en binnen 110 jaar geboren is, geldt als levend en wordt in de gepubliceerde data geredigeerd.",
+   "en": "Borrowed from Found: ink strength shows confidence, blue shows significance — never swapped. A famous ancestor with thin proof looks famous and thin. Plus: anyone with no death on record born within 110 years counts as living and is redacted in published data.",
+   "confidence": "Confirmed",
+   "people": [],
+   "branches": []
+  }
+ ],
+ "tickets": [
+  {
+   "titleEN": "Augusta Herreur's father",
+   "titleNL": "Vader van Augusta Herreur",
+   "en": "Augusta Maria Allegonda Herreur (b. Amsterdam 26 Jan 1864), father NN in her 1887 Leiden marriage act; mother Hillegonda Herruer, unmarried servant.",
+   "nl": "Augusta Maria Allegonda Herreur (geb. Amsterdam 26 jan 1864), vader NN in haar Leidse huwelijksakte 1887; moeder Hillegonda Herruer, ongehuwde dienstbode.",
+   "unlockEN": "Amsterdam birth act SAA 5009 inv.600 (late Jan 1864) via eenjarige tafel letter H; Leiden huwelijksbijlagen destroyed 1945, route closed.",
+   "unlockNL": "Amsterdamse geboorteakte SAA 5009 inv.600 (eind jan 1864) via eenjarige tafel letter H; Leidse huwelijksbijlagen vernietigd 1945, route gesloten.",
+   "confidence": "Unknown",
+   "people": []
+  },
+  {
+   "titleEN": "Dorothea Heiligers' father",
+   "titleNL": "Vader van Dorothea Heiligers",
+   "en": "Dorothea Heiligers (Haarlem 27 Jul 1849), mother Anna Maria Heiligers, father unknown.",
+   "nl": "Dorothea Heiligers (Haarlem 27 jul 1849), moeder Anna Maria Heiligers, vader onbekend.",
+   "unlockEN": "Haarlem huwelijksbijlage 217 (19 Aug 1874) and birth/recognition act NHA 358.46/11849; FamilySearch film 10717078.",
+   "unlockNL": "Haarlemse huwelijksbijlage 217 (19 aug 1874) en geboorte-/erkenningsakte NHA 358.46/11849; FamilySearch film 10717078.",
+   "confidence": "Unknown",
+   "people": [
+    "dorothea-heiligers"
+   ]
+  },
+  {
+   "titleEN": "Who first took Dijkgraaf?",
+   "titleNL": "Wie nam als eerste Dijkgraaf aan?",
+   "en": "Crijn Leenderts Dijckgraaf d. Oudenhoorn before 30 Sep 1622; surname passed through daughter Aryaentge to Krijn Ariens; Arent is N.N.",
+   "nl": "Crijn Leenderts Dijckgraaf overl. Oudenhoorn voor 30 sep 1622; naam ging via dochter Aryaentge naar Krijn Ariens; Arent is N.N.",
+   "unlockEN": "NA 3.04.22 inv.3 (1594-98) and inv.4 (1669-89) Abbenbroek regesten — scans ordered 26 Dec 2026, order 30189; SVP 611 DIJKG citations.",
+   "unlockNL": "NA 3.04.22 inv.3 (1594-98) en inv.4 (1669-89) Abbenbroek-regesten — scans besteld 26 dec 2026, order 30189; SVP 611 DIJKG-citaties.",
+   "confidence": "Unknown",
+   "people": [
+    "crijn-leenderts-dijckgraaf"
+   ]
+  },
+  {
+   "titleEN": "Jansen / van Suijlekom origins",
+   "titleNL": "Herkomst Jansen / van Suijlekom",
+   "en": "Johannes Jansen c.1824 x Maria van Suijlekom c.1830, parents of Johannes Cornelis (Culemborg 1861); origins blocked.",
+   "nl": "Johannes Jansen ca.1824 x Maria van Suijlekom ca.1830, ouders van Johannes Cornelis (Culemborg 1861); herkomst geblokkeerd.",
+   "unlockEN": "Culemborg birth akte 161/1861 (names parents' ages/places) and Oosterhout marriage 1864 test.",
+   "unlockNL": "Culemborgse geboorteakte 161/1861 (leeftijden/plaatsen ouders) en Oosterhout-huwelijk 1864 als test.",
+   "confidence": "Unknown",
+   "people": [
+    "johannes-cornelis-jansen"
+   ]
+  },
+  {
+   "titleEN": "Ruijs / Hermans origins",
+   "titleNL": "Herkomst Ruijs / Hermans",
+   "en": "Roelof Ruijs x Johanna de Laat and Francis Ruijs x Petronella Hermans (Escharen) origins blocked; Heesch cluster not merged.",
+   "nl": "Roelof Ruijs x Johanna de Laat en Francis Ruijs x Petronella Hermans (Escharen) herkomst geblokkeerd; Heesch-cluster niet samengevoegd.",
+   "unlockEN": "BHIC Escharen marriages 1842 and 1864 full akten.",
+   "unlockNL": "BHIC Escharen-huwelijken 1842 en 1864 volledige akten.",
+   "confidence": "Unknown",
+   "people": [
+    "francis-ruijs"
+   ]
+  },
+  {
+   "titleEN": "Veronica Rusting twin + death",
+   "titleNL": "Veronica Rusting tweeling + overlijden",
+   "en": "Veronica Catharina Rusting b.1893, twin 17 Feb 1893 Probable, death unknown.",
+   "nl": "Veronica Catharina Rusting geb.1893, tweeling 17 feb 1893 Waarschijnlijk, overlijden onbekend.",
+   "unlockEN": "Medemblik film 10725236 akten 8, 9, 10 (twin test); CBG persoonskaart Bernardus may name spouse death.",
+   "unlockNL": "Medemblik film 10725236 akten 8, 9, 10 (tweelingtest); CBG-persoonskaart Bernardus kan overlijden partner noemen.",
+   "confidence": "Unknown",
+   "people": []
+  },
+  {
+   "titleEN": "Cornelia Jacoba Noordholland birth",
+   "titleNL": "Geboorte Cornelia Jacoba Noordholland",
+   "en": "Alida's sister, b. Amsterdam 3 Feb 1887 per patient register, married Hendrik Janus Winnipeg 13 Mar 1919; birth act not found.",
+   "nl": "Zus van Alida, geb. Amsterdam 3 feb 1887 volgens patientenregister, gehuwd Hendrik Janus Winnipeg 13 mrt 1919; geboorteakte niet gevonden.",
+   "unlockEN": "SAA 5009 inv.820 pp.115-135 via eenjarige tafel N; Manitoba marriage certificate 13 Mar 1919 (paid, permission).",
+   "unlockNL": "SAA 5009 inv.820 pp.115-135 via eenjarige tafel N; Manitoba-huwelijkscertificaat 13 mrt 1919 (betaald, toestemming).",
+   "confidence": "Unknown",
+   "people": [
+    "cornelia-jacoba-noordholland"
+   ]
+  },
+  {
+   "titleEN": "Hendrik Janus identity",
+   "titleNL": "Identiteit Hendrik Janus",
+   "en": "Possible Dionicius Hendricus Janus of Bennebroek; if so, second cousin of his wife Cornelia.",
+   "nl": "Mogelijk Dionicius Hendricus Janus uit Bennebroek; zo ja, achterneef van zijn vrouw Cornelia.",
+   "unlockEN": "Manitoba marriage certificate + Bennebroek birth act c.1882 + passenger/homestead records.",
+   "unlockNL": "Manitoba-huwelijkscertificaat + Bennebroekse geboorteakte ca.1882 + passagiers-/homesteadrecords.",
+   "confidence": "Unknown",
+   "people": [
+    "hendrik-janus"
+   ]
+  },
+  {
+   "titleEN": "Diny Florijn in Australia",
+   "titleNL": "Diny Florijn in Australië",
+   "en": "Bernardina Theresia Maria Florijn c.1926-29 x Johannes Potvliet, emigrated Australia; no record web-indexed.",
+   "nl": "Bernardina Theresia Maria Florijn ca.1926-29 x Johannes Potvliet, geëmigreerd naar Australië; geen record web-geïndexeerd.",
+   "unlockEN": "Nationaal Archief emigration cards 2.05.159 Potvliet inv.5/20/27/28/42, Florijn inv.2/12/27/28/33; family city/ship/year.",
+   "unlockNL": "Nationaal Archief emigratiekaarten 2.05.159 Potvliet inv.5/20/27/28/42, Florijn inv.2/12/27/28/33; stad/schip/jaar van familie.",
+   "confidence": "Unknown",
+   "people": [
+    "bernardina-florijn-diny"
+   ]
+  },
+  {
+   "titleEN": "Zuster Rita in Suriname",
+   "titleNL": "Zuster Rita in Suriname",
+   "en": "Jacoba Florijn, nun Rita, nursing Suriname many years; congregation Probable Zusters van Liefde Tilburg, not person-proven.",
+   "nl": "Jacoba Florijn, zuster Rita, jaren verpleging Suriname; congregatie Waarschijnlijk Zusters van Liefde Tilburg, niet persoon-bewezen.",
+   "unlockEN": "Tilburg provincialaat / ENK AR-Z153 register (contact needs permission); KNSM passenger klappers 1949-51 SAA 30565 inv.1661-62.",
+   "unlockNL": "Tilburgs provincialaat / ENK AR-Z153 register (contact vraagt toestemming); KNSM-passagiersklappers 1949-51 SAA 30565 inv.1661-62.",
+   "confidence": "Unknown",
+   "people": [
+    "jacoba-florijn-rita"
+   ]
+  },
+  {
+   "titleEN": "Reggie at Scheffer",
+   "titleNL": "Reggie bij Scheffer",
+   "en": "Reggie Jansen graphic-design work for Scheffer Ridderkerk, family-stated; probable Scheffers Reclame, no source names her, work unsigned.",
+   "nl": "Reggie Jansen grafisch werk voor Scheffer Ridderkerk, familie; waarschijnlijk Scheffers Reclame, geen bron noemt haar, werk ongesigneerd.",
+   "unlockEN": "COM Creative archive enquiry (permission) + 1970s-80s Scheffer map colophons; Oldebroek 1990 map Gemeentearchief Putten N.495.",
+   "unlockNL": "COM Creative-archiefvraag (toestemming) + Scheffer-kaartcolofons jaren 70-80; Oldebroek 1990 kaart Gemeentearchief Putten N.495.",
+   "confidence": "Unknown",
+   "people": [
+    "regina-cornelia-maria-jansen"
+   ]
+  },
+  {
+   "titleEN": "Tannetje Menheer parentage",
+   "titleNL": "Ouders Tannetje Menheer",
+   "en": "Tannetje Menheer Possible parents Cornelis x Lena Dekker; no Jul 1810 Dirksland baptism found.",
+   "nl": "Tannetje Menheer Mogelijke ouders Cornelis x Lena Dekker; geen doop jul 1810 Dirksland gevonden.",
+   "unlockEN": "Oude-Tonge marriage 2 May 1845 akte + bijlagen (FamilySearch DGS 6427177 / 6581242).",
+   "unlockNL": "Oude-Tonge huwelijk 2 mei 1845 akte + bijlagen (FamilySearch DGS 6427177 / 6581242).",
+   "confidence": "Unknown",
+   "people": []
   }
  ]
 }

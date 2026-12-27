@@ -406,3 +406,17 @@ background:#ffffffed;border:1px solid #25251b0a;box-shadow:var(--float);border-r
 .gap-toggle{display:inline-flex;align-items:center;gap:.35rem;font-size:.9rem;white-space:nowrap;cursor:pointer}
 .gap-toggle input{width:1.05rem;height:1.05rem;accent-color:#5c5546}
 @media(max-width:640px){.fan-stats{font-size:.76rem}.gap-toggle{font-size:.84rem}}
+
+/* Found-inspired horizon / ink / walls (reimplemented) */
+.sig{color:#1d5fa8;font-size:.8em}
+.ink{display:inline-flex;gap:2px;vertical-align:middle}.ink i{width:14px;height:3px;background:#222;display:block}
+.hz-axis{position:relative;height:1.2em;margin-left:190px;margin-right:90px;font-size:.75em;color:var(--muted,#777)}
+.hz-axis span{position:absolute;transform:translateX(-50%)}
+.hz-row{display:flex;align-items:center;gap:.6em;width:100%;background:none;border:0;border-bottom:1px solid #0001;padding:2px 0;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.hz-name{width:180px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.85em}
+.hz-track{position:relative;flex:1;height:10px;background:#00000008}
+.hz-bar{position:absolute;top:2px;height:6px;border-radius:3px}
+.hz-years{width:80px;flex:none;font-size:.8em;color:var(--muted,#777)}
+.rel-path{padding-left:1.2em}.rel-path .weak{background:#1d5fa814;border-left:3px solid #1d5fa8;padding-left:.4em}
+.card.wall .unlock{border-top:1px dashed #0003;padding-top:.5em}
+@media(max-width:640px){.hz-name{width:110px}.hz-axis{margin-left:120px}}

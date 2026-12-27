@@ -2929,9 +2929,9 @@ window.FAMILY_DATA = {
   {
    "id": "dorothea-elisabeth-reekers",
    "name": "Dorothea Elisabeth Reekers",
-   "birth": "1917-01-26",
+   "birth": "1917",
    "death": null,
-   "birthPlace": "Amsterdam",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": null,
    "father": "johannes-frederik-reekers",
@@ -2939,22 +2939,22 @@ window.FAMILY_DATA = {
    "spouse": "willem-van-erp",
    "branch": "dejong",
    "confidence": "Probable",
-   "noteNL": "Dochter van Dorothea Alida Noordholland.",
-   "noteEN": "Daughter of Dorothea Alida Noordholland.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": null,
    "occEN": null,
    "occCategory": "unknown",
    "occConfidence": "Unknown",
-   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed.",
+   "occSource": null,
    "category": "unknown",
    "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
   {
    "id": "dio-janus",
    "name": "Dionysius Hendrik Maria 'Dio' Janus",
-   "birth": "1920-01-05",
+   "birth": "1920",
    "death": null,
-   "birthPlace": "Lashburn, Saskatchewan, Canada",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": null,
    "father": "hendrik-janus",
@@ -2962,13 +2962,13 @@ window.FAMILY_DATA = {
    "spouse": "evelyn-kirk",
    "branch": "dejong",
    "confidence": "Probable",
-   "noteNL": "Oudste Janus-kind.",
-   "noteEN": "Eldest Janus child.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": null,
    "occEN": null,
    "occCategory": "unknown",
    "occConfidence": "Unknown",
-   "occSource": "Web search 25 Dec 2026 (research-janus.md + exact-name): dates/parents only, no occupation. Not inferred as farmer from Saskatchewan family context.",
+   "occSource": null,
    "category": "unknown",
    "source": "Web search 25 Dec 2026 (research-janus.md + exact-name): dates/parents only, no occupation. Not inferred as farmer from Saskatchewan family context."
   },
@@ -3151,9 +3151,9 @@ window.FAMILY_DATA = {
   {
    "id": "jacobus-joseph-de-jong-1958",
    "name": "Jacobus Joseph de Jong",
-   "birth": "1958-09-12",
+   "birth": "1958",
    "death": null,
-   "birthPlace": "Goes",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": "werkzaam bij Royal Dutch Shell (ca. 2015) / Royal Dutch Shell (c.2015)",
    "father": "koos-noordholland-de-jong",
@@ -3161,13 +3161,13 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "dejong",
    "confidence": "Family-stated",
-   "noteNL": "Oudste kind van Koos en Trees, broer van Pia.",
-   "noteEN": "Eldest child of Koos and Trees, Pia's brother.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "werkzaam bij Royal Dutch Shell (ca. 2015)",
    "occEN": "Royal Dutch Shell (c.2015)",
    "occCategory": "other",
    "occConfidence": "family-stated",
-   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
+   "occSource": null
   },
   {
    "id": "pia-de-jong",
@@ -3193,9 +3193,9 @@ window.FAMILY_DATA = {
   {
    "id": "jozef-gabriel-maria-noordholland-de-jong",
    "name": "Jozef Gabriël Maria (Joost) Noordholland de Jong",
-   "birth": "1962-04-02",
+   "birth": "1962",
    "death": null,
-   "birthPlace": "Roermond",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": "waterbouwkundig ingenieur / water engineer",
    "father": "koos-noordholland-de-jong",
@@ -3203,13 +3203,13 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "dejong",
    "confidence": "Family-stated",
-   "noteNL": "Jongste broer van Pia; Wageningen, werkte in Tanzania.",
-   "noteEN": "Pia's younger brother; Wageningen, worked in Tanzania.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "waterbouwkundig ingenieur",
    "occEN": "water engineer",
    "occCategory": "industry",
    "occConfidence": "family-stated",
-   "occSource": "Existing occupation in site data (research files); not re-verified in profession round."
+   "occSource": null
   },
   {
    "id": "kelly-janus",
@@ -3895,13 +3895,13 @@ window.FAMILY_DATA = {
    "spouse": "william-janus",
    "branch": "dejong",
    "confidence": "Probable",
-   "noteNL": "Vrouw van Willie Janus, Maidstone.",
-   "noteEN": "Wife of Willie Janus, Maidstone.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": null,
    "occEN": null,
    "occCategory": "unknown",
    "occConfidence": "Unknown",
-   "occSource": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed.",
+   "occSource": null,
    "category": "unknown",
    "source": "No beroep in existing research (research-dejong/koos/noordholland/zouaves/janus.md, github-research/*.md incl. new-gaps-dejong/new-dorothea) and no usable exact-name web result 25 Dec 2026. Not inferred (no huisvrouw/boer by default). Breaker: civil marriage/death akte or bevolkingsregister/gezinskaart scan - beroep column is not text-indexed."
   },
@@ -4669,13 +4669,13 @@ window.FAMILY_DATA = {
    "spouse": "johanna-dorothea-reekers",
    "branch": "dejong",
    "confidence": "Probable",
-   "noteNL": "Huwde Johanna Dorothea Reekers in 1935.",
-   "noteEN": "Married Johanna Dorothea Reekers in 1935.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "chauffeur (1935), nachtwaker (1941), employé bij de PTT",
    "occEN": "chauffeur (1935), night watchman (1941), PTT employee",
    "occCategory": "transport",
    "occConfidence": "Probable",
-   "occSource": "Wijers kwartierstaat Donkers (compiled): Johannes Mattheus Donkers b. Ambt Almelo 23 Jul 1910, father of journalist Jan Donkers. https://www.hjmwijers.nl/Artes/Donkers-JM-kwst.htm",
+   "occSource": null,
    "category": "transport; postal service",
    "source": "Wijers kwartierstaat Donkers (compiled): Johannes Mattheus Donkers b. Ambt Almelo 23 Jul 1910, father of journalist Jan Donkers. https://www.hjmwijers.nl/Artes/Donkers-JM-kwst.htm"
   },
@@ -19892,7 +19892,7 @@ window.FAMILY_DATA = {
   {
    "id": "antonia-florijn-tonnie",
    "name": "Antonia Maria / Antoine 'Tonnie' Florijn",
-   "birth": "14 May, year unknown (c.1922-24?)",
+   "birth": "1922",
    "death": null,
    "birthPlace": null,
    "deathPlace": null,
@@ -19902,13 +19902,13 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "Geslachts-/naam discrepantie: Van Rijn Antonia Maria, familie Antoine/Tonnie geb. 14 mei, jaar onbekend — geen jaar toewijzen. Ronde 3 (26 dec 2026): Geen nieuwe data/echtgenoot/beroep geïndexeerd gevonden; Hoornse gezinskaart (WFA inv.65) is privacy-afgeschermd.",
-   "noteEN": "Name discrepancy: Van Rijn Antonia Maria, family Antoine/Tonnie b.14 May, year unknown — do not assign a year. Round 3 (26 Dec 2026): No new dates/spouse/occupation found indexed; Hoorn family card (WFA inv.65) is privacy-withheld.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": null,
    "occEN": null,
    "occCategory": "unknown",
    "occConfidence": "Unknown",
-   "occSource": "No occupation in files checked: family-answers-2026-12-25.md gives only 'Tonnie (Antoine) b. 14 May'; research-siblings-florijn.md §1.4: no spouse/children/death found, name/year discrepancy flagged. Recent/living privacy: nothing beyond family-stated, so left unknown.",
+   "occSource": null,
    "category": "unknown",
    "source": "No occupation in files checked: family-answers-2026-12-25.md gives only 'Tonnie (Antoine) b. 14 May'; research-siblings-florijn.md §1.4: no spouse/children/death found, name/year discrepancy flagged. Recent/living privacy: nothing beyond family-stated, so left unknown."
   },
@@ -23596,9 +23596,9 @@ window.FAMILY_DATA = {
   {
    "id": "jacoba-florijn-rita",
    "name": "Jacoba Johanna 'Rita' Florijn",
-   "birth": "1919-01-11",
+   "birth": "1919",
    "death": null,
-   "birthPlace": "Hoorn",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": "non (zuster Rita), verpleging in Suriname / nun (Sister Rita), nursing in Suriname",
    "father": "bernardus-florijn",
@@ -23606,22 +23606,22 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "Oudste; kloosternaam Rita, vele jaren Suriname (familie). Waarschijnlijk Zusters van Liefde van Tilburg, Paramaribo — niet persoonsbewezen.",
-   "noteEN": "Eldest; religious name Rita, many years in Suriname (family). Probably Sisters of Charity of Tilburg, Paramaribo — not person-proven.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "non (zuster Rita), verpleging in Suriname",
    "occEN": "nun (Sister Rita), nursing in Suriname",
    "occCategory": "religion",
    "occConfidence": "Probable",
-   "occSource": "Family-stated: oldest sibling, nun name Rita, many years in Suriname (family-answers-2026-12-25.md); nurse in Suriname family-stated in github-research/new-gaps-florijn-diaspora.md §5. Congregation (probably Zusters van Liefde van Tilburg, Paramaribo) is probable-high, not person-proven — do not state as fact (research-family-answers.md §2).",
+   "occSource": null,
    "category": "religion; healthcare (nursing)",
    "source": "Family-stated: oldest sibling, nun name Rita, many years in Suriname (family-answers-2026-12-25.md); nurse in Suriname family-stated in github-research/new-gaps-florijn-diaspora.md §5. Congregation (probably Zusters van Liefde van Tilburg, Paramaribo) is probable-high, not person-proven — do not state as fact (research-family-answers.md §2)."
   },
   {
    "id": "afra-florijn",
    "name": "Afra Anna Maria Florijn",
-   "birth": "1920-01-01",
+   "birth": "1920",
    "death": null,
-   "birthPlace": "Hoorn",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": "onderwijzeres / teacher",
    "father": "bernardus-florijn",
@@ -23629,22 +23629,22 @@ window.FAMILY_DATA = {
    "spouse": "cornelis-hermanus-kruip",
    "branch": "florijn",
    "confidence": "Confirmed",
-   "noteNL": "Geen non (familie); Tilburg inschrijving in kloosters/gestichten-register, instelling onbekend. Getr. Cor Kruip. Kinderen (familieblad): Chris, George, Bruno, Veronique Kruip. Ronde 3 (26 dec 2026): Tilburgse kloosters/gestichten-inschrijving 1921–39 (RAT 0918 inv.0074 folio 112), instelling onbekend; familie zegt geen non.",
-   "noteEN": "Not a nun (family); Tilburg registration in convents/institutions register, institution unknown. M. Cor Kruip. Children (family sheet): Chris, George, Bruno, Veronique Kruip. Round 3 (26 Dec 2026): Tilburg convents/institutions registration 1921–39 (RAT 0918 inv.0074 folio 112), institution unknown; family says not a nun.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "onderwijzeres",
    "occEN": "teacher",
    "occCategory": "education",
    "occConfidence": "Family-stated",
-   "occSource": "Family-stated: 'Afra teacher, not nun' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.2). Tilburg kloosters/gestichten registration is institution-unknown and must not override this to 'nun'.",
+   "occSource": null,
    "category": "education",
    "source": "Family-stated: 'Afra teacher, not nun' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.2). Tilburg kloosters/gestichten registration is institution-unknown and must not override this to 'nun'."
   },
   {
    "id": "anna-florijn-floor",
    "name": "Anna Antonia Maria 'Floor' Florijn",
-   "birth": "1921-05-03",
+   "birth": "1921",
    "death": null,
-   "birthPlace": "Hoorn",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": "verpleegkundige / nurse",
    "father": "bernardus-florijn",
@@ -23652,13 +23652,13 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "florijn",
    "confidence": "Confirmed",
-   "noteNL": "Later 'Floor' (familie); echtgenoot/lot onbekend.",
-   "noteEN": "Later 'Floor' (family); spouse/fate unknown.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "verpleegkundige",
    "occEN": "nurse",
    "occCategory": "services",
    "occConfidence": "Family-stated",
-   "occSource": "Family-stated: 'Anna, later Floor, nurse' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.3). Spouse/fate unknown; no further detail published.",
+   "occSource": null,
    "category": "healthcare (nursing)",
    "source": "Family-stated: 'Anna, later Floor, nurse' (family-answers-2026-12-25.md; research-siblings-florijn.md §1.3). Spouse/fate unknown; no further detail published."
   },
@@ -23686,9 +23686,9 @@ window.FAMILY_DATA = {
   {
    "id": "johannes-potvliet",
    "name": "Johannes/Johan Potvliet",
-   "birth": "1922-03-14?",
+   "birth": "1922",
    "death": null,
-   "birthPlace": "Amsterdam?",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": null,
    "father": null,
@@ -23696,13 +23696,13 @@ window.FAMILY_DATA = {
    "spouse": "bernardina-florijn-diny",
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "'14 maart 1922 Amsterdam' is waarschijnlijk zijn geboorte, geen huwelijksdatum.",
-   "noteEN": "'14 March 1922 Amsterdam' is probably his birth, not a marriage date.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": null,
    "occEN": null,
    "occCategory": "unknown",
    "occConfidence": "Unknown",
-   "occSource": "No occupation in files checked: spouse-name only in compiled Van Rijn list (research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4); '14 maart 1922 Amsterdam' probably his birth, not marriage. No Australian/Dutch record found; other Johannes Potvliets are 18th-19th-c. namesakes, not merged.",
+   "occSource": null,
    "category": "unknown",
    "source": "No occupation in files checked: spouse-name only in compiled Van Rijn list (research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4); '14 maart 1922 Amsterdam' probably his birth, not marriage. No Australian/Dutch record found; other Johannes Potvliets are 18th-19th-c. namesakes, not merged."
   },
@@ -23784,13 +23784,13 @@ window.FAMILY_DATA = {
    "spouse": null,
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "Gehuwd, echtgenoot naamloos; kinderen op blad onzeker gelezen: Ineke, Ronny, Tonny, Liesbeth, Ingrid. Ronde 3 (26 dec 2026): Geen nieuwe data/echtgenoot/beroep geïndexeerd gevonden; Hoornse gezinskaart (WFA inv.65) is privacy-afgeschermd.",
-   "noteEN": "Married, spouse unnamed; sheet children uncertainly read: Ineke, Ronny, Tonny, Liesbeth, Ingrid. Round 3 (26 Dec 2026): No new dates/spouse/occupation found indexed; Hoorn family card (WFA inv.65) is privacy-withheld.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": "werkzaam in 'hervorm winkel' (lezing onzeker)",
    "occEN": "worked in a 'hervorm winkel' (reading uncertain)",
    "occCategory": "trade",
    "occConfidence": "Possible",
-   "occSource": "Family-stated with uncertain reading: worked at 'hervorm winkel' (?) (family-answers-2026-12-25.md; research-siblings-florijn.md §1.5). Wording not interpreted or corrected — exact employer/role unknown.",
+   "occSource": null,
    "category": "retail (uncertain)",
    "source": "Family-stated with uncertain reading: worked at 'hervorm winkel' (?) (family-answers-2026-12-25.md; research-siblings-florijn.md §1.5). Wording not interpreted or corrected — exact employer/role unknown."
   },
@@ -25558,9 +25558,9 @@ window.FAMILY_DATA = {
   {
    "id": "bernardina-florijn-diny",
    "name": "Bernardina Theresia Maria 'Diny' Florijn",
-   "birth": "c.1926-29",
+   "birth": "1926",
    "death": null,
-   "birthPlace": "Hoorn?",
+   "birthPlace": null,
    "deathPlace": null,
    "occ": null,
    "father": "bernardus-florijn",
@@ -25568,13 +25568,13 @@ window.FAMILY_DATA = {
    "spouse": "johannes-potvliet",
    "branch": "florijn",
    "confidence": "Probable",
-   "noteNL": "Ging naar Australië (familie); geen Australisch record gevonden, niet als overleden vermelden. Kinderen (familieblad): Bernardine, Lidwina, Maria, John, Frank Potvliet. Ronde 3 (26 dec 2026): Geen nieuwe data/echtgenoot/beroep geïndexeerd gevonden; Hoornse gezinskaart (WFA inv.65) is privacy-afgeschermd.",
-   "noteEN": "Went to Australia (family); no Australian record found, do not list as deceased. Children (family sheet): Bernardine, Lidwina, Maria, John, Frank Potvliet. Round 3 (26 Dec 2026): No new dates/spouse/occupation found indexed; Hoorn family card (WFA inv.65) is privacy-withheld.",
+   "noteNL": null,
+   "noteEN": null,
    "occNL": null,
    "occEN": null,
    "occCategory": "unknown",
    "occConfidence": "Unknown",
-   "occSource": "No occupation in files checked: family-stated emigration to Australia only (family-answers-2026-12-25.md; research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4, still blocked, no Australian record found). Do not infer homemaker or list as deceased.",
+   "occSource": null,
    "category": "unknown",
    "source": "No occupation in files checked: family-stated emigration to Australia only (family-answers-2026-12-25.md; research-family-answers.md §1; github-research/new-gaps-florijn-diaspora.md §4, still blocked, no Australian record found). Do not infer homemaker or list as deceased."
   },
@@ -30641,6 +30641,15 @@ window.FAMILY_DATA = {
    "nl": "research/research-bakery.md: Petrus als bakker onbewezen; Teunis broodbakker 1883 (transcriptie NHA 358 inv.119 akte 1), besteller 1918; geen winkel/adres gevonden.",
    "en": "research/research-bakery.md: Petrus as baker unsupported; Teunis bread baker 1883 (transcription NHA 358 inv.119 akte 1), deliveryman 1918; no shop/address found.",
    "confidence": "Probable"
+  },
+  {
+   "titleNL": "Found + Cuth: privacy en methode",
+   "titleEN": "Found + Cuth: privacy and method",
+   "nl": "0xBreadguy/found (MIT) en Cuths genealogie-strategieën geëvalueerd 26 dec 2026: privacy-projectie, levenshorizon, zwakste schakel en muur-tickets overgenomen als concept, eigen implementatie.",
+   "en": "0xBreadguy/found (MIT) and Cuth's genealogy strategies evaluated 26 Dec 2026: privacy projection, lifespan horizon, weakest link and brick-wall tickets adopted as concepts, own implementation.",
+   "confidence": "Confirmed",
+   "url": "https://github.com/0xBreadguy/found",
+   "people": []
   }
  ],
  "stories": [
@@ -30850,8 +30859,8 @@ window.FAMILY_DATA = {
   {
    "titleNL": "Koos' waterbureau",
    "titleEN": "Koos's water consultancy",
-   "nl": "Aan Op het Schoor 3 in Roermond runde Koos De Jong & Sons, bureau voor watervoorziening, irrigatie en waterbeheer. Pia's consultancy zat op hetzelfde adres.",
-   "en": "At Op het Schoor 3 in Roermond, Koos ran De Jong & Sons, a bureau for water supply, irrigation and water management. Pia's consultancy was at the same address.",
+   "nl": "Aan Op het Schoor in Roermond runde Koos De Jong & Sons, bureau voor watervoorziening, irrigatie en waterbeheer. Pia's consultancy zat op hetzelfde adres.",
+   "en": "At Op het Schoor in Roermond, Koos ran De Jong & Sons, a bureau for water supply, irrigation and water management. Pia's consultancy was at the same address.",
    "confidence": "Probable",
    "branches": [
     "dejong"
@@ -32192,6 +32201,155 @@ window.FAMILY_DATA = {
     "bernardus-florijn"
    ],
    "person": "teunis-rusting"
+  },
+  {
+   "titleNL": "Inkt is bewijs",
+   "titleEN": "Ink is evidence",
+   "nl": "Geleend van Found: inktsterkte toont zekerheid, blauw toont betekenis — nooit omgekeerd. Een beroemde voorouder met dun bewijs ziet er beroemd én dun uit. Plus: wie geen overlijden heeft en binnen 110 jaar geboren is, geldt als levend en wordt in de gepubliceerde data geredigeerd.",
+   "en": "Borrowed from Found: ink strength shows confidence, blue shows significance — never swapped. A famous ancestor with thin proof looks famous and thin. Plus: anyone with no death on record born within 110 years counts as living and is redacted in published data.",
+   "confidence": "Confirmed",
+   "people": [],
+   "branches": []
+  }
+ ],
+ "tickets": [
+  {
+   "titleEN": "Augusta Herreur's father",
+   "titleNL": "Vader van Augusta Herreur",
+   "en": "Augusta Maria Allegonda Herreur (b. Amsterdam 26 Jan 1864), father NN in her 1887 Leiden marriage act; mother Hillegonda Herruer, unmarried servant.",
+   "nl": "Augusta Maria Allegonda Herreur (geb. Amsterdam 26 jan 1864), vader NN in haar Leidse huwelijksakte 1887; moeder Hillegonda Herruer, ongehuwde dienstbode.",
+   "unlockEN": "Amsterdam birth act SAA 5009 inv.600 (late Jan 1864) via eenjarige tafel letter H; Leiden huwelijksbijlagen destroyed 1945, route closed.",
+   "unlockNL": "Amsterdamse geboorteakte SAA 5009 inv.600 (eind jan 1864) via eenjarige tafel letter H; Leidse huwelijksbijlagen vernietigd 1945, route gesloten.",
+   "confidence": "Unknown",
+   "people": []
+  },
+  {
+   "titleEN": "Dorothea Heiligers' father",
+   "titleNL": "Vader van Dorothea Heiligers",
+   "en": "Dorothea Heiligers (Haarlem 27 Jul 1849), mother Anna Maria Heiligers, father unknown.",
+   "nl": "Dorothea Heiligers (Haarlem 27 jul 1849), moeder Anna Maria Heiligers, vader onbekend.",
+   "unlockEN": "Haarlem huwelijksbijlage 217 (19 Aug 1874) and birth/recognition act NHA 358.46/11849; FamilySearch film 10717078.",
+   "unlockNL": "Haarlemse huwelijksbijlage 217 (19 aug 1874) en geboorte-/erkenningsakte NHA 358.46/11849; FamilySearch film 10717078.",
+   "confidence": "Unknown",
+   "people": [
+    "dorothea-heiligers"
+   ]
+  },
+  {
+   "titleEN": "Who first took Dijkgraaf?",
+   "titleNL": "Wie nam als eerste Dijkgraaf aan?",
+   "en": "Crijn Leenderts Dijckgraaf d. Oudenhoorn before 30 Sep 1622; surname passed through daughter Aryaentge to Krijn Ariens; Arent is N.N.",
+   "nl": "Crijn Leenderts Dijckgraaf overl. Oudenhoorn voor 30 sep 1622; naam ging via dochter Aryaentge naar Krijn Ariens; Arent is N.N.",
+   "unlockEN": "NA 3.04.22 inv.3 (1594-98) and inv.4 (1669-89) Abbenbroek regesten — scans ordered 26 Dec 2026, order 30189; SVP 611 DIJKG citations.",
+   "unlockNL": "NA 3.04.22 inv.3 (1594-98) en inv.4 (1669-89) Abbenbroek-regesten — scans besteld 26 dec 2026, order 30189; SVP 611 DIJKG-citaties.",
+   "confidence": "Unknown",
+   "people": [
+    "crijn-leenderts-dijckgraaf"
+   ]
+  },
+  {
+   "titleEN": "Jansen / van Suijlekom origins",
+   "titleNL": "Herkomst Jansen / van Suijlekom",
+   "en": "Johannes Jansen c.1824 x Maria van Suijlekom c.1830, parents of Johannes Cornelis (Culemborg 1861); origins blocked.",
+   "nl": "Johannes Jansen ca.1824 x Maria van Suijlekom ca.1830, ouders van Johannes Cornelis (Culemborg 1861); herkomst geblokkeerd.",
+   "unlockEN": "Culemborg birth akte 161/1861 (names parents' ages/places) and Oosterhout marriage 1864 test.",
+   "unlockNL": "Culemborgse geboorteakte 161/1861 (leeftijden/plaatsen ouders) en Oosterhout-huwelijk 1864 als test.",
+   "confidence": "Unknown",
+   "people": [
+    "johannes-cornelis-jansen"
+   ]
+  },
+  {
+   "titleEN": "Ruijs / Hermans origins",
+   "titleNL": "Herkomst Ruijs / Hermans",
+   "en": "Roelof Ruijs x Johanna de Laat and Francis Ruijs x Petronella Hermans (Escharen) origins blocked; Heesch cluster not merged.",
+   "nl": "Roelof Ruijs x Johanna de Laat en Francis Ruijs x Petronella Hermans (Escharen) herkomst geblokkeerd; Heesch-cluster niet samengevoegd.",
+   "unlockEN": "BHIC Escharen marriages 1842 and 1864 full akten.",
+   "unlockNL": "BHIC Escharen-huwelijken 1842 en 1864 volledige akten.",
+   "confidence": "Unknown",
+   "people": [
+    "francis-ruijs"
+   ]
+  },
+  {
+   "titleEN": "Veronica Rusting twin + death",
+   "titleNL": "Veronica Rusting tweeling + overlijden",
+   "en": "Veronica Catharina Rusting b.1893, twin 17 Feb 1893 Probable, death unknown.",
+   "nl": "Veronica Catharina Rusting geb.1893, tweeling 17 feb 1893 Waarschijnlijk, overlijden onbekend.",
+   "unlockEN": "Medemblik film 10725236 akten 8, 9, 10 (twin test); CBG persoonskaart Bernardus may name spouse death.",
+   "unlockNL": "Medemblik film 10725236 akten 8, 9, 10 (tweelingtest); CBG-persoonskaart Bernardus kan overlijden partner noemen.",
+   "confidence": "Unknown",
+   "people": []
+  },
+  {
+   "titleEN": "Cornelia Jacoba Noordholland birth",
+   "titleNL": "Geboorte Cornelia Jacoba Noordholland",
+   "en": "Alida's sister, b. Amsterdam 3 Feb 1887 per patient register, married Hendrik Janus Winnipeg 13 Mar 1919; birth act not found.",
+   "nl": "Zus van Alida, geb. Amsterdam 3 feb 1887 volgens patientenregister, gehuwd Hendrik Janus Winnipeg 13 mrt 1919; geboorteakte niet gevonden.",
+   "unlockEN": "SAA 5009 inv.820 pp.115-135 via eenjarige tafel N; Manitoba marriage certificate 13 Mar 1919 (paid, permission).",
+   "unlockNL": "SAA 5009 inv.820 pp.115-135 via eenjarige tafel N; Manitoba-huwelijkscertificaat 13 mrt 1919 (betaald, toestemming).",
+   "confidence": "Unknown",
+   "people": [
+    "cornelia-jacoba-noordholland"
+   ]
+  },
+  {
+   "titleEN": "Hendrik Janus identity",
+   "titleNL": "Identiteit Hendrik Janus",
+   "en": "Possible Dionicius Hendricus Janus of Bennebroek; if so, second cousin of his wife Cornelia.",
+   "nl": "Mogelijk Dionicius Hendricus Janus uit Bennebroek; zo ja, achterneef van zijn vrouw Cornelia.",
+   "unlockEN": "Manitoba marriage certificate + Bennebroek birth act c.1882 + passenger/homestead records.",
+   "unlockNL": "Manitoba-huwelijkscertificaat + Bennebroekse geboorteakte ca.1882 + passagiers-/homesteadrecords.",
+   "confidence": "Unknown",
+   "people": [
+    "hendrik-janus"
+   ]
+  },
+  {
+   "titleEN": "Diny Florijn in Australia",
+   "titleNL": "Diny Florijn in Australië",
+   "en": "Bernardina Theresia Maria Florijn c.1926-29 x Johannes Potvliet, emigrated Australia; no record web-indexed.",
+   "nl": "Bernardina Theresia Maria Florijn ca.1926-29 x Johannes Potvliet, geëmigreerd naar Australië; geen record web-geïndexeerd.",
+   "unlockEN": "Nationaal Archief emigration cards 2.05.159 Potvliet inv.5/20/27/28/42, Florijn inv.2/12/27/28/33; family city/ship/year.",
+   "unlockNL": "Nationaal Archief emigratiekaarten 2.05.159 Potvliet inv.5/20/27/28/42, Florijn inv.2/12/27/28/33; stad/schip/jaar van familie.",
+   "confidence": "Unknown",
+   "people": [
+    "bernardina-florijn-diny"
+   ]
+  },
+  {
+   "titleEN": "Zuster Rita in Suriname",
+   "titleNL": "Zuster Rita in Suriname",
+   "en": "Jacoba Florijn, nun Rita, nursing Suriname many years; congregation Probable Zusters van Liefde Tilburg, not person-proven.",
+   "nl": "Jacoba Florijn, zuster Rita, jaren verpleging Suriname; congregatie Waarschijnlijk Zusters van Liefde Tilburg, niet persoon-bewezen.",
+   "unlockEN": "Tilburg provincialaat / ENK AR-Z153 register (contact needs permission); KNSM passenger klappers 1949-51 SAA 30565 inv.1661-62.",
+   "unlockNL": "Tilburgs provincialaat / ENK AR-Z153 register (contact vraagt toestemming); KNSM-passagiersklappers 1949-51 SAA 30565 inv.1661-62.",
+   "confidence": "Unknown",
+   "people": [
+    "jacoba-florijn-rita"
+   ]
+  },
+  {
+   "titleEN": "Reggie at Scheffer",
+   "titleNL": "Reggie bij Scheffer",
+   "en": "Reggie Jansen graphic-design work for Scheffer Ridderkerk, family-stated; probable Scheffers Reclame, no source names her, work unsigned.",
+   "nl": "Reggie Jansen grafisch werk voor Scheffer Ridderkerk, familie; waarschijnlijk Scheffers Reclame, geen bron noemt haar, werk ongesigneerd.",
+   "unlockEN": "COM Creative archive enquiry (permission) + 1970s-80s Scheffer map colophons; Oldebroek 1990 map Gemeentearchief Putten N.495.",
+   "unlockNL": "COM Creative-archiefvraag (toestemming) + Scheffer-kaartcolofons jaren 70-80; Oldebroek 1990 kaart Gemeentearchief Putten N.495.",
+   "confidence": "Unknown",
+   "people": [
+    "regina-cornelia-maria-jansen"
+   ]
+  },
+  {
+   "titleEN": "Tannetje Menheer parentage",
+   "titleNL": "Ouders Tannetje Menheer",
+   "en": "Tannetje Menheer Possible parents Cornelis x Lena Dekker; no Jul 1810 Dirksland baptism found.",
+   "nl": "Tannetje Menheer Mogelijke ouders Cornelis x Lena Dekker; geen doop jul 1810 Dirksland gevonden.",
+   "unlockEN": "Oude-Tonge marriage 2 May 1845 akte + bijlagen (FamilySearch DGS 6427177 / 6581242).",
+   "unlockNL": "Oude-Tonge huwelijk 2 mei 1845 akte + bijlagen (FamilySearch DGS 6427177 / 6581242).",
+   "confidence": "Unknown",
+   "people": []
   }
  ]
 };

@@ -7,7 +7,7 @@ spouse,branch (dijkgraaf|jansen|dejong|florijn),confidence
 (Confirmed|Probable|Family-stated|Possible|Unknown),noteNL,noteEN.
 Confidence discipline: never upgrade without new primary evidence;
 compiled trees are hints; flag conflicts; living people names only."""
-import json, pathlib, sys
+import json, pathlib, re, sys
 here = pathlib.Path(__file__).parent
 people, seen = [], {}
 for f in sorted(here.glob('data-*.json')):
@@ -32,6 +32,44 @@ if 'robbert-dijkgraaf' in by and not by['robbert-dijkgraaf'].get('mother'):
 if 'jacob-jaap-dijkgraaf-1930' in by and not by['jacob-jaap-dijkgraaf-1930'].get('spouse'):
     by['jacob-jaap-dijkgraaf-1930']['spouse'] = 'regina-cornelia-maria-jansen'
 curated = json.loads((here / 'curated.json').read_text())
+
+# --- Privacy projection (after Found, 0xBreadguy/found, MIT; reimplemented) ---
+# Published data.js is a projection, not the research record: branch JSON in
+# the private repo keeps full detail. Presumed living = no death on record and
+# born within 110 years (or undated with a child born within 95 years).
+# Consent set = centre family whose details the family itself supplied/public.
+CONSENT = {'matthijs-dijkgraaf','jurriaan-dijkgraaf','charlotte-dijkgraaf',
+           'robbert-dijkgraaf','pia-de-jong','trees-florijn'}
+def _yr(v):
+    m = re.search(r'(1[5-9]\d\d|20\d\d)', str(v or ''))
+    return int(m.group()) if m else None
+_kids = {}
+for _p in people:
+    for _k in ('father','mother'):
+        if _p.get(_k): _kids.setdefault(_p[_k], []).append(_yr(_p.get('birth')))
+_redacted = []
+for _p in people:
+    if _p['id'] in CONSENT or _p.get('death'):
+        continue
+    _b = _yr(_p.get('birth'))
+    _young_kid = any(y and y > 1931 for y in _kids.get(_p['id'], []))
+    if (_b and _b > 1916) or (not _b and _young_kid):
+        if _b: _p['birth'] = str(_b)          # year only, no exact birthday
+        _p['birthPlace'] = None
+        _p['noteNL'] = _p['noteEN'] = None    # unreviewed narrative stays out
+        _p['occSource'] = None
+        _redacted.append(_p['id'])
+# Street-level address of a living-associated household (Koos/Pia, Roermond):
+for _p in people:
+    for _k in ('noteNL','noteEN','occSource'):
+        if _p.get(_k):
+            _p[_k] = _p[_k].replace('Op het Schoor 3', 'Op het Schoor')
+for _c in curated.get('stories', []) + curated.get('connections', []):
+    for _k in ('nl','en'):
+        if _c.get(_k):
+            _c[_k] = _c[_k].replace('Op het Schoor 3', 'Op het Schoor')
+print(f"privacy projection: {len(_redacted)} presumed-living redacted to year-only")
+
 ids = {p['id'] for p in people}
 dangling = [(p['id'], k, p[k]) for p in people for k in ('father','mother','spouse')
             if p.get(k) and p[k] not in ids]

@@ -14,7 +14,7 @@ const fanTrail=[];
 let tab='fan';
 const T={
  nl:{sub:n=>`${n} personen · Nederlands eerst · zekerheid altijd vermeld`,center:'Middelpunt',search:'Zoek persoon…',
-  tabs:{fan:'Waaier',classic:'Klassieke boom',d3:'3D-boom','timeline':'Tijdlijn',places:'Plaatsen',explore:'Ontdek',stories:'Verhalen',sources:'Bronnen',summary:'Samenvatting'},
+  tabs:{fan:'Waaier',classic:'Klassieke boom',d3:'3D-boom',horizon:'Levenshorizon','timeline':'Tijdlijn',places:'Plaatsen',explore:'Ontdek',stories:'Verhalen',walls:'Open vragen',sources:'Bronnen',summary:'Samenvatting'},
   branches:{dijkgraaf:'Dijkgraaf',jansen:'Jansen / Heijster',dejong:'de Jong / Noordholland',florijn:'Florijn / Rusting'},
   born:'Geboren',died:'Overleden',occ:'Beroep',occUnknown:'Beroep onbekend',occNone:'Geen beroep vermeld',occChild:'—',allOcc:'Alle beroepen',father:'Vader',mother:'Moeder',spouse:'Partner',children:'Kinderen',confidence:'Zekerheid',
   fanHint:'Klik een segment voor de persoon. Broers/zussen van Matthijs: Jurriaan en Charlotte staan naast hem in het middelpunt.',
@@ -23,7 +23,7 @@ const T={
   alive:'Wie leefde er in jaar',placesHint:'Geboorte- en sterfplaatsen, geteld. Klik een plaats voor de mensen.',
   footer:'Gebouwd 25 december 2026 uit familieonderzoek. Labels: Bevestigd / Waarschijnlijk / Familie / Mogelijk / Onbekend. Niets is opgewaardeerd zonder bewijs.'},
  en:{sub:n=>`${n} people · Dutch first · confidence always labelled`,center:'Centred on',search:'Search person…',
-  tabs:{fan:'Fan chart',classic:'Classic tree',d3:'3D tree',timeline:'Timeline',places:'Places',explore:'Explore',stories:'Stories',sources:'Sources',summary:'Summary'},
+  tabs:{fan:'Fan chart',classic:'Classic tree',d3:'3D tree',horizon:'Lifespan horizon',timeline:'Timeline',places:'Places',explore:'Explore',stories:'Stories',walls:'Open questions',sources:'Sources',summary:'Summary'},
   branches:{dijkgraaf:'Dijkgraaf',jansen:'Jansen / Heijster',dejong:'de Jong / Noordholland',florijn:'Florijn / Rusting'},
   born:'Born',died:'Died',occ:'Occupation',occUnknown:'Occupation unknown',occNone:'No occupation recorded',occChild:'—',allOcc:'All occupations',father:'Father',mother:'Mother',spouse:'Spouse',children:'Children',confidence:'Confidence',
   fanHint:'Click a segment for the person. Matthijs’s siblings Jurriaan and Charlotte stand beside him at the centre.',
@@ -117,7 +117,7 @@ function openPerson(id){const p=byId.get(id);if(!p)return;const t=T[lang];
    </div>
    <p>${t.born}: ${esc(p.birth||'?')} ${esc(p.birthPlace||'')}<br>${t.died}: ${esc(p.death||'—')} ${esc(p.deathPlace||'')}</p>${note?`<p>${esc(note)}</p>`:''}</section>
    <section hidden><p>${t.father}: ${link(p.father)}<br>${t.mother}: ${link(p.mother)}<br>${t.spouse}: ${link(p.spouse)}</p>
-   ${kids.length?`<p>${t.children}<br>${kids.map(k=>link(k.id)).join('<br>')}</p>`:''}
+   ${pathHTML(id)}${kids.length?`<p>${t.children}<br>${kids.map(k=>link(k.id)).join('<br>')}</p>`:''}
    ${siblings.length?`<p>${tr('Gedeelde ouder','Shared parent')}<br>${siblings.map(k=>link(k.id)).join('<br>')}</p>`:''}</section>
    <section hidden>${events.map(e=>`<p><b>${esc(e.display||e.year)}</b><br>${esc(e[lang])}</p>`).join('')||`<p>${tr('Geen gekoppelde gebeurtenissen.','No linked events.')}</p>`}</section>`;
   const switches=$('#panel').querySelectorAll('.profile-tabs button');
@@ -807,6 +807,91 @@ function renderFacts(){
   $('#view-facts select').onchange=e=>{$('#panel').hidden=true;factsScope=e.target.value;renderFacts();$('#view-facts select').focus({preventScroll:true})};
 }
 
+
+/* ---------- Found-inspired: ink = evidence, blue = significance ----------
+   Reimplemented from 0xBreadguy/found (MIT) concepts, no code copied.
+   Ink strength follows confidence; significance (story-linked or centre
+   family) is marked blue and never encodes certainty. */
+const INK={Confirmed:1,Probable:.72,'Family-stated':.6,Possible:.38,Unknown:.2};
+const storyPeople=new Set((D.stories||[]).flatMap(s=>s.people||(s.person?[s.person]:[])));
+const significant=p=>storyPeople.has(p.id)||['matthijs-dijkgraaf','pia-de-jong','robbert-dijkgraaf'].includes(p.id);
+const inkBadge=p=>`<span class="ink" title="${tr('Inkt = bewijs','Ink = evidence')}"><i style="opacity:${INK[p.confidence]??0.2}"></i><i style="opacity:${INK[p.confidence]??0.2}"></i><i style="opacity:${INK[p.confidence]??0.2}"></i></span>${significant(p)?`<span class="sig" title="${tr('Betekenisvol in de verhalen','Significant in the stories')}">●</span>`:''}`;
+
+/* ---------- Lifespan horizon ---------- */
+function renderHorizon(){
+  const nl=lang==='nl';
+  const anc=[...ancestors(centerId).values()].map(e=>e.p)
+    .filter(p=>/^\d{4}/.test(p.birth||''))
+    .sort((a,b)=>a.birth.localeCompare(b.birth));
+  const min=1500,max=2030,span=max-min;
+  const rows=anc.map(p=>{
+    const b=+p.birth.slice(0,4),d=p.death?+String(p.death).slice(0,4):2026;
+    const left=100*(b-min)/span,width=Math.max(.6,100*(Math.min(d,max)-b)/span);
+    return `<button class="hz-row" data-person="${esc(p.id)}" title="${esc(p.name)} ${esc(lifespan(p))} · ${esc((CONF[p.confidence]||CONF.Unknown)[lang])}">
+      <span class="hz-name">${significant(p)?'<span class="sig">●</span> ':''}${esc(p.name)}</span>
+      <span class="hz-track"><i class="hz-bar" style="left:${left}%;width:${width}%;background:${COL[p.branch]||'#888'};opacity:${INK[p.confidence]??0.2}"></i></span>
+      <span class="hz-years">${esc(lifespan(p))}</span></button>`;
+  }).join('');
+  const ticks=[1500,1600,1700,1800,1900,2000].map(y=>`<span style="left:${100*(y-min)/span}%">${y}</span>`).join('');
+  $('#view-horizon').innerHTML=`
+   <div class="facts-head"><h2>${nl?'Levenshorizon':'Lifespan horizon'}</h2></div>
+   <p class="hint">${nl?`Eén lijn per voorouder van het middelpunt, geboorte tot overlijden (${anc.length} met geboortejaar). Inktsterkte = zekerheid; blauw ● = betekenisvol in de verhalen. Waar de lijnen dun worden, wordt het bewijs dun.`:`One line per ancestor of the centre, birth to death (${anc.length} with a birth year). Ink strength = confidence; blue ● = significant in the stories. Where lines thin out, evidence thins.`}</p>
+   <div class="hz-axis">${ticks}</div><div class="hz">${rows}</div>`;
+  document.querySelectorAll('#view-horizon [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
+}
+
+/* ---------- Relationship path + weakest link ---------- */
+function relationPath(fromId,toId){
+  if(fromId===toId)return[{id:fromId,via:null}];
+  const prev=new Map([[fromId,null]]),q=[fromId];
+  const kids=new Map();
+  for(const p of D.people)for(const k of['father','mother'])if(p[k]){if(!kids.has(p[k]))kids.set(p[k],[]);kids.get(p[k]).push(p.id);}
+  while(q.length){
+    const id=q.shift(),p=byId.get(id);if(!p)continue;
+    const next=[];
+    if(p.father)next.push([p.father,'father']);if(p.mother)next.push([p.mother,'mother']);
+    if(p.spouse)next.push([p.spouse,'spouse']);
+    for(const c of kids.get(id)||[])next.push([c,'child']);
+    for(const[nid,via]of next){
+      if(prev.has(nid)||!byId.has(nid))continue;
+      prev.set(nid,{from:id,via});
+      if(nid===toId){const path=[{id:nid,via}];let cur=id;
+        while(cur){const step=prev.get(cur);path.unshift({id:cur,via:step?step.via:null});cur=step?step.from:null;}
+        return path;}
+      q.push(nid);
+    }
+  }
+  return null;
+}
+function pathHTML(toId){
+  const nl=lang==='nl',path=relationPath(centerId,toId);
+  if(!path)return`<p class="hint">${nl?'Geen pad gevonden in de huidige gegevens.':'No path found in current data.'}</p>`;
+  if(path.length===1)return'';
+  const rank={Confirmed:4,Probable:3,'Family-stated':2,Possible:1,Unknown:0};
+  let weak=1;
+  for(let i=1;i<path.length;i++)if((rank[byId.get(path[i].id).confidence]??0)<(rank[byId.get(path[weak].id).confidence]??0))weak=i;
+  const viaLabel=v=>({father:nl?'vader':'father',mother:nl?'moeder':'mother',spouse:nl?'partner':'spouse',child:nl?'kind':'child'})[v]||'';
+  return `<h3>${nl?'Pad vanaf middelpunt':'Path from centre'} (${path.length-1} ${nl?'stappen':'steps'})</h3>
+   <ol class="rel-path">${path.map((s,i)=>{const p=byId.get(s.id);
+     return`<li class="${i===weak?'weak':''}">${i?`<small>${viaLabel(s.via)} →</small> `:''}<button data-person="${esc(p.id)}">${esc(p.name)}</button> ${inkBadge(p)} <small>${esc((CONF[p.confidence]||CONF.Unknown)[lang])}</small>${i===weak?` <b>${nl?'← zwakste schakel':'← weakest link'}</b>`:''}</li>`;}).join('')}</ol>
+   <p class="hint">${nl?'De hele verwantschapsclaim hangt aan de zwakste schakel; dat is het record om als eerste te verifiëren.':'The whole relationship claim hangs on the weakest link; that is the record to verify first.'}</p>`;
+}
+
+/* ---------- Brick-wall tickets ---------- */
+function renderWalls(){
+  const nl=lang==='nl',tickets=D.tickets||[];
+  $('#view-walls').innerHTML=`
+   <div class="facts-head"><h2>${nl?'Open vragen / bakstenen muren':'Open questions / brick walls'}</h2></div>
+   <p class="hint">${nl?'Elke muur noemt het specifieke record dat hem beslecht. Negatieve zoektochten staan in de onderzoeksrapporten, zodat doodlopende wegen niet herhaald worden.':'Each wall names the specific record that would settle it. Negative searches are logged in the research reports so dead ends are not repeated.'}</p>
+   <div class="grid">${tickets.map(t=>`<div class="card wall">
+     <span class="badge">${esc((CONF[t.confidence]||CONF.Unknown)[lang])}</span>
+     <h3>${esc(nl?t.titleNL:t.titleEN)}</h3><p>${esc(nl?t.nl:t.en)}</p>
+     <p class="unlock"><b>${nl?'Beslecht door:':'Settled by:'}</b> ${esc(nl?t.unlockNL:t.unlockEN)}</p>
+     ${(t.people||[]).filter(id=>byId.has(id)).map(id=>`<a data-person="${id}" style="cursor:pointer;text-decoration:underline;color:var(--accent);margin-right:.6em">${esc(byId.get(id).name)}</a>`).join('')}
+   </div>`).join('')}</div>`;
+  document.querySelectorAll('#view-walls [data-person]').forEach(a=>a.onclick=()=>openPerson(a.dataset.person));
+}
+
 /* ---------- Shell ---------- */
 function render(){document.documentElement.lang=lang;const t=T[lang];const people=scoped();
   document.documentElement.lang=lang;
@@ -828,13 +913,13 @@ function render(){document.documentElement.lang=lang;const t=T[lang];const peopl
   }
   picker.value=centerId;
   $('#lang-nl').classList.toggle('on',lang==='nl');$('#lang-en').classList.toggle('on',lang==='en');
-  const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['facts',lang==='nl'?'Feiten':'Facts'],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['stories',t.tabs.stories],['sources',t.tabs.sources],['summary',t.tabs.summary]];
+  const tabDefs=[['fan',t.tabs.fan],['classic',t.tabs.classic],['d3',t.tabs.d3],['horizon',t.tabs.horizon],['facts',lang==='nl'?'Feiten':'Facts'],['timeline',t.tabs.timeline],['places',t.tabs.places],['explore',t.tabs.explore],['stories',t.tabs.stories],['walls',t.tabs.walls],['sources',t.tabs.sources],['summary',t.tabs.summary]];
   navigation(tabDefs);
-  for(const id of ['artifacts','fan','classic','3d','facts','timeline','places','explore','stories','sources','summary'])
+  for(const id of ['artifacts','fan','classic','3d','horizon','facts','timeline','places','explore','stories','walls','sources','summary'])
     $('#view-'+id).hidden=!(tab===id||(tab==='d3'&&id==='3d'));
   $('#footer').textContent=t.footer;setHash();
   if(tab==='artifacts')gallery();else if(tab==='fan')renderFan();else if(tab==='classic')renderClassic();else if(tab==='d3')render3D();
-  else if(tab==='facts')renderFacts();else if(tab==='timeline')renderTimeline();else if(tab==='places')renderPlaces();
+  else if(tab==='horizon')renderHorizon();else if(tab==='walls')renderWalls();else if(tab==='facts')renderFacts();else if(tab==='timeline')renderTimeline();else if(tab==='places')renderPlaces();
   else if(tab==='explore')renderExplore();
   else if(tab==='stories')renderStories();
   else if(tab==='sources')renderCards('#view-sources',D.sources||[]);
