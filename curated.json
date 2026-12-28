@@ -2063,8 +2063,8 @@
   {
    "titleNL": "De kaarten spreken",
    "titleEN": "The cards speak",
-   "nl": "Zeven CBG-persoonskaarten kwamen 28 dec 2026 binnen. Ze bevestigen Triostraat 33, Bizetstraat 48 (geen Bezetlaan), Sis' overlijden te Wageningen 29 nov 1982 ongehuwd, Diny geboren 21 mrt 1927 en gehuwd 4 mei 1949, en Alida's laatste jaren in Geulle. Eén mislezing gecorrigeerd: 24 aug 1984 was Jaap en Reggie's scheiding, niet haar overlijden. En één conflict blijft open: kaart 13 apr 1930/Tiel tegenover familie 3 apr 1930/Culemborg.",
-   "en": "Seven CBG persoonskaarten arrived 28 Dec 2026. They confirm Triostraat 33, Bizetstraat 48 (not Bezetlaan), Sis dying at Wageningen 29 Nov 1982 unmarried, Diny born 21 Mar 1927 and married 4 May 1949, and Alida's last years in Geulle. One misreading corrected: 24 Aug 1984 was Jaap and Reggie's divorce, not her death. And one conflict stays open: card 13 Apr 1930/Tiel versus family 3 Apr 1930/Culemborg.",
+   "nl": "Zeven CBG-persoonskaarten kwamen 28 dec 2026 binnen. Ze bevestigen Triostraat 33, Bizetstraat 48 (geen Bezetlaan), Sis' overlijden te Wageningen 29 nov 1982 ongehuwd, Diny geboren 1927 en gehuwd 1949, en Alida's laatste jaren in Geulle. Eén mislezing gecorrigeerd: 24 aug 1984 was Jaap en Reggie's scheiding, niet haar overlijden. En één conflict blijft open: kaart 13 apr 1930/Tiel tegenover familie 3 apr 1930/Culemborg.",
+   "en": "Seven CBG persoonskaarten arrived 28 Dec 2026. They confirm Triostraat 33, Bizetstraat 48 (not Bezetlaan), Sis dying at Wageningen 29 Nov 1982 unmarried, Diny born 1927 and married 1949, and Alida's last years in Geulle. One misreading corrected: 24 Aug 1984 was Jaap and Reggie's divorce, not her death. And one conflict stays open: card 13 Apr 1930/Tiel versus family 3 Apr 1930/Culemborg.",
    "confidence": "Confirmed",
    "people": [
     "jacob-jaap-dijkgraaf-1930",
@@ -2077,6 +2077,26 @@
     "dijkgraaf",
     "jansen",
     "dejong",
+    "florijn"
+   ]
+  },
+  {
+   "titleNL": "Wat de kaarten openden",
+   "titleEN": "What the cards opened",
+   "nl": "Vervolgonderzoek 28 dec 2026: Sis had een eigen praktijk in Wageningen, schreef tot minstens 1968 voor Margriet en ligt in Ede. Alida's Geulle-adres was bejaardentehuis Ave Maria. Reggie was secretaresse van het NSSC in Culemborg en bleef na de scheiding in Ridderkerk; Jaap keerde terug naar Culemborg en overleed vermoedelijk in het Tielse ziekenhuis. Diny in Australië blijft familieverhaal zonder onafhankelijk spoor.",
+   "en": "Follow-up 28 Dec 2026: Sis ran her own Wageningen practice, wrote for Margriet to at least 1968 and is buried in Ede. Alida's Geulle address was the Ave Maria care home. Reggie was NSSC secretary in Culemborg and stayed in Ridderkerk after the divorce; Jaap returned to Culemborg and likely died in Tiel hospital. Diny in Australia remains family-stated with no independent trace.",
+   "confidence": "Probable",
+   "people": [
+    "francisca-catharina-heyster",
+    "alida-maria-noordholland",
+    "regina-cornelia-maria-jansen",
+    "jacob-jaap-dijkgraaf-1930",
+    "bernardina-florijn-diny"
+   ],
+   "branches": [
+    "jansen",
+    "dejong",
+    "dijkgraaf",
     "florijn"
    ]
   }
