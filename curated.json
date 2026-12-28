@@ -403,10 +403,19 @@
   },
   {
    "confidence": "Confirmed",
-   "en": "Order 169127, 25 December 2026, seven cards €32.55; delivery expected within two weeks.",
-   "nl": "Bestelling 169127, 25 december 2026, zeven kaarten €32,55; levering binnen twee weken verwacht.",
-   "titleEN": "CBG persoonskaarten (ordered)",
-   "titleNL": "CBG persoonskaarten (besteld)"
+   "en": "Seven extracts inspected (order 169127): Teunis/Aartje, Jacob, Sis Heijster, Alida Noordholland, Koos (BRP list), Bernardus Florijn. research/research-cbg-persoonskaarten.md. PDFs not published. Family-stated vs card conflicts preserved; family wins.",
+   "nl": "Zeven uittreksels ingezien (order 169127): Teunis/Aartje, Jacob, Sis Heijster, Alida Noordholland, Koos (BRP-lijst), Bernardus Florijn. research/research-cbg-persoonskaarten.md. PDFs niet gepubliceerd. Conflicten familieopgave vs kaart bewaard; familie wint.",
+   "titleEN": "CBG persoonskaarten NRO 54345 (inspected 28 Dec 2026)",
+   "titleNL": "CBG persoonskaarten NRO 54345 (ingezien 28 dec 2026)",
+   "people": [
+    "teunis-teun-dijkgraaf-1889",
+    "aartje-koert",
+    "jacob-jaap-dijkgraaf-1930",
+    "francisca-catharina-heyster",
+    "alida-maria-noordholland",
+    "koos-noordholland-de-jong",
+    "bernardus-florijn"
+   ]
   },
   {
    "confidence": "Probable",
@@ -2050,6 +2059,26 @@
    "confidence": "Confirmed",
    "people": [],
    "branches": []
+  },
+  {
+   "titleNL": "De kaarten spreken",
+   "titleEN": "The cards speak",
+   "nl": "Zeven CBG-persoonskaarten kwamen 28 dec 2026 binnen. Ze bevestigen Triostraat 33, Bizetstraat 48 (geen Bezetlaan), Sis' overlijden te Wageningen 29 nov 1982 ongehuwd, Diny geboren 21 mrt 1927 en gehuwd 4 mei 1949, en Alida's laatste jaren in Geulle. Eén mislezing gecorrigeerd: 24 aug 1984 was Jaap en Reggie's scheiding, niet haar overlijden. En één conflict blijft open: kaart 13 apr 1930/Tiel tegenover familie 3 apr 1930/Culemborg.",
+   "en": "Seven CBG persoonskaarten arrived 28 Dec 2026. They confirm Triostraat 33, Bizetstraat 48 (not Bezetlaan), Sis dying at Wageningen 29 Nov 1982 unmarried, Diny born 21 Mar 1927 and married 4 May 1949, and Alida's last years in Geulle. One misreading corrected: 24 Aug 1984 was Jaap and Reggie's divorce, not her death. And one conflict stays open: card 13 Apr 1930/Tiel versus family 3 Apr 1930/Culemborg.",
+   "confidence": "Confirmed",
+   "people": [
+    "jacob-jaap-dijkgraaf-1930",
+    "regina-cornelia-maria-jansen",
+    "francisca-catharina-heyster",
+    "bernardina-florijn-diny",
+    "alida-maria-noordholland"
+   ],
+   "branches": [
+    "dijkgraaf",
+    "jansen",
+    "dejong",
+    "florijn"
+   ]
   }
  ],
  "tickets": [
